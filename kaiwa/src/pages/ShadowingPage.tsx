@@ -204,10 +204,6 @@ export default function ShadowingPage({ trang = 'shadowing' }: { trang?: Trang }
               <p className="mt-2 sm:mt-4 text-[#5B6B85] text-sm sm:text-lg max-w-3xl mx-auto">
                 Hội thoại tiếng Nhật trong công việc, chia theo ngành nghề.
               </p>
-              {/* nội dung do AI soạn, chưa có người Nhật soát: ghi rõ vì giáo trình đã công khai (user 01/12) */}
-              <p className="mt-2 text-[#8B9BB8] text-xs sm:text-sm max-w-xl mx-auto">
-                Nội dung do AI soạn, chưa có người Nhật soát. Dùng để tham khảo.
-              </p>
             </>) : (<>
               <h1 className="text-3xl md:text-5xl font-bold tracking-tight leading-[1.05] uppercase text-[#1A2A54]">Giáo trình Kaiwa</h1>
               <p className="mt-2 sm:mt-4 text-[#5B6B85] text-sm sm:text-lg max-w-3xl mx-auto">
