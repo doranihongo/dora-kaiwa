@@ -7,6 +7,7 @@
 //   210 câu = cảm thán (hồng) | 700 câu N5 = chồng sách + mầm non (xanh lá) | 125 mẫu = ghép mẫu câu (chàm) | 180 cảm xúc = 3 gương mặt (vàng) | 180 quen thuộc = cuộn giấy + dấu ấn đỏ (đỏ).
 
 import { memo } from 'react';
+import { TOKUTEI_ARTS } from './TokuteiArt.jsx';
 
 const JP = "'Klee One', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif";
 
@@ -229,7 +230,43 @@ function PhongVan() {
     </>);
 }
 
+// 12. TOKUTEI THỰC PHẨM: công nhân đội mũ trùm, đeo khẩu trang + hộp cơm trên băng chuyền (xanh lá)
+function ThucPham() {
+    return (<>
+        <circle cx="110" cy="86" r="68" fill="#DCFCE7" />
+        <path d="M45 122a27 30 0 0 1 54 0z" fill="white" stroke="#16A34A" strokeWidth="2.5" strokeLinejoin="round" />
+        <circle cx="72" cy="72" r="23" fill="white" stroke="#16A34A" strokeWidth="2.5" />
+        <circle cx="72" cy="76" r="15" fill="#FED7AA" />
+        <rect x="60" y="77" width="24" height="13" rx="5" fill="white" stroke="#86EFAC" strokeWidth="2" />
+        <circle cx="66" cy="71" r="2" fill="#334155" />
+        <circle cx="78" cy="71" r="2" fill="#334155" />
+        <rect x="116" y="96" width="58" height="26" rx="5" fill="#B45309" />
+        <rect x="121" y="101" width="24" height="16" rx="3" fill="white" />
+        <circle cx="133" cy="109" r="3.5" fill="#EF4444" />
+        <rect x="149" y="101" width="20" height="16" rx="3" fill="#FDE68A" />
+        <rect x="26" y="124" width="168" height="14" rx="7" fill="#475569" />
+        <path d="M44 131h.1M76 131h.1M108 131h.1M140 131h.1M172 131h.1" stroke="#CBD5E1" strokeWidth="6" strokeLinecap="round" />
+        <Txt x={146} y={66} size={22} fill="#166534">食品</Txt>
+        <Sparkle x={172} y={38} s={8} fill="#FBBF24" />
+    </>);
+}
+
+// Hình chung cho sách ngành nghề: mũ bảo hộ + tên ngành (chữ Hán)
+function NganhNghe({ label }) {
+    return (<>
+        <circle cx="110" cy="86" r="68" fill="#E0F2FE" />
+        <path d="M70 78a40 36 0 0 1 80 0z" fill="#FBBF24" stroke="#B45309" strokeWidth="2.5" strokeLinejoin="round" />
+        <rect x="60" y="76" width="100" height="11" rx="5.5" fill="#F59E0B" stroke="#B45309" strokeWidth="2.5" />
+        <rect x="104" y="42" width="12" height="34" rx="5" fill="#FDE68A" />
+        <rect x="52" y="98" width="116" height="46" rx="12" fill="white" stroke="#7DD3FC" strokeWidth="2.5" />
+        <Txt x={110} y={131} size={label.length > 2 ? 27 : 32} fill="#0369A1">{label}</Txt>
+        <Sparkle x={170} y={40} s={8} fill="#FBBF24" />
+    </>);
+}
+
 const ARTS = {
+    ...TOKUTEI_ARTS,
+    'tokuteithucpham': ThucPham,
     'shadowingmensetsu': PhongVan,
     '42baisotrungcap': HangNgay,
     'nameraka': TuNhien,
@@ -245,12 +282,12 @@ const ARTS = {
 
 // memo: props chỉ là chuỗi -> KaiwaPage đổi state (mở/đóng popup, đang tải...) không vẽ lại cây SVG (user 26/11: điện thoại thỉnh thoảng lag/treo khi mở đóng popup nhiều).
 // Không dùng CSS drop-shadow filter (nặng trên iPhone), đã có elip bóng dưới chân.
-const KaiwaBookArt = memo(function KaiwaBookArt({ id, className = '' }) {
-    const Art = ARTS[id] || HangNgay;
+const KaiwaBookArt = memo(function KaiwaBookArt({ id, label, className = '' }) {
+    const Art = ARTS[id] || (label ? NganhNghe : HangNgay);
     return (
         <svg viewBox="0 0 220 170" className={className} aria-hidden="true">
             <ellipse cx="110" cy="161" rx="84" ry="5.5" fill="#DCEAFE" />
-            <Art />
+            <Art label={label} />
         </svg>
     );
 });

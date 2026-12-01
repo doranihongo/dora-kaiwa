@@ -2,9 +2,13 @@ import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { Howl } from 'howler';
 import { X, Languages, Crosshair, Volume2, VolumeX, Eye, EyeOff, Lightbulb } from 'lucide-react';
-import { Furi } from './KaiwaFuri.jsx';
+import { Furi, FURI_RE } from './KaiwaFuri.jsx';
 import HinhTuVung from './HinhTuVung.jsx';
+import KaiwaTuMauBai from './KaiwaTuMauBai.jsx';
 import { fetchKaiwaAudioUrl, forgetKaiwaAudioUrl, kaiwaErrorMessage } from '../../utils/kaiwaApi';
+
+// Phần giải thích của cuốn không audio (Tokutei): chữ Hán KHÔNG viết furigana phía trên mà mở ngoặc ngay sau: "[漢字](かんじ)" -> "漢字(かんじ)" (user 01/12), luôn hiện, không theo nút Furi.
+const chuKemNgoac = (s) => String(s).replace(FURI_RE, '$1($2)');
 
 // Cờ "đã hiện thông báo âm thanh 1 lần".
 let hasWarnedAudioGlobal = false;
@@ -34,13 +38,13 @@ export function rutGonNhan(goc) {
 // Tên hiện trên nhãn người nói: bài có trường `vai` (cuốn phỏng vấn: { A: 'Người phỏng vấn', ... }) thì hiện vai, không thì "Người A". "C/D" = hai người nói cùng lúc.
 const tenNguoiNoi = (lesson, s) => (lesson.vai ? String(s).split('/').map((x) => lesson.vai[x] || `Người ${x}`).join(' + ') : `Người ${s}`);
 
-function NutNguoiNoi({ ten, muted, hidden, onMute, onHide }) {
+function NutNguoiNoi({ ten, muted, hidden, onMute, onHide, coTieng = true }) {
     const nut = (tat) => `p-1 -my-0.5 sm:p-0.5 sm:my-0 flex items-center justify-center bg-transparent border-0 transition-colors shrink-0 ${tat ? 'text-rose-500' : 'text-[#7C8CA6] hover:text-[#2F7DF6]'}`;
     return (
         <span className="flex items-center gap-0.5 sm:gap-1 shrink-0">
-            <button type="button" onClick={onMute} aria-pressed={!!muted} aria-label={muted ? `Bật lại tiếng ${ten}` : `Tắt tiếng ${ten}`} style={{ WebkitTapHighlightColor: 'transparent' }} className={nut(!!muted)}>
+            {coTieng && <button type="button" onClick={onMute} aria-pressed={!!muted} aria-label={muted ? `Bật lại tiếng ${ten}` : `Tắt tiếng ${ten}`} style={{ WebkitTapHighlightColor: 'transparent' }} className={nut(!!muted)}>
                 {muted ? <VolumeX className="w-[18px] h-[18px] sm:w-5 sm:h-5" strokeWidth={2.25} /> : <Volume2 className="w-[18px] h-[18px] sm:w-5 sm:h-5" strokeWidth={2.25} />}
-            </button>
+            </button>}
             <button type="button" onClick={onHide} aria-pressed={!!hidden} aria-label={hidden ? `Hiện chữ ${ten}` : `Ẩn chữ ${ten}`} style={{ WebkitTapHighlightColor: 'transparent' }} className={nut(!!hidden)}>
                 {hidden ? <EyeOff className="w-[18px] h-[18px] sm:w-5 sm:h-5" strokeWidth={2.25} /> : <Eye className="w-[18px] h-[18px] sm:w-5 sm:h-5" strokeWidth={2.25} />}
             </button>
@@ -78,6 +82,7 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
     const [activeIndex, setActiveIndex] = React.useState(-1);  
     const [showAudioWarning, setShowAudioWarning] = React.useState(false);
     const [isGuideOpen, setIsGuideOpen] = React.useState(false);
+    const [tuMauMo, setTuMauMo] = React.useState(null); // popup Từ vựng / Ngữ pháp của bài: 'tuvung' | 'maucau' | null
     // Nút bật/tắt Furigana / Dịch / Tự cuộn GIỐNG trang shadowing video (PodcastPage "chip"): viên thuốc có icon + chữ, bấm là bật/tắt ngay, nút sáng màu khi đang bật (user 26/11: chuyển lên thanh trên).
     const chip = (on, tone = 'blue') => `flex items-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full text-[11px] sm:text-xs font-bold border transition-all whitespace-nowrap shrink-0 ${
         on ? (tone === 'green' ? 'bg-emerald-50 border-emerald-300 text-emerald-700' : 'bg-[#E3EEFF] border-[#2F7DF6] text-[#2F7DF6]') : 'bg-white border-[#D3E4FC] text-[#5B6B85] hover:border-[#93C5FD]'
@@ -128,6 +133,8 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
     // Bài chưa nối file nghe (vd cuốn "200 cụm ngắn", 25/11: dữ liệu vào trước, âm thanh nối sau) -> không có audioPath:
     // chỉ xem chữ, nút phát bị khóa + hiện dòng báo, tuyệt đối không gọi Howl (tránh lỗi đọc .startsWith của undefined).
     const hasAudio = !!lesson.audioPath;
+    // Cuốn soạn KHÔNG làm audio (trường khongAudio): bỏ thanh phát và nút loa, chỉ còn nút chuyển bài
+    const khongAudio = !!lesson.khongAudio;
     const lessonRef = React.useRef(lesson);
     lessonRef.current = lesson;
     const initAndPlayAudio = async (startTime = 0) => {
@@ -413,7 +420,8 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                 <div className="flex-1 min-w-0 overflow-hidden flex items-center justify-center gap-1.5 sm:gap-2" role="group" aria-label="Tuỳ chọn hiển thị">
                     <button type="button" onClick={() => setShowFurigana(!showFurigana)} aria-pressed={showFurigana} aria-label="Furigana" className={chip(showFurigana)}><span aria-hidden="true" className="w-3.5 h-3.5 flex items-center justify-center -translate-y-px text-[14px] font-medium leading-none" style={{ fontFamily: "'Noto Sans JP', 'Yu Gothic', 'Hiragino Sans', sans-serif" }}>ふ</span><span className="hidden min-[340px]:inline sm:hidden">Furi</span><span className="hidden sm:inline">Furigana</span></button>
                     <button type="button" onClick={() => setShowTranslation(!showTranslation)} aria-pressed={showTranslation} aria-label="Dịch" className={chip(showTranslation)}><Languages className="w-3.5 h-3.5" /><span className="hidden min-[340px]:inline">Dịch</span></button>
-                    <button type="button" onClick={() => setIsAutoScroll(!isAutoScroll)} aria-pressed={isAutoScroll} aria-label="Tự cuộn" className={chip(isAutoScroll)}><Crosshair className="w-3.5 h-3.5" /><span className="hidden min-[340px]:inline sm:hidden">Cuộn</span><span className="hidden sm:inline">Tự cuộn</span></button>
+                    {/* cuốn không audio (Tokutei): không có gì để cuộn theo, bỏ nút Tự cuộn (user 01/12) */}
+                    {!khongAudio && <button type="button" onClick={() => setIsAutoScroll(!isAutoScroll)} aria-pressed={isAutoScroll} aria-label="Tự cuộn" className={chip(isAutoScroll)}><Crosshair className="w-3.5 h-3.5" /><span className="hidden min-[340px]:inline sm:hidden">Cuộn</span><span className="hidden sm:inline">Tự cuộn</span></button>}
                 </div>
                 {/* onClick={onBack} (KHÔNG phải onClose) - ở màn nghe này, bấm X CHỈ thoát về đúng
                     màn trước đó (danh sách bài), không thoát hẳn ra ngoài như các màn khác - tránh
@@ -424,9 +432,10 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
             <div ref={scrollRef} className="flex-1 overflow-y-auto p-4 sm:p-6 pb-12 sm:pb-14 custom-scrollbar">
                 <div className="mb-6">
                     {/* titleF = tiêu đề có furigana [漢字](かな) (thêm 26/11 bằng scripts/kaiwa-furigana, theo nút Furigana ở thanh trên); bài chưa có thì hiện tiêu đề gốc */}
-                    <h2 className="text-3xl font-bold text-zinc-900 mb-2 font-sans" style={{ lineHeight: 1.25 }}>{(lesson.tieuDeF || lesson.titleF) ? renderFurigana(lesson.tieuDeF || lesson.titleF, showFurigana, 'tieude') : (lesson.tieuDe || lesson.title)}</h2>
+                    {/* giáo trình Tokutei (sách soạn ở máy): tiêu đề tiếng VIỆT giống danh sách bài (tieuDeVi = tenDS, user 01/12), nên bỏ dòng nghĩa bên dưới vì trùng */}
+                    <h2 className="text-3xl font-bold text-zinc-900 mb-2 font-sans" style={{ lineHeight: 1.25 }}>{lesson.tieuDeVi ? lesson.tieuDeVi : (lesson.tieuDeF || lesson.titleF) ? renderFurigana(lesson.tieuDeF || lesson.titleF, showFurigana, 'tieude') : (lesson.tieuDe || lesson.title)}</h2>
                     {/* cuốn 125 mẫu: tiêu đề chỉ là TỪ/MẪU CHÍNH (tieuDe/tieuDeF do kaiwaParts rút từ title) + `nghia` = ý nghĩa của mẫu, KHÔNG phải câu ví dụ (user 26/11) */}
-                    <p className="text-sm sm:text-base font-medium text-zinc-700 italic">{lesson.nghia || lesson.translation}</p>
+                    {!lesson.tieuDeVi && <p className="text-sm sm:text-base font-medium text-zinc-700 italic">{lesson.nghia || lesson.translation}</p>}
                 </div>
 
                 {/* ảnh minh hoạ của từ (cuốn tượng thanh): bài không có ảnh / không lấy được thì tự ẩn */}
@@ -445,10 +454,17 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                 .map((line, index) => (
                                     // MỖI DÒNG 1 khối: dòng không có furigana giãn thường (1.625); dòng có furigana (đang bật) tự cao thêm (cụm furigana nằm trong dòng, xem KaiwaFuri.jsx)
                                     <div key={index} style={{ lineHeight: 1.625 }}>
-                                        {lesson.explanationF ? renderFurigana(line, showFurigana, 'giaithich') : line}
+                                        {khongAudio ? chuKemNgoac(line) : (lesson.explanationF ? renderFurigana(line, showFurigana, 'giaithich') : line)}
                                         {line === '' ? ' ' : null}
                                     </div>
                                 ))}
+                            {/* 2 nút cuối khung giải thích (user 01/12): mở popup danh sách từ vựng / ngữ pháp của bài (bài không có mục nào thì không hiện nút) */}
+                            {(lesson.tuVungBai?.length > 0 || lesson.mauCau?.length > 0) && (
+                                <div className="mt-3 flex flex-wrap gap-2">
+                                    {lesson.tuVungBai?.length > 0 && <button type="button" onClick={() => setTuMauMo('tuvung')} style={{ WebkitTapHighlightColor: 'transparent' }} className="px-3 sm:px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap bg-white border border-[#BFD7FB] text-[#2F7DF6] hover:bg-[#E3EEFF] active:scale-95 transition-all outline-none">Xem từ vựng</button>}
+                                    {lesson.mauCau?.length > 0 && <button type="button" onClick={() => setTuMauMo('maucau')} style={{ WebkitTapHighlightColor: 'transparent' }} className="px-3 sm:px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap bg-white border border-[#BFD7FB] text-[#2F7DF6] hover:bg-[#E3EEFF] active:scale-95 transition-all outline-none">Xem ngữ pháp</button>}
+                                </div>
+                            )}
                         </div>
                     </div>
                 )}
@@ -475,7 +491,8 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                 
                                 // cuốn 700 câu: mọi câu căn TRÁI (kiểu khung người A); cuốn tượng thanh: khối chỉ có 1 câu (Ví dụ / Mở rộng) cũng căn TRÁI; còn lại: A trái, B phải như cũ
                                 // Bài có `vai` (cuốn phỏng vấn): PHẢI chỉ dành cho vai của người học (ứng viên); người phỏng vấn và nhân viên căn TRÁI.
-                                const isA = (lesson.vai ? /^(Người phỏng vấn|Nhân viên)/.test(lesson.vai[line.speaker] || '') : line.speaker === 'A') || laBai700 || (level === 'tuongthanhtuonghinh' && conv.dialogues.length === 1);
+                                // Bài ghi rõ người học (`nguoiHoc`, cuốn Tokutei): người học bên phải, mọi người khác bên trái.
+                                const isA = lesson.nguoiHoc ? line.speaker !== lesson.nguoiHoc : (lesson.vai ? /^(Người phỏng vấn|Nhân viên)/.test(lesson.vai[line.speaker] || '') : line.speaker === 'A') || laBai700 || (level === 'tuongthanhtuonghinh' && conv.dialogues.length === 1);
 
                                 let boxClass = isA
                                     ? 'bg-zinc-50 border-zinc-200 text-zinc-900 rounded-2xl rounded-tl-sm'
@@ -505,6 +522,7 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                             </span>
                                             {line.speaker ? (
                                                 <NutNguoiNoi
+                                                    coTieng={!khongAudio}
                                                     ten={tenNguoiNoi(lesson, line.speaker)}
                                                     muted={mutedSp[line.speaker]}
                                                     hidden={hiddenSp[line.speaker]}
@@ -564,8 +582,16 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                 </div>
             </div>
 
+            {/* cuốn không audio: thanh dưới chỉ có nút chuyển bài */}
+            {khongAudio && (
+                <div className="w-full shrink-0 bg-white border-t border-[#D3E4FC] px-4 py-3 flex items-center justify-between gap-3 shadow-[0_-5px_20px_rgba(0,0,0,0.05)] z-20">
+                    <button type="button" onClick={onPrev} disabled={currentIndex === 0} className="px-4 py-2 rounded-xl text-sm font-bold bg-[#E3EEFF] text-[#2F7DF6] disabled:opacity-40 active:scale-95 transition-all">‹ Bài trước</button>
+                    <span className="text-xs font-bold text-[#8B9BB8] tabular-nums">{currentIndex + 1} / {total}</span>
+                    <button type="button" onClick={onNext} disabled={currentIndex === total - 1} className="px-4 py-2 rounded-xl text-sm font-bold bg-[#E3EEFF] text-[#2F7DF6] disabled:opacity-40 active:scale-95 transition-all">Bài sau ›</button>
+                </div>
+            )}
             {/* THANH PLAYER AUDIO Ở DƯỚI - tông xanh đồng bộ theme chính thay vì đen/zinc cũ */}
-            <div className="w-full shrink-0 bg-white border-t border-[#D3E4FC] px-4 py-3 sm:py-2 flex flex-col gap-2 sm:gap-1 shadow-[0_-5px_20px_rgba(0,0,0,0.05)] z-20">
+            <div className={`w-full shrink-0 bg-white border-t border-[#D3E4FC] px-4 py-3 sm:py-2 flex-col gap-2 sm:gap-1 shadow-[0_-5px_20px_rgba(0,0,0,0.05)] z-20 ${khongAudio ? 'hidden' : 'flex'}`}>
                 {!hasAudio && (
                     <p className="text-center text-[11px] font-bold text-[#8B9BB8]">{lesson.ghiChuAudio || 'Bài này chưa có file nghe'}</p>
                 )}
@@ -657,6 +683,7 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                     <div className="absolute top-full left-1/2 -translate-x-1/2 border-8 border-transparent border-t-gray-900/95"></div>
                 </div>
             )}
+{tuMauMo && <KaiwaTuMauBai loai={tuMauMo} lesson={lesson} onClose={() => setTuMauMo(null)} />}
 {/* MODAL HƯỚNG DẪN KAIWA (GỌN NHẸ) - vẽ qua PORTAL ra document.body: nếu để trong thẻ bài thì lớp nền tối bị CẮT theo khung thẻ (user 26/11 thấy nền bên ngoài khung không tối), giờ phủ kín cả màn hình như các popup khác */}
             {isGuideOpen && createPortal(
                 <div

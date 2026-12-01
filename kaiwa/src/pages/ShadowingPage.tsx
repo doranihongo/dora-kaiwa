@@ -3,16 +3,19 @@ import SiteNav from '../components/SiteNav';
 import InnerNav from '../components/shadowing/InnerNav.jsx';
 import KaiwaModal from '../components/shadowing/KaiwaModal.jsx';
 import KaiwaBookArt from '../components/shadowing/KaiwaBookArt.jsx';
-import { previewParts, donViOf } from '../components/shadowing/kaiwaParts.js';
+import { previewParts, donViOf, registerParts } from '../components/shadowing/kaiwaParts.js';
 import { loadCourse, getCachedCourse } from '../components/shadowing/kaiwaLoader.js';
 import { useDaXem, khoaPhan } from '../components/shadowing/kaiwaDaXem.js';
 import { parseKaiwaHash, setKaiwaHash, bookHref } from '../components/shadowing/kaiwaRoute.js';
 import { HREF } from '../utils/route';
+import { fetchLocalBookList } from '../utils/kaiwaApi';
+import { DATA_BASE } from '../utils/dataBase';
 
-type Course = { id: string; title: string; nhan: string[]; bai: number; mota: string };
+// anSoBai = thẻ sách không ghi dòng "<số bài> bài" (sách Tokutei, user 01/12)
+type Course = { id: string; title: string; nhan: string[]; bai: number; mota: string; art?: string; tuVung?: string | null; anSoBai?: boolean };
 
 // Hình minh hoạ của từng cuốn (file .jsx chép nguyên - khai kiểu ở đây)
-const BookArt = KaiwaBookArt as unknown as ComponentType<{ id: string; className?: string }>;
+const BookArt = KaiwaBookArt as unknown as ComponentType<{ id: string; label?: string; className?: string }>;
 
 // Các giáo trình Kaiwa - chép từ KaiwaPage.jsx (/kaiwa/giaotrinh/) của web Phá Đảo Tiếng Nhật, đúng thứ tự.
 // id khớp PARTS_CONFIG ở components/shadowing/kaiwaParts.js và tên file sachkaiwa<id>.json trên VPS.
@@ -43,11 +46,30 @@ const COURSES: Course[] = [
     mota: 'Luyện nói cho phỏng vấn xin làm thêm, thi vào đại học, trường nghề và phỏng vấn xin việc: gọi điện hẹn, giới thiệu bản thân, nêu động cơ, thảo luận nhóm. Có mẹo phỏng vấn, phỏng vấn thử trọn vẹn và bài để bạn tự trả lời.' },
 ];
 
+// Giáo trình Tokutei (trang #/tokutei) - sách đang soạn, chỉ có ở localhost: nạp danh sách 1 lần.
+const TOKUTEI: Course[] = [];
+type Trang = 'shadowing' | 'tokutei';
+const dsCua = (trang: Trang) => (trang === 'tokutei' ? TOKUTEI : COURSES);
+let localCourses: Promise<void> | null = null;
+const loadLocalCourses = () => {
+  localCourses ??= fetchLocalBookList().then((list) => {
+    list.forEach((b) => registerParts(b.id, b.parts));
+    // nhãn = số từ vựng + số mẫu câu; không ghi dòng số bài (user 01/12)
+    TOKUTEI.push(...list.map((b) => ({
+      id: b.id, title: b.title, bai: b.bai, mota: b.mota, art: b.art, tuVung: b.tuVung,
+      nhan: [...(b.soTu ? [`${b.soTu} từ vựng`] : []), ...(b.soMau ? [`${b.soMau} mẫu câu`] : [])],
+      anSoBai: true,
+    })));
+  });
+  return localCourses;
+};
+
 const NO_TAP = { WebkitTapHighlightColor: 'transparent' } as const;
+const HIEN_TU_VUNG_NGANH = false; // link sang trang từ vựng của ngành (tu-vung-*.html): tạm ẩn, bật lại khi nối vào web
 
 const readHash = (): Course | null => {
   const { slug } = parseKaiwaHash();
-  return COURSES.find((c) => c.id.toLowerCase() === slug) || null;
+  return [...COURSES, ...TOKUTEI].find((c) => c.id.toLowerCase() === slug) || null;
 };
 // Phần (0-based) đang mở theo địa chỉ, hoặc null (không có / sai số phần)
 const phanTheoDiaChi = (): number | null => {
@@ -89,12 +111,24 @@ function KaiwaPartList({ course, onOpenPart, dangMo }: { course: Course; onOpenP
 
 // Trang "Sách kaiwa" (#/shadowing): danh sách giáo trình -> trang của cuốn (#/shadowing/<id>, các PHẦN) -> popup danh sách
 // bài -> màn luyện tập (KaiwaModal). Dữ liệu và file nghe lấy từ VPS (utils/kaiwaApi.ts).
-export default function ShadowingPage() {
+export default function ShadowingPage({ trang = 'shadowing' }: { trang?: Trang }) {
+  const laTokutei = trang === 'tokutei';
+  const goc = HREF[trang];
+  const ds = dsCua(trang);
   const [sach, setSach] = useState<Course | null>(readHash);
   const [openPartIdx, setOpenPartIdx] = useState<number | null>(phanTheoDiaChi); // vào bằng link có phần thì mở sẵn
   const [openGuide, setOpenGuide] = useState(false);
   const savedScroll = useRef(0); // vị trí cuộn của danh sách các cuốn, để lùi từ trang cuốn về đúng chỗ cũ
   const [dangMo, setDangMo] = useState<number | null>(null); // phần vừa bấm nhưng dữ liệu cuốn chưa tải xong
+  const [daNap, setDaNap] = useState(false);
+
+  useEffect(() => {
+    loadLocalCourses().then(() => {
+      setDaNap(true);
+      setSach(readHash()); // vào thẳng bằng địa chỉ của sách đang soạn
+      setOpenPartIdx(phanTheoDiaChi());
+    });
+  }, []);
 
   // Bấm 1 phần: có dữ liệu sẵn -> mở popup ngay; chưa có (mạng chậm) -> chờ xong rồi mới mở, hàng vừa bấm ghi "Đang tải…".
   const moPhan = async (i: number) => {
@@ -112,7 +146,6 @@ export default function ShadowingPage() {
 
   useEffect(() => {
     const onHash = () => {
-      if (!window.location.hash.startsWith(HREF.shadowing)) return; // đang rời trang
       const next = readHash();
       setSach((prev) => {
         if (prev?.id !== next?.id) {
@@ -135,35 +168,42 @@ export default function ShadowingPage() {
   };
 
   // Thanh InnerNav của trang cuốn: nút CHỌN GIÁO TRÌNH (bảng thả xuống đủ các cuốn, 2 mũi tên sách trước/sau)
-  const idx = sach ? COURSES.findIndex((c) => c.id === sach.id) : -1;
+  const idx = sach ? ds.findIndex((c) => c.id === sach.id) : -1;
   const navTab = sach ? {
     key: 'chon-sach',
     label: 'Chọn giáo trình',
-    prevHref: idx > 0 ? bookHref(COURSES[idx - 1].id) : null,
-    nextHref: idx < COURSES.length - 1 ? bookHref(COURSES[idx + 1].id) : null,
+    prevHref: idx > 0 ? bookHref(ds[idx - 1].id) : null,
+    nextHref: idx < ds.length - 1 ? bookHref(ds[idx + 1].id) : null,
     menuWidth: 'w-72',
-    menu: COURSES.map((c) => ({ key: c.id, label: c.title, href: bookHref(c.id), active: c.id === sach.id })),
+    menu: ds.map((c) => ({ key: c.id, label: c.title, href: bookHref(c.id), active: c.id === sach.id })),
   } : null;
 
   return (
     <div className="min-h-dvh bg-[#F0F6FF] relative overflow-x-hidden">
       {sach
-        ? <InnerNav backHref={HREF.shadowing} backLabel="GIÁO TRÌNH" tab={navTab} />
-        : <SiteNav active="shadowing" />}
+        ? <InnerNav backHref={`${goc}#`} backLabel="GIÁO TRÌNH" tab={navTab} /> /* "#" : về danh sách mà không tải lại trang */ /* "#" : về danh sách mà không tải lại trang */
+        : <SiteNav active={trang} />}
 
-      {/* Danh sách: pb-20 lg:pb-0 chừa chỗ cho thanh tab dưới CHỈ hiện trên điện thoại (SiteNav). Trang cuốn: InnerNav thấp hơn. */}
-      <main className={sach ? 'pt-14 sm:pt-16' : 'pt-16 pb-20 lg:pb-0'}>
+      {/* Trang cuốn: InnerNav thấp hơn thanh trên của danh sách. */}
+      <main className={sach ? 'pt-14 sm:pt-16' : 'pt-16'}>
         <section className={`max-w-5xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-10 sm:pt-14 ${sach ? 'pb-[calc(11rem+env(safe-area-inset-bottom))] sm:pb-36' : 'pb-[calc(6rem+env(safe-area-inset-bottom))] sm:pb-24'}`}>
           <div className="text-center mb-10 sm:mb-14">
             {sach ? (<>
-              <div className="mx-auto mb-3 w-44 sm:w-56"><BookArt id={sach.id} className="w-full h-auto overflow-visible" /></div>
+              <div className="mx-auto mb-3 w-44 sm:w-56"><BookArt id={sach.id} label={sach.art} className="w-full h-auto overflow-visible" /></div>
               <h1 className="text-xl sm:text-3xl md:text-4xl font-bold tracking-tight leading-[1.1] uppercase text-[#1A2A54] break-words [overflow-wrap:anywhere]">{sach.title}</h1>
-              <div className="mt-3 sm:mt-4 flex flex-wrap justify-center gap-1.5" aria-label="Trình độ">
+              {sach.nhan.length > 0 && <div className="mt-3 sm:mt-4 flex flex-wrap justify-center gap-1.5" aria-label="Trình độ">
                 {sach.nhan.map((n) => (
                   <span key={n} className="px-2.5 py-1 rounded-md bg-[#E3EEFF] text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wide leading-none text-[#2F7DF6]">{n}</span>
                 ))}
-              </div>
-              <p className="mt-4 sm:mt-5 max-w-xl mx-auto text-[#5B6B85] text-sm sm:text-base leading-relaxed">{sach.mota}</p>
+              </div>}
+              {/* sách Tokutei (user 01/12): bỏ đoạn mô tả dài dưới tiêu đề; link "Từ vựng của ngành" tạm ẩn (HIEN_TU_VUNG_NGANH), chưa nối vào web */}
+              {!laTokutei && <p className="mt-4 sm:mt-5 max-w-xl mx-auto text-[#5B6B85] text-sm sm:text-base leading-relaxed">{sach.mota}</p>}
+              {HIEN_TU_VUNG_NGANH && sach.tuVung && <a href={`${DATA_BASE}/kaiwa-local/${sach.tuVung}`} target="_blank" rel="noreferrer" className="inline-block mt-3 text-sm font-bold text-[#2F7DF6] underline">Từ vựng của ngành</a>}
+            </>) : laTokutei ? (<>
+              <h1 className="text-3xl md:text-5xl font-bold tracking-tight leading-[1.05] uppercase text-[#1A2A54]">Tokutei</h1>
+              <p className="mt-2 sm:mt-4 text-[#5B6B85] text-sm sm:text-lg max-w-3xl mx-auto">
+                Hội thoại tiếng Nhật trong công việc, chia theo ngành nghề.
+              </p>
             </>) : (<>
               <h1 className="text-3xl md:text-5xl font-bold tracking-tight leading-[1.05] uppercase text-[#1A2A54]">Giáo trình Kaiwa</h1>
               <p className="mt-2 sm:mt-4 text-[#5B6B85] text-sm sm:text-lg max-w-3xl mx-auto">
@@ -177,8 +217,9 @@ export default function ShadowingPage() {
 
           {!sach && (<>
             {/* Mỗi sách 1 hàng; điện thoại: hình ở trên, tên + nhãn bên dưới, căn giữa. */}
-            <div className="max-w-3xl mx-auto grid grid-cols-1 gap-3 sm:gap-5" aria-label="Chọn giáo trình Kaiwa">
-              {COURSES.map((course) => (
+            <div className="max-w-3xl mx-auto grid grid-cols-1 gap-3 sm:gap-5" aria-label={laTokutei ? 'Chọn giáo trình Tokutei' : 'Chọn giáo trình Kaiwa'}>
+              {laTokutei && ds.length === 0 && <p className="text-center text-sm font-bold text-[#6B7A96]">{daNap ? 'Chưa có giáo trình nào.' : 'Đang tải…'}</p>}
+              {ds.map((course) => (
                 <a
                   key={course.id}
                   href={bookHref(course.id)}
@@ -187,23 +228,26 @@ export default function ShadowingPage() {
                   className="group bg-white p-4 sm:p-6 rounded-2xl border border-[#D3E4FC] shadow-sm hover:shadow-md hover:-translate-y-1 transition-all flex flex-col items-center gap-2.5 sm:flex-row sm:items-center sm:gap-6 w-full min-w-0 overflow-hidden text-center sm:text-left"
                 >
                   <span className="w-32 sm:w-36 shrink-0 flex items-center justify-center">
-                    <BookArt id={course.id} className="w-full h-auto overflow-visible" />
+                    <BookArt id={course.id} label={course.art} className="w-full h-auto overflow-visible" />
                   </span>
                   <span className="min-w-0 w-full sm:w-auto flex flex-col items-center sm:items-start text-center sm:text-left">
                     <h3 className="w-full text-[15px] sm:text-xl font-black text-[#1A2A54] uppercase leading-[1.6] sm:leading-tight truncate sm:whitespace-normal sm:overflow-visible break-words [overflow-wrap:anywhere]">{course.title}</h3>
-                    <span className="mt-1.5 flex flex-wrap justify-center sm:justify-start gap-1.5" aria-label="Trình độ">
+                    {/* sách Tokutei: số từ vựng + số mẫu câu viết chữ thường, không nhãn xanh (user 01/12) */}
+                    {course.anSoBai && <span className="mt-1.5 text-[13px] sm:text-sm font-bold text-[#6B7A96]">{course.nhan.join(' · ')}</span>}
+                    {!course.anSoBai && course.nhan.length > 0 && <span className="mt-1.5 flex flex-wrap justify-center sm:justify-start gap-1.5" aria-label="Trình độ">
                       {course.nhan.map((n) => (
                         <span key={n} className="px-2 py-[3px] rounded-md bg-[#E3EEFF] text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wide leading-none text-[#2F7DF6]">{n}</span>
                       ))}
-                    </span>
-                    <span className="mt-1.5 text-[13px] sm:text-sm font-bold text-[#6B7A96] whitespace-nowrap">{course.bai} {donViOf(course.id)}</span>
+                    </span>}
+                    {!course.anSoBai && <span className="mt-1.5 text-[13px] sm:text-sm font-bold text-[#6B7A96] whitespace-nowrap">{course.bai} {donViOf(course.id)}</span>}
                   </span>
                 </a>
               ))}
             </div>
 
-            {/* HƯỚNG DẪN HỌC - nút gọn căn giữa; mở overlay Hướng dẫn có sẵn trong KaiwaModal. */}
-            <div className="flex justify-center mt-10">
+            {/* HƯỚNG DẪN HỌC - nút gọn căn giữa; mở overlay Hướng dẫn có sẵn trong KaiwaModal.
+                Hướng dẫn đó nói về shadowing theo audio nên trang Tokutei (không audio) không có nút này. */}
+            <div className={`justify-center mt-10 ${laTokutei ? 'hidden' : 'flex'}`}>
               <button
                 type="button"
                 onClick={() => setOpenGuide(true)}

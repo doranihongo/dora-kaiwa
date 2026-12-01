@@ -8,11 +8,12 @@ import PodcastPage from './pages/PodcastPage';
 import useBodyScrollLock from './hooks/useBodyScrollLock';
 import { useRoute, navigate, HREF } from './utils/route';
 
-// Chia trang bằng #hash - xem utils/route.ts. Mỗi trang có địa chỉ riêng, nút Quay lại của trình duyệt
+// Sách kaiwa, Tokutei, Nghe chính tả, Video shadowing là trang thật (đường dẫn riêng) - xem utils/route.ts. Mỗi màn có địa chỉ riêng, nút Quay lại của trình duyệt
 // đi đúng 1 màn:
 //   #/            trang chủ        #/shadowing     trang Shadowing
 //   #/khoa/<id>   trang khóa học   #/nghechinhta   trang Nghe chính tả
 //   #/khoa/<id>/<buổi> buổi học    #/podcast       trang Nghe Podcast
+//   #/tokutei       trang Giáo trình Tokutei (cùng giao diện trang Sách kaiwa)
 export default function App() {
   const route = useRoute();
   const courseId = route.name === 'course' ? route.courseId : null;
@@ -25,12 +26,13 @@ export default function App() {
 
   // Sang trang khác (tab/nút "<") thì đưa về đầu trang như khi mở 1 trang mới.
   useEffect(() => {
-    if (route.name === 'shadowing' || route.name === 'nghechinhta' || route.name === 'podcast') window.scrollTo(0, 0);
+    if (route.name === 'shadowing' || route.name === 'tokutei' || route.name === 'nghechinhta' || route.name === 'podcast') window.scrollTo(0, 0);
   }, [route.name]);
 
   const goHome = () => navigate(HREF.home);
 
-  if (route.name === 'shadowing') return <ShadowingPage />;
+  // key: đổi qua lại 2 trang sách thì dựng lại từ đầu (không giữ cuốn đang mở của trang kia)
+  if (route.name === 'shadowing' || route.name === 'tokutei') return <ShadowingPage key={route.name} trang={route.name} />;
   if (route.name === 'nghechinhta') return <DictationPage />;
   if (route.name === 'podcast') return <PodcastPage />;
 

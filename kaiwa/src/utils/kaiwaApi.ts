@@ -4,6 +4,7 @@
 // access token Supabase). Thử API chạy ở máy: đặt biến VITE_KAIWA_API khi build.
 // ---------------------------------------------------------
 import { waitForAuthUser, waitForSupabaseClient } from './authState';
+import { DATA_BASE } from './dataBase';
 
 const API: string = (import.meta.env.VITE_KAIWA_API || 'https://xh.doranihongo.com/dora-kaiwa').replace(/\/+$/, '');
 
@@ -88,8 +89,44 @@ async function post(path: string, body: Record<string, string>): Promise<Respons
   }
 }
 
+// Sách ĐANG SOẠN, chỉ xem thử ở máy: đọc public/kaiwa-local/ (đã .gitignore) và chỉ hiện khi chạy ở localhost.
+export const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+const isLocalBook = (book: string) => book.startsWith('tokutei');
+
+const fetchLocalJson = async (file: string): Promise<any> => {
+  const res = await fetch(`${DATA_BASE}/kaiwa-local/${file}`, { cache: 'no-store' }).catch(() => null);
+  return res?.ok ? res.json().catch(() => null) : null;
+};
+
+export type LocalBook = {
+  id: string;
+  title: string;
+  art: string;
+  mota: string;
+  bai: number;
+  parts: { title: string; lessonCount: number }[];
+  tuVung: string | null;
+  soTu: number;
+  soMau: number;
+};
+
+/** Danh sách sách đang soạn (public/kaiwa-local/books.json); không có thì rỗng. */
+export async function fetchLocalBookList(): Promise<LocalBook[]> {
+  const data = LOCAL_PREVIEW ? await fetchLocalJson('books.json') : null;
+  return Array.isArray(data) ? data : [];
+}
+
+async function fetchLocalBook(book: string): Promise<any[]> {
+  await waitForAuthUser();
+  const data = await fetchLocalJson(`sachkaiwa${book}.json`);
+  if (!Array.isArray(data)) throw new KaiwaError('missing');
+  // tiêu đề trang chi tiết = tên tiếng Việt như ở danh sách bài (KaiwaPracticeView đọc tieuDeVi)
+  return data.map((b: any) => (b?.tenDS ? { ...b, tieuDeVi: b.tenDS } : b));
+}
+
 /** Mảng bài của 1 cuốn (vd 'nameraka'). */
 export async function fetchKaiwaBook(book: string): Promise<any[]> {
+  if (LOCAL_PREVIEW && isLocalBook(book)) return fetchLocalBook(book);
   const res = await post('/data', { book });
   const data = await res.json().catch(() => null);
   if (!Array.isArray(data)) throw new KaiwaError('network');

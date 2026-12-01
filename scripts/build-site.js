@@ -7,6 +7,7 @@
  *   1. build-kaiwa.js: vite build app React trong kaiwa/ rồi chép vào public/kaiwa/
  *   2. Chép toàn bộ public/ sang site/ (trừ public/dist cũ của server)
  *   3. site/index.html = trang kaiwa (trước đây server trả file này cho "/")
+ *      + 4 TRANG THẬT: site/<trang>/index.html (sachkaiwa, tokutei, nghechinhta, videoshadowing)
  *   4. Minify site/js/*.js và site/css/*.css tại chỗ (esbuild transform, giữ
  *      nguyên tên biến top-level vì các script cổ điển dùng chung global)
  *   5. 404.html (về trang chủ, giống catch-all cũ của server) + .nojekyll
@@ -77,6 +78,21 @@ function rewriteHtml(file) {
 }
 
 for (const f of ["index.html", "kaiwa/index.html", "login.html"]) rewriteHtml(path.join(siteDir, f));
+
+// Mỗi trang công cụ có file HTML riêng (cùng nội dung trang chủ, khác tiêu đề); app chọn màn theo đường dẫn.
+// Tên thư mục PHẢI khớp PAGE_DIR ở kaiwa/src/utils/route.ts.
+const PAGES = {
+  sachkaiwa: "Sách kaiwa",
+  tokutei: "Tokutei",
+  nghechinhta: "Nghe chính tả",
+  videoshadowing: "Video shadowing",
+};
+const homeHtml = fs.readFileSync(path.join(siteDir, "index.html"), "utf8");
+for (const [dir, title] of Object.entries(PAGES)) {
+  if (!homeHtml.includes("<title>DORA KAIWA</title>")) throw new Error("Không thấy <title> trong index.html");
+  fs.mkdirSync(path.join(siteDir, dir), { recursive: true });
+  fs.writeFileSync(path.join(siteDir, dir, "index.html"), homeHtml.replace("<title>DORA KAIWA</title>", `<title>${title} - DORA KAIWA</title>`));
+}
 
 const manifestFile = path.join(siteDir, "manifest.json");
 if (SITE_BASE !== "/" && fs.existsSync(manifestFile)) {

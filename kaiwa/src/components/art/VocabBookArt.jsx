@@ -12,7 +12,7 @@ export const LEVEL_COVER = {
     bothu: ['#65A30D', '#3F6212'], // giáo trình "Bộ thủ" ở /kanji/ (đứng trước N5): xanh chanh riêng, không trùng cấp nào (tím #A855F7, vàng đồng, nâu, hồng sen user đều không chọn)
 };
 
-const TITLE = { trongtam: 'JLPT', minna: 'みんな', tango: '単語', mimikara: '耳から', kanji: '漢字', bothu: '部首', nguphap: '文法', dokkai: '読解', choukai: '聴解', kaiwa: '会話', chinhta: '書取' };
+const TITLE = { trongtam: 'JLPT', minna: 'みんな', tango: '単語', mimikara: '耳から', kanji: '漢字', bothu: '部首', nguphap: '文法', dokkai: '読解', choukai: '聴解', kaiwa: '会話', chinhta: '書取', tokutei: '特定' };
 const JP = "'Klee One','Noto Sans JP','Yu Gothic',sans-serif";
 
 // badge (tuỳ chọn): chữ ở huy hiệu góc dưới thay cho tên cấp (VD sách Kaiwa ghi số bài "42" vì mỗi cuốn trải qua nhiều cấp).
@@ -118,6 +118,15 @@ export default function VocabBookArt({ kind, level, className = '', badge = null
                 <path d="M79 123L75 131L89 123Z" fill="#FDE68A" />
                 <rect x="78" y="106" width="32" height="4.5" rx="2.25" fill={dark} fillOpacity="0.55" />
                 <rect x="78" y="114" width="20" height="4.5" rx="2.25" fill={dark} fillOpacity="0.3" />
+            </g>;
+            break;
+        case 'tokutei':
+            // Ngành nghề: mũ bảo hộ trên nền trắng.
+            motif = <g>
+                <rect x="56" y="74" width="64" height="52" rx="9" fill="white" />
+                <path d="M68 108a20 22 0 0 1 40 0z" fill="#FBBF24" stroke="#B45309" strokeWidth="2.5" strokeLinejoin="round" />
+                <rect x="83" y="82" width="10" height="26" rx="4" fill="#FDE68A" />
+                <rect x="62" y="106" width="52" height="9" rx="4.5" fill="#F59E0B" stroke="#B45309" strokeWidth="2" />
             </g>;
             break;
         case 'mimikara':

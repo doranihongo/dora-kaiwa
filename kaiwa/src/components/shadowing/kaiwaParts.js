@@ -165,6 +165,9 @@ export const PARTS_CONFIG = {
     ],
 };
 
+// Cách chia phần của sách đang soạn (xem thử ở máy) nạp từ public/kaiwa-local/books.json, không ghi cứng ở đây.
+export const registerParts = (level, parts) => { PARTS_CONFIG[level] = parts; };
+
 // Đơn vị đếm hiển thị (số trong danh sách phần, popup bài, thẻ sách): cuốn 200, 210 và hai cuốn 180 ghi "13 câu", cuốn 125 ghi "6 mẫu" (user 26/11), cuốn tượng thanh ghi "từ"; các cuốn khác "bài".
 const DON_VI = { '200cumsieungan': 'câu', '210cumsieungan': 'câu', '180bieudatcamxuc': 'câu', '180cachnoiquenthuoc': 'câu', '125maucaumorong': 'mẫu', 'tuongthanhtuonghinh': 'từ' };
 export const donViOf = (level) => DON_VI[level] || 'bài';

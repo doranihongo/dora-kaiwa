@@ -16,8 +16,8 @@ export default function DictationPage() {
     <div className="min-h-dvh bg-[#F0F6FF] relative overflow-x-hidden">
       <SiteNav active="nghechinhta" />
 
-      {/* pt-16: chừa chỗ thanh trên cố định. pb-20 lg:pb-0: chừa chỗ thanh tab dưới (chỉ điện thoại). */}
-      <main className="pt-16 pb-20 lg:pb-0">
+      {/* pt-16: chừa chỗ thanh trên cố định. */}
+      <main className="pt-16">
         <section className="max-w-5xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-10 pb-[calc(6rem+env(safe-area-inset-bottom))] sm:pt-14 sm:pb-24">
           <div className="text-center mb-10 sm:mb-14">
             <h1 className="text-3xl md:text-5xl font-bold tracking-tight leading-[1.05] uppercase text-[#1A2A54]">Nghe chính tả</h1>

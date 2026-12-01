@@ -8,3 +8,6 @@ site/
 # File test cho tính năng mở tài liệu bài học (kaiwa/src/context/CoursesContext.tsx)
 # - đặt tay ở đây để test local, không phải nội dung thật, không đẩy lên repo.
 public/kaiwa-files/
+
+# Sách kaiwa đang soạn, chỉ xem thử ở máy (kaiwa/src/utils/kaiwaApi.ts) - chưa đẩy lên repo công khai.
+public/kaiwa-local/

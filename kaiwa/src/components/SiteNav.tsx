@@ -2,15 +2,16 @@ import { ChevronLeft } from 'lucide-react';
 import UserAccountMenu from './UserAccountMenu';
 import { DATA_BASE } from '../utils/dataBase';
 import { HREF } from '../utils/route';
+import { LOCAL_PREVIEW } from '../utils/kaiwaApi';
 
 // =====================================================================================
 // THANH CÔNG CỤ DÙNG CHUNG của web - cùng thiết kế với KanjiNav.jsx của web Phá Đảo Tiếng Nhật
 // (phiên bản "centerTabs" mà /kaiwa/sach/ và /kaiwa/video/ bên đó dùng):
 //   - MÁY TÍNH (từ lg = 1024px): thanh cố định trên cùng, nền #F0F6FF, viền dưới #D3E4FC, chia 3 cột đều
 //     nhau: trái = nút "<" + logo, giữa = các tab dạng viên thuốc, phải = nút TRANG CHỦ + avatar tài khoản.
-//   - ĐIỆN THOẠI / iPad dọc (dưới lg): thanh trên gọn (nút "<", logo, TRANG CHỦ, avatar) + THANH TAB DƯỚI
-//     cố định ở đáy màn hình (nền trắng, kẻ dọc giữa các tab, chừa vùng an toàn iPhone).
-// Trang dùng thanh này phải để chỗ: <main className="pt-16 pb-20 lg:pb-0">.
+//   - ĐIỆN THOẠI / iPad dọc (dưới lg): chỉ thanh trên gọn (nút "<", logo, TRANG CHỦ / avatar). KHÔNG còn thanh tab
+//     dưới (user 01/12) - chuyển trang bằng thẻ "Công cụ học tập" ở trang chủ.
+// Trang dùng thanh này để chỗ: <main className="pt-16">.
 // Các màn toàn màn hình (popup luyện tập, buổi học...) có z-index cao hơn z-40 nên tự che thanh này,
 // không cần logic ẩn/hiện riêng.
 // =====================================================================================
@@ -19,10 +20,12 @@ import { HREF } from '../utils/route';
 const NAV_FONT_STYLE = { fontFamily: 'ui-sans-serif, system-ui, sans-serif' } as const;
 const NO_TAP = { WebkitTapHighlightColor: 'transparent' } as const;
 
-export type NavTabKey = 'shadowing' | 'nghechinhta' | 'podcast';
+export type NavTabKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
 
 export const NAV_TABS: { key: NavTabKey; label: string; href: string }[] = [
   { key: 'shadowing', label: 'Sách kaiwa', href: HREF.shadowing },
+  // Giáo trình Tokutei đang soạn: chỉ hiện khi chạy ở máy (xem utils/kaiwaApi.ts)
+  ...(LOCAL_PREVIEW ? [{ key: 'tokutei' as const, label: 'Tokutei', href: HREF.tokutei }] : []),
   { key: 'nghechinhta', label: 'Nghe chính tả', href: HREF.nghechinhta },
   { key: 'podcast', label: 'Video shadowing', href: HREF.podcast },
 ];
@@ -88,28 +91,6 @@ export default function SiteNav({ active = null }: { active?: NavTabKey | null }
         </div>
       </nav>
 
-      {/* THANH TAB DƯỚI - chỉ điện thoại + iPad dọc (dưới lg). Kẻ dọc ngắn (h-7) căn giữa trước mỗi tab trừ tab đầu. */}
-      <nav
-        className="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-[#D3E4FC] pb-[env(safe-area-inset-bottom)]"
-        style={{ boxShadow: '0 -4px 12px rgba(35, 55, 109, 0.08)', ...NAV_FONT_STYLE }}
-      >
-        <div className="grid h-16" style={{ gridTemplateColumns: `repeat(${NAV_TABS.length}, minmax(0, 1fr))` }}>
-          {NAV_TABS.map((t, index) => (
-            <a
-              key={t.key}
-              href={t.href}
-              aria-current={active === t.key ? 'page' : undefined}
-              style={NO_TAP}
-              className={`relative flex items-center justify-center px-2 text-sm font-bold whitespace-nowrap transition-colors ${
-                active === t.key ? 'text-[#2F7DF6]' : 'text-[#8B9BB8]'
-              }`}
-            >
-              {index > 0 && <span className="absolute left-0 top-1/2 -translate-y-1/2 h-7 w-px bg-gray-200" />}
-              {t.label}
-            </a>
-          ))}
-        </div>
-      </nav>
     </>
   );
 }

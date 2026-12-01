@@ -5,7 +5,7 @@ import {
 import SiteNav from '../components/SiteNav';
 import PodcastTopBar from '../components/podcast/PodcastTopBar';
 import { DATA_BASE } from '../utils/dataBase';
-import { navigate, HREF } from '../utils/route';
+import { navigate, HREF, routeHash } from '../utils/route';
 import {
   PodcastProgressMap, PodcastDisplayPrefs, loadPodcastProgress, savePodcastProgress, getPodcastEntry,
   withToggleSaved, withProgress, withClearedHistory, withClearedSaved, loadDisplayPrefs, saveDisplayPrefs,
@@ -342,8 +342,8 @@ function formatTime(totalSeconds: number): string {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
-// Địa chỉ nằm trong #hash của web: #/podcast/<mã YouTube> = xem video; #/podcast/ds/<mã> = trang xem TRỌN một danh sách phát.
-const hashParts = () => window.location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((p) => { try { return decodeURIComponent(p); } catch { return p; } });
+// Địa chỉ của trang: /videoshadowing/#<mã YouTube> = xem video; #ds/<mã> = trang xem TRỌN một danh sách phát (routeHash ghép thành #/podcast/...).
+const hashParts = () => routeHash().replace(/^#\/?/, '').split('/').filter(Boolean).map((p) => { try { return decodeURIComponent(p); } catch { return p; } });
 const hashId = () => {
   const p = hashParts();
   return p[0] === 'podcast' && YT_ID.test(p[1] || '') ? p[1] : null;
@@ -1046,7 +1046,7 @@ export default function PodcastPage() {
 
   return (
     <div className="min-h-dvh bg-[#F0F6FF] relative overflow-x-hidden no-scrollbar">
-      {/* Thanh công cụ: danh sách chính = SiteNav (tab Sách kaiwa / Nghe chính tả / Video shadowing + thanh tab dưới trên điện thoại).
+      {/* Thanh công cụ: danh sách chính = SiteNav (tab Sách kaiwa / Nghe chính tả / Video shadowing trên máy tính).
           Màn xem video / trang danh sách phát: chỉ GIỮ thanh trên (nút "<" về màn trước + logo), ẨN các nút chuyển trang (menu giữa trên máy tính,
           thanh tab đáy trên điện thoại) - như KanjiNav hideTopMenu + hideMobileTabs bên web Phá Đảo. */}
       {openId || plId
@@ -1056,7 +1056,7 @@ export default function PodcastPage() {
       {/* ===== MÀN DANH SÁCH: phần giới thiệu (hình minh hoạ + tiêu đề) -> Tiếp tục xem / Đã lưu -> các DANH SÁCH PHÁT ===== */}
       {/* Màn chính KHÔNG bị gỡ khỏi trang khi sang danh sách phát / video, chỉ ẩn (hidden): bấm "<" quay về là hiện lại NGAY, không dựng lại thẻ và ảnh bìa nên không chớp/giật. */}
       {(
-        <main className={`pt-16 pb-32 lg:pb-16 ${plId ? 'hidden' : ''}`}>
+        <main className={`pt-16 pb-16 ${plId ? 'hidden' : ''}`}>
           <section className="max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-10 pt-6 sm:pt-10">{/* máy tính: chừa lề rộng 2 bên, không sát mép màn hình (user 23/11) */}
             {/* Giới thiệu */}
             <div className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-white via-[#F5F9FF] to-[#DCEAFE] border border-[#D3E4FC] text-[#1A2A54] px-5 sm:px-10 pt-6 pb-7 sm:py-9 flex flex-col-reverse lg:flex-row items-center gap-3 lg:gap-8 shadow-sm">{/* tông SÁNG, không xanh đặc (user 23/11: chói) */}
@@ -1133,7 +1133,7 @@ export default function PodcastPage() {
 
       {/* ===== MÀN MỘT DANH SÁCH PHÁT: xem trọn mọi video của danh sách ===== */}
       {plId && (
-        <main className="pt-16 pb-24 lg:pb-12">
+        <main className="pt-16 pb-12">
           <section className="max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-10 pt-6 sm:pt-10">
             {listLoading ? (
               <div className="flex flex-col items-center justify-center gap-4 py-16">

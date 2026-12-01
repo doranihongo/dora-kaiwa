@@ -1,33 +1,34 @@
 import { useState, useEffect } from 'react';
-import { BookOpen, ChevronRight, MessageCircle, MessagesSquare, Lock, Unlock, Library, Users, X } from 'lucide-react';
+import { BookOpen, ChevronRight, MessageCircle, MessagesSquare, Lock, Unlock } from 'lucide-react';
 import { useCourses } from '../CoursesContext';
 import { isCourseAllowed } from '../utils/courses/courseAccess';
 import { waitForAuthUser } from '../utils/authState';
+import { LOCAL_PREVIEW, fetchLocalBookList } from '../utils/kaiwaApi';
 import { HREF } from '../utils/route';
 import useBodyScrollLock from '../hooks/useBodyScrollLock';
 import SiteNav from './SiteNav';
 import VocabBookArt from './art/VocabBookArt.jsx';
 import VideoArt from './art/KaiwaVideoArt.jsx';
 
-// 3 công cụ học - mỗi công cụ là 1 TRANG riêng (#/shadowing, #/nghechinhta, #/podcast), thẻ dạng "bìa sách"
+type ToolKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
+
+// Các công cụ học - mỗi công cụ là 1 TRANG riêng (#/shadowing, #/nghechinhta, #/podcast), thẻ dạng "bìa sách"
 // y hệt thẻ chọn của trang /kaiwa/ bên web Phá Đảo Tiếng Nhật (hình vẽ sẵn + tiêu đề + mô tả + dòng phụ).
-const LEARNING_TOOLS = [
+const LEARNING_TOOLS: { key: ToolKey; href: string; title: string; caption: string; meta: string }[] = [
   { key: 'shadowing', href: HREF.shadowing, title: 'Sách kaiwa', caption: 'Nhập vai hội thoại theo bài', meta: '11 giáo trình' },
+  // Giáo trình Tokutei đang soạn: chỉ hiện khi chạy ở máy. Dòng phụ đổi thành số ngành đang có (xem Home).
+  ...(LOCAL_PREVIEW ? [{ key: 'tokutei' as const, href: HREF.tokutei, title: 'Tokutei', caption: 'Hội thoại đi làm theo ngành', meta: 'Theo ngành nghề' }] : []),
   { key: 'nghechinhta', href: HREF.nghechinhta, title: 'Nghe chính tả', caption: 'Chép chính tả & đục lỗ', meta: 'Nghe và chép lại' },
   { key: 'podcast', href: HREF.podcast, title: 'Video', caption: 'Shadowing theo người bản xứ', meta: 'N5-N1' },
-] as const;
-
-const OTHER_ITEMS = [
-  { name: 'Tài liệu tham khảo', description: 'Thư viện tổng hợp', icon: Library },
-  { name: 'Nhóm học tập', description: 'Trao đổi, thảo luận', icon: Users },
 ];
 
 const CARD =
   'group bg-white rounded-2xl border border-[#D3E4FC] shadow-sm hover:shadow-md hover:-translate-y-1 transition-all';
 
-function ToolArt({ k }: { k: (typeof LEARNING_TOOLS)[number]['key'] }) {
+function ToolArt({ k }: { k: ToolKey }) {
   const cls = 'w-full h-full overflow-visible drop-shadow-lg';
   if (k === 'shadowing') return <VocabBookArt kind="kaiwa" level="n4" badge="10" className={cls} />;
+  if (k === 'tokutei') return <VocabBookArt kind="tokutei" level="n5" badge="技" className={cls} />;
   if (k === 'nghechinhta') return <VocabBookArt kind="chinhta" level="n3" badge="書" className={cls} />;
   return <VideoArt className={cls} />;
 }
@@ -35,8 +36,10 @@ function ToolArt({ k }: { k: (typeof LEARNING_TOOLS)[number]['key'] }) {
 export default function Home() {
   const { courses } = useCourses();
 
+  const [soNganh, setSoNganh] = useState(0); // số giáo trình Tokutei đang có ở máy
+  useEffect(() => { fetchLocalBookList().then((list) => setSoNganh(list.length)); }, []);
+
   const [showContactPopup, setShowContactPopup] = useState(false);
-  const [isDocsModalOpen, setIsDocsModalOpen] = useState(false);
 
   const [userRole, setUserRole] = useState<string | undefined>(undefined);
   // window.__authUser.allowedCourses (cột `allowed_courses` trong `profiles`) - xem
@@ -58,14 +61,13 @@ export default function Home() {
 
   // Khóa cuộn nền cho các popup do CHÍNH trang chủ dựng (hook dùng chung có đếm lượt, xem hooks/useBodyScrollLock.ts).
   useBodyScrollLock(showContactPopup);
-  useBodyScrollLock(isDocsModalOpen);
 
   return (
     <div className="min-h-dvh bg-[#F0F6FF] relative overflow-x-hidden">
       <SiteNav active={null} />
 
-      {/* pt-16: chừa chỗ thanh trên cố định. pb-20 lg:pb-0: chừa chỗ thanh tab dưới (chỉ điện thoại). */}
-      <main className="pt-16 pb-20 lg:pb-0 min-h-dvh flex flex-col">
+      {/* pt-16: chừa chỗ thanh trên cố định. */}
+      <main className="pt-16 min-h-dvh flex flex-col">
         <section className="max-w-5xl w-full mx-auto px-3.5 sm:px-6 lg:px-8 pt-10 pb-10 sm:pt-14 sm:pb-14 flex-1">
           {/* TIÊU ĐỀ - cỡ chữ/màu y hệt tiêu đề các trang của web Phá Đảo. */}
           <div className="text-center mb-10 sm:mb-14">
@@ -144,55 +146,25 @@ export default function Home() {
           <h2 className="mt-14 sm:mt-20 mb-4 sm:mb-6 text-center text-xl sm:text-2xl font-black uppercase tracking-tight text-[#1A2A54]">
             Công cụ học tập
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-5 lg:gap-6" aria-label="Công cụ học tập">
+          {/* Đủ 4 công cụ: 2 hàng x 2, hình nhỏ bên trái, tên + mô tả bên phải, rộng bằng hàng khóa học ở trên (user 01/12). Còn 3 công cụ (web thật): 3 cột như cũ. */}
+          <div className={`grid grid-cols-1 gap-3 sm:gap-5 lg:gap-6 ${LEARNING_TOOLS.length > 3 ? 'sm:grid-cols-2' : 'sm:grid-cols-3'}`} aria-label="Công cụ học tập">
             {LEARNING_TOOLS.map((tool) => (
               <a
                 key={tool.key}
                 href={tool.href}
                 style={{ WebkitTapHighlightColor: 'transparent' }}
-                className={`${CARD} p-4 sm:p-6 flex items-center gap-3 sm:flex-col sm:gap-4 w-full text-left sm:text-center`}
+                className={`${CARD} p-4 sm:p-5 flex items-center gap-3 sm:gap-4 w-full text-left ${LEARNING_TOOLS.length > 3 ? '' : 'sm:flex-col sm:text-center'}`}
               >
-                <span className="w-20 h-20 sm:w-28 sm:h-28 shrink-0 flex items-center justify-center transition-transform duration-300 group-hover:-rotate-3">
+                <span className={`w-20 h-20 shrink-0 flex items-center justify-center transition-transform duration-300 group-hover:-rotate-3 ${LEARNING_TOOLS.length > 3 ? 'sm:w-24 sm:h-24' : 'sm:w-28 sm:h-28'}`}>
                   <ToolArt k={tool.key} />
                 </span>
                 <span className="min-w-0 flex flex-col">
                   <h3 className="text-lg sm:text-xl font-black text-[#1A2A54] uppercase leading-tight">{tool.title}</h3>
                   <span className="mt-1 text-sm sm:text-base font-semibold text-[#5B6B85]">{tool.caption}</span>
-                  <span className="mt-1.5 text-[13px] sm:text-sm font-bold text-[#6B7A96]">{tool.meta}</span>
+                  <span className="mt-1.5 text-[13px] sm:text-sm font-bold text-[#6B7A96]">{tool.key === 'tokutei' && soNganh ? `${soNganh} ngành nghề` : tool.meta}</span>
                 </span>
               </a>
             ))}
-          </div>
-
-          {/* TÀI NGUYÊN & CỘNG ĐỒNG */}
-          <h2 className="mt-14 sm:mt-20 mb-4 sm:mb-6 text-center text-xl sm:text-2xl font-black uppercase tracking-tight text-[#1A2A54]">
-            Tài nguyên &amp; Cộng đồng
-          </h2>
-          <div className="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-5" aria-label="Tài nguyên và cộng đồng">
-            {OTHER_ITEMS.map((item) => {
-              const Icon = item.icon;
-              const open = () => {
-                if (item.name === 'Tài liệu tham khảo') setIsDocsModalOpen(true);
-                else if (item.name === 'Nhóm học tập') window.open('https://www.facebook.com/groups/thithujlptmienphi', '_blank');
-              };
-              return (
-                <button
-                  key={item.name}
-                  type="button"
-                  onClick={open}
-                  style={{ WebkitTapHighlightColor: 'transparent' }}
-                  className={`${CARD} p-4 flex items-center gap-4 w-full text-left`}
-                >
-                  <span className="w-12 h-12 shrink-0 rounded-xl bg-[#E3EEFF] text-[#2F7DF6] flex items-center justify-center group-hover:bg-[#2F7DF6] group-hover:text-white transition-colors">
-                    <Icon className="w-6 h-6" />
-                  </span>
-                  <span className="min-w-0">
-                    <span className="block text-base font-black text-[#1A2A54]">{item.name}</span>
-                    <span className="block mt-0.5 text-sm font-semibold text-[#5B6B85]">{item.description}</span>
-                  </span>
-                </button>
-              );
-            })}
           </div>
         </section>
 
@@ -211,52 +183,6 @@ export default function Home() {
           </div>
         </footer>
       </main>
-
-      {isDocsModalOpen && (
-        <div className="fixed inset-0 z-[200] flex items-center justify-center bg-[#1A2A54]/40 p-4 animate-in fade-in duration-200" onClick={() => setIsDocsModalOpen(false)}>
-          <div className="bg-white rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden border border-[#D3E4FC] flex flex-col max-h-[80vh]" onClick={(e) => e.stopPropagation()}>
-            <div className="p-4 border-b border-[#D3E4FC] flex justify-between items-center bg-[#F0F6FF]">
-              <h3 className="text-sm font-black text-[#1A2A54] uppercase flex items-center gap-2">
-                <Library className="w-5 h-5 text-[#2F7DF6]" />
-                Tài liệu học tập
-              </h3>
-              <button type="button" onClick={() => setIsDocsModalOpen(false)} aria-label="Đóng" className="text-[#6B7A96] hover:text-[#2F7DF6] p-1 rounded-lg hover:bg-[#E3EEFF] transition-colors">
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-
-            <div className="p-4 space-y-3 overflow-y-auto custom-scrollbar">
-              <a href="https://drive.google.com/drive/folders/19JT79eX8-xn6jweibSj8vzxnugJwjI4C" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3 rounded-xl border border-[#D3E4FC] hover:border-[#2F7DF6] hover:bg-[#F0F6FF] transition-all group">
-                <div className="w-10 h-10 bg-[#E3EEFF] text-[#2F7DF6] rounded-lg flex items-center justify-center flex-shrink-0">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
-                </div>
-                <div className="flex-1 min-w-0">
-                  <p className="text-sm font-bold text-[#1A2A54] truncate pb-1">Sách luyện đề JLPT (N5-N1)</p>
-                  <p className="text-[10px] font-semibold text-[#6B7A96]">15 quyển</p>
-                </div>
-                <svg className="w-4 h-4 text-[#8B9BB8] group-hover:text-[#2F7DF6]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-
-              <a href="https://www.facebook.com/groups/thithujlptmienphi" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3 rounded-xl border border-[#D3E4FC] hover:border-[#2F7DF6] hover:bg-[#F0F6FF] transition-all group">
-                <div className="w-10 h-10 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Users className="w-5 h-5" />
-                </div>
-                <div className="flex-1 min-w-0">
-                  <p className="text-sm font-bold text-[#1A2A54] truncate pb-1">Hàng trăm tài liệu khác...</p>
-                  <p className="text-[10px] font-semibold text-[#6B7A96]">Tham gia nhóm tự học</p>
-                </div>
-                <svg className="w-4 h-4 text-[#8B9BB8] group-hover:text-[#2F7DF6]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-
-            <div className="p-4 pt-2">
-              <button type="button" onClick={() => setIsDocsModalOpen(false)} className="w-full py-3 bg-[#2F7DF6] hover:bg-[#1E5FD9] text-white text-sm font-bold rounded-xl shadow-md transition-all active:scale-95">
-                ĐÓNG
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
 
       {showContactPopup && (
         <div className="fixed inset-0 bg-[#1A2A54]/40 z-[9999] flex items-center justify-center p-4" onClick={() => setShowContactPopup(false)}>
