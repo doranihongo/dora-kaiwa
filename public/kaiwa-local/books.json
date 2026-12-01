@@ -1,0 +1,798 @@
+[
+ {
+  "id": "tokuteithucpham",
+  "title": "Chế biến thực phẩm",
+  "art": "食品",
+  "mota": "Hội thoại trong xưởng thực phẩm cho thực tập sinh: mới sang Nhật, ngày đầu đi làm, vệ sinh trước khi vào xưởng, dây chuyền, sự cố, an toàn, xin nghỉ. Mỗi bài có phần giải thích mẫu câu.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 6
+   },
+   {
+    "title": "Trước khi vào xưởng",
+    "lessonCount": 7
+   },
+   {
+    "title": "Làm việc trên dây chuyền",
+    "lessonCount": 13
+   },
+   {
+    "title": "Giữ vệ sinh thực phẩm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Sự cố và báo cáo",
+    "lessonCount": 5
+   },
+   {
+    "title": "An toàn và cấp cứu",
+    "lessonCount": 7
+   },
+   {
+    "title": "Dọn dẹp và kết thúc ca",
+    "lessonCount": 3
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung.html",
+  "soTu": 429,
+  "soMau": 192
+ },
+ {
+  "id": "tokuteixaydung",
+  "title": "Xây dựng",
+  "art": "建設",
+  "mota": "Hội thoại tiếng Nhật dùng hằng ngày trên công trường: an toàn, giàn giáo, khung nhà, hoàn thiện, điện nước và thiết bị, đào đất, làm đường, máy móc và sự cố. Giải thích bằng tiếng Việt, dành cho thực tập sinh và lao động kỹ năng đặc định trình độ N5-N4.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 6
+   },
+   {
+    "title": "An toàn trước khi làm",
+    "lessonCount": 6
+   },
+   {
+    "title": "Giàn giáo, khung nhà",
+    "lessonCount": 11
+   },
+   {
+    "title": "Hoàn thiện, phá dỡ",
+    "lessonCount": 5
+   },
+   {
+    "title": "Điện, nước, thiết bị",
+    "lessonCount": 4
+   },
+   {
+    "title": "Đất, đường, máy móc",
+    "lessonCount": 6
+   },
+   {
+    "title": "Phối hợp và sự cố",
+    "lessonCount": 8
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-xay-dung.html",
+  "soTu": 249,
+  "soMau": 217
+ },
+ {
+  "id": "tokuteiholy",
+  "title": "Hộ lý (Kaigo)",
+  "art": "介護",
+  "mota": "Hội thoại tiếng Nhật cho nghề chăm sóc: nói lịch sự với người được chăm sóc, nói ngắn gọn với đồng nghiệp, từ ngày đầu, ăn uống, vệ sinh, tắm, ca đêm, sa sút trí tuệ, sự cố đến dịch vụ ban ngày, tại nhà và bàn giao. Quy định và phân việc tùy từng cơ sở.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Nói chuyện với cụ",
+    "lessonCount": 5
+   },
+   {
+    "title": "Ăn uống và vệ sinh",
+    "lessonCount": 6
+   },
+   {
+    "title": "Tắm, mặc, di chuyển",
+    "lessonCount": 6
+   },
+   {
+    "title": "Sức khỏe và ca đêm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Sa sút trí tuệ",
+    "lessonCount": 4
+   },
+   {
+    "title": "Sự cố và khẩn cấp",
+    "lessonCount": 6
+   },
+   {
+    "title": "Nhiều loại dịch vụ",
+    "lessonCount": 6
+   },
+   {
+    "title": "Ghi chép, bàn giao",
+    "lessonCount": 3
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-ho-ly.html",
+  "soTu": 246,
+  "soMau": 200
+ },
+ {
+  "id": "tokuteinongnghiep",
+  "title": "Nông nghiệp",
+  "art": "農業",
+  "mota": "Hội thoại tiếng Nhật cho người làm trồng trọt (nhà kính, rau màu, lúa, cây ăn quả) và chăn nuôi (bò sữa, bò thịt, lợn, gà) ở Nhật: từ ngày đầu đi làm đến phòng dịch và xử lý sự cố. Giải thích tiếng Việt, trình độ N5-N4.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 6
+   },
+   {
+    "title": "Chuẩn bị trước khi làm",
+    "lessonCount": 3
+   },
+   {
+    "title": "Gieo trồng, chăm sóc",
+    "lessonCount": 7
+   },
+   {
+    "title": "Thuốc và máy nông cụ",
+    "lessonCount": 5
+   },
+   {
+    "title": "Thu hoạch, đóng gói",
+    "lessonCount": 4
+   },
+   {
+    "title": "Lúa, hoa màu, cây quả",
+    "lessonCount": 5
+   },
+   {
+    "title": "Bò sữa và bò thịt",
+    "lessonCount": 5
+   },
+   {
+    "title": "Lợn, gà và phòng dịch",
+    "lessonCount": 7
+   },
+   {
+    "title": "Sự cố và bàn giao",
+    "lessonCount": 4
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-nong-nghiep.html",
+  "soTu": 246,
+  "soMau": 225
+ },
+ {
+  "id": "tokuteivatlieu",
+  "title": "Gia công kim loại",
+  "art": "素形材",
+  "mota": "Hội thoại cho xưởng đúc, rèn, đúc áp lực, nhiệt luyện, dập, tôn tấm, kết cấu thép, cắt gọt, đo kiểm, hàn, sơn, hoàn thiện, mạ và xử lý bề mặt. Từ năm 2022, lĩnh vực 素形材産業 đã được gộp cùng hai lĩnh vực chế tạo khác thành một lĩnh vực (nay gọi là 工業製品製造業); sách này tách riêng phần vật liệu và gia công kim loại.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "An toàn và 5S",
+    "lessonCount": 5
+   },
+   {
+    "title": "Đúc, rèn, nhiệt luyện",
+    "lessonCount": 8
+   },
+   {
+    "title": "Dập, tôn, kết cấu thép",
+    "lessonCount": 6
+   },
+   {
+    "title": "Cắt gọt và đo kiểm",
+    "lessonCount": 7
+   },
+   {
+    "title": "Hàn, sơn, hoàn thiện",
+    "lessonCount": 6
+   },
+   {
+    "title": "Mạ và xử lý bề mặt",
+    "lessonCount": 4
+   },
+   {
+    "title": "Sự cố và giao ca",
+    "lessonCount": 5
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-vat-lieu.html",
+  "soTu": 249,
+  "soMau": 233
+ },
+ {
+  "id": "tokuteinhahang",
+  "title": "Nhà hàng",
+  "art": "外食",
+  "mota": "Hội thoại tiếng Nhật cho người làm ở quán ăn, nhà hàng: vệ sinh, nấu ăn, rửa dọn, tiếp khách, tính tiền, xử lý sự cố, quản lý cửa hàng và an toàn. Giải thích bằng tiếng Việt, có furigana.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 6
+   },
+   {
+    "title": "Vệ sinh và sơ chế",
+    "lessonCount": 6
+   },
+   {
+    "title": "Nấu ăn trong bếp",
+    "lessonCount": 6
+   },
+   {
+    "title": "Rửa dọn, đóng quán",
+    "lessonCount": 4
+   },
+   {
+    "title": "Đón khách, phục vụ",
+    "lessonCount": 6
+   },
+   {
+    "title": "Tính tiền và sự cố",
+    "lessonCount": 8
+   },
+   {
+    "title": "Quản lý cửa hàng",
+    "lessonCount": 5
+   },
+   {
+    "title": "Tai nạn, khẩn cấp",
+    "lessonCount": 5
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-nha-hang.html",
+  "soTu": 250,
+  "soMau": 246
+ },
+ {
+  "id": "tokuteidientu",
+  "title": "Điện, điện tử",
+  "art": "電子",
+  "mota": "Hội thoại cho xưởng lắp ráp thiết bị điện, điện tử: chống tĩnh điện, phòng sạch, hàn thiếc, bảng mạch, dây điện, siết vít, kiểm tra, truy xuất lô và an toàn điện. Từ năm 2022, ngành này đã được gộp cùng hai lĩnh vực chế tạo khác thành một lĩnh vực, nay gọi là 工業製品製造業 (nhóm công việc 電気電子機器組立て); sách này tách riêng phần điện, điện tử.",
+  "bai": 70,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Chuẩn bị và chống tĩnh điện",
+    "lessonCount": 5
+   },
+   {
+    "title": "Hàn thiếc và bảng mạch",
+    "lessonCount": 7
+   },
+   {
+    "title": "Dây điện và lắp ráp",
+    "lessonCount": 9
+   },
+   {
+    "title": "Kiểm tra và chất lượng",
+    "lessonCount": 6
+   },
+   {
+    "title": "Dây chuyền và giao ca",
+    "lessonCount": 5
+   },
+   {
+    "title": "Làm bảng mạch và tạo hình nhựa",
+    "lessonCount": 5
+   },
+   {
+    "title": "An toàn và sự cố",
+    "lessonCount": 5
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-dien-tu.html",
+  "soTu": 235,
+  "soMau": 252
+ },
+ {
+  "id": "tokuteimaymoc",
+  "title": "Máy công nghiệp",
+  "art": "機械",
+  "mota": "Hội thoại cho xưởng chế tạo máy: đọc bản vẽ, đo kiểm, gia công tay, lắp ráp cơ khí, khí nén, thủy lực, đi dây trên máy, chạy thử, bảo trì, cẩu hàng và xuất hàng. Từ năm 2022, lĩnh vực 産業機械製造業 đã được gộp cùng hai lĩnh vực chế tạo khác thành một lĩnh vực (nay gọi là 工業製品製造業); sách này vẫn tách riêng phần chế tạo máy.",
+  "bai": 70,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "An toàn và chuẩn bị",
+    "lessonCount": 5
+   },
+   {
+    "title": "Bản vẽ và đo kiểm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Gia công tay và hoàn thiện",
+    "lessonCount": 5
+   },
+   {
+    "title": "Lắp ráp cơ khí",
+    "lessonCount": 7
+   },
+   {
+    "title": "Khí nén, thủy lực, điện",
+    "lessonCount": 5
+   },
+   {
+    "title": "Chạy thử, kiểm tra và bảo trì",
+    "lessonCount": 8
+   },
+   {
+    "title": "Cẩu chuyển, xuất hàng và sự cố",
+    "lessonCount": 7
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-may-moc.html",
+  "soTu": 241,
+  "soMau": 241
+ },
+ {
+  "id": "tokuteivesinh",
+  "title": "Vệ sinh tòa nhà",
+  "art": "清掃",
+  "mota": "Hội thoại tiếng Nhật cho công việc vệ sinh tòa nhà: văn phòng, khách sạn, bệnh viện, trung tâm thương mại; từ ngày đầu đi làm đến dụng cụ, hóa chất, sàn, kính, toilet, phòng khách và an toàn.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Chuẩn bị và hóa chất",
+    "lessonCount": 5
+   },
+   {
+    "title": "Vệ sinh sàn",
+    "lessonCount": 9
+   },
+   {
+    "title": "Kính, tường, toilet",
+    "lessonCount": 6
+   },
+   {
+    "title": "Các khu vực và rác",
+    "lessonCount": 7
+   },
+   {
+    "title": "Phòng khách sạn",
+    "lessonCount": 5
+   },
+   {
+    "title": "Giao tiếp và an ninh",
+    "lessonCount": 4
+   },
+   {
+    "title": "An toàn và kết ca",
+    "lessonCount": 5
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-ve-sinh.html",
+  "soTu": 240,
+  "soMau": 248
+ },
+ {
+  "id": "tokuteikhachsan",
+  "title": "Khách sạn, ryokan",
+  "art": "宿泊",
+  "mota": "Hội thoại công việc hằng ngày ở khách sạn và ryokan cho thực tập sinh, lao động 特定技能: lễ tân, điện thoại đặt phòng, sảnh, buồng phòng, ryokan, ăn sáng và tiệc, quảng bá, khiếu nại và khẩn cấp. Câu nói với khách là kính ngữ cố định, nên học thuộc cả câu.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Phục vụ cơ bản",
+    "lessonCount": 4
+   },
+   {
+    "title": "Quầy lễ tân",
+    "lessonCount": 6
+   },
+   {
+    "title": "Điện thoại, đặt phòng",
+    "lessonCount": 4
+   },
+   {
+    "title": "Sảnh và hướng dẫn",
+    "lessonCount": 5
+   },
+   {
+    "title": "Buồng phòng",
+    "lessonCount": 4
+   },
+   {
+    "title": "Việc ở ryokan",
+    "lessonCount": 4
+   },
+   {
+    "title": "Ăn sáng và tiệc",
+    "lessonCount": 5
+   },
+   {
+    "title": "Kế hoạch, quảng bá",
+    "lessonCount": 3
+   },
+   {
+    "title": "Sự cố, khẩn cấp",
+    "lessonCount": 6
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-khach-san.html",
+  "soTu": 209,
+  "soMau": 261
+ },
+ {
+  "id": "tokuteingunghiep",
+  "title": "Ngư nghiệp",
+  "art": "漁業",
+  "mota": "Hội thoại dùng hằng ngày cho nghề đánh bắt và nuôi trồng thủy sản: trên tàu, ở cảng, ở lồng bè và trại nuôi. Từ ngày đầu đi làm đến xử lý tai nạn trên biển.",
+  "bai": 69,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Chuẩn bị ra khơi",
+    "lessonCount": 6
+   },
+   {
+    "title": "Đánh bắt bằng lưới",
+    "lessonCount": 7
+   },
+   {
+    "title": "Nghề câu",
+    "lessonCount": 5
+   },
+   {
+    "title": "Giữ tươi và việc ở cảng",
+    "lessonCount": 4
+   },
+   {
+    "title": "Nuôi cá lồng bè",
+    "lessonCount": 6
+   },
+   {
+    "title": "Nuôi hàu, điệp, rong biển",
+    "lessonCount": 6
+   },
+   {
+    "title": "Đời sống và tai nạn trên biển",
+    "lessonCount": 7
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-ngu-nghiep.html",
+  "soTu": 246,
+  "soMau": 205
+ },
+ {
+  "id": "tokuteidongtau",
+  "title": "Đóng tàu",
+  "art": "造船",
+  "mota": "Hội thoại tiếng Nhật trong xưởng đóng tàu và xưởng thiết bị tàu thủy: an toàn, gia công và hàn vỏ, cẩu và giàn giáo, sơn, đường ống, máy, điện, két kín và sự cố. Bao quát 3 nhóm nghiệp vụ: đóng tàu, máy tàu thủy, thiết bị điện và điện tử tàu thủy.",
+  "bai": 70,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "An toàn xưởng tàu",
+    "lessonCount": 4
+   },
+   {
+    "title": "Gia công và hàn vỏ tàu",
+    "lessonCount": 7
+   },
+   {
+    "title": "Cẩu, giàn giáo và đà tàu",
+    "lessonCount": 6
+   },
+   {
+    "title": "Sơn, đường ống và trang bị",
+    "lessonCount": 6
+   },
+   {
+    "title": "Máy tàu thủy",
+    "lessonCount": 7
+   },
+   {
+    "title": "Điện và điện tử tàu thủy",
+    "lessonCount": 5
+   },
+   {
+    "title": "Két kín, sự cố và kết ca",
+    "lessonCount": 7
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-dong-tau.html",
+  "soTu": 242,
+  "soMau": 200
+ },
+ {
+  "id": "tokuteioto",
+  "title": "Sửa chữa ô tô",
+  "art": "整備",
+  "mota": "Hội thoại tiếng Nhật cho người làm bảo dưỡng, sửa chữa ô tô: từ ngày đầu vào xưởng, đón khách, kiểm tra xe, thay dầu, lốp, phanh, điện và chẩn đoán đến gò sơn thân vỏ, phụ tùng, hồ sơ và xử lý sự cố.",
+  "bai": 70,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 5
+   },
+   {
+    "title": "Chuẩn bị và an toàn",
+    "lessonCount": 6
+   },
+   {
+    "title": "Đón khách, giao xe",
+    "lessonCount": 5
+   },
+   {
+    "title": "Kiểm tra xe",
+    "lessonCount": 6
+   },
+   {
+    "title": "Dầu, lốp và phanh",
+    "lessonCount": 6
+   },
+   {
+    "title": "Máy, gầm và điện",
+    "lessonCount": 7
+   },
+   {
+    "title": "Thân vỏ: gò và sơn",
+    "lessonCount": 4
+   },
+   {
+    "title": "Phụ tùng và hồ sơ",
+    "lessonCount": 4
+   },
+   {
+    "title": "Sự cố và khẩn cấp",
+    "lessonCount": 4
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-o-to.html",
+  "soTu": 228,
+  "soMau": 245
+ },
+ {
+  "id": "tokuteihangkhong",
+  "title": "Hàng không",
+  "art": "航空",
+  "mota": "Hội thoại đi làm cho ngành hàng không, gồm phục vụ mặt đất ở sân bay (空港グランドハンドリング) và bảo dưỡng máy bay (航空機整備): từ ngày đầu, quy tắc khu bay, hành lý, đón và đẩy máy bay, dọn khoang, bảo dưỡng đến sự cố và bàn giao.",
+  "bai": 70,
+  "parts": [
+   {
+    "title": "Mới sang Nhật",
+    "lessonCount": 7
+   },
+   {
+    "title": "Ngày đầu đi làm",
+    "lessonCount": 6
+   },
+   {
+    "title": "An toàn ở khu bay",
+    "lessonCount": 6
+   },
+   {
+    "title": "Hành lý và hàng hóa",
+    "lessonCount": 6
+   },
+   {
+    "title": "Đón và đẩy máy bay",
+    "lessonCount": 6
+   },
+   {
+    "title": "Khoang và dịch vụ máy",
+    "lessonCount": 6
+   },
+   {
+    "title": "Bảo dưỡng: cơ bản",
+    "lessonCount": 6
+   },
+   {
+    "title": "Thân máy, động cơ, hồ sơ",
+    "lessonCount": 6
+   },
+   {
+    "title": "Sự cố và bàn giao",
+    "lessonCount": 5
+   },
+   {
+    "title": "Xin phép, trao đổi",
+    "lessonCount": 10
+   },
+   {
+    "title": "Thi cử, đổi giai đoạn",
+    "lessonCount": 6
+   }
+  ],
+  "tuVung": "tu-vung-hang-khong.html",
+  "soTu": 246,
+  "soMau": 226
+ }
+]

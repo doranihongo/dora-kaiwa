@@ -2,7 +2,6 @@ import { ChevronLeft } from 'lucide-react';
 import UserAccountMenu from './UserAccountMenu';
 import { DATA_BASE } from '../utils/dataBase';
 import { HREF } from '../utils/route';
-import { LOCAL_PREVIEW } from '../utils/kaiwaApi';
 
 // =====================================================================================
 // THANH CÔNG CỤ DÙNG CHUNG của web - cùng thiết kế với KanjiNav.jsx của web Phá Đảo Tiếng Nhật
@@ -24,8 +23,7 @@ export type NavTabKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
 
 export const NAV_TABS: { key: NavTabKey; label: string; href: string }[] = [
   { key: 'shadowing', label: 'Sách kaiwa', href: HREF.shadowing },
-  // Giáo trình Tokutei đang soạn: chỉ hiện khi chạy ở máy (xem utils/kaiwaApi.ts)
-  ...(LOCAL_PREVIEW ? [{ key: 'tokutei' as const, label: 'Tokutei', href: HREF.tokutei }] : []),
+  { key: 'tokutei', label: 'Tokutei', href: HREF.tokutei },
   { key: 'nghechinhta', label: 'Nghe chính tả', href: HREF.nghechinhta },
   { key: 'podcast', label: 'Video shadowing', href: HREF.podcast },
 ];

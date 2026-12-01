@@ -3,7 +3,7 @@ import { BookOpen, ChevronRight, MessageCircle, MessagesSquare, Lock, Unlock } f
 import { useCourses } from '../CoursesContext';
 import { isCourseAllowed } from '../utils/courses/courseAccess';
 import { waitForAuthUser } from '../utils/authState';
-import { LOCAL_PREVIEW, fetchLocalBookList } from '../utils/kaiwaApi';
+import { fetchLocalBookList } from '../utils/kaiwaApi';
 import { HREF } from '../utils/route';
 import useBodyScrollLock from '../hooks/useBodyScrollLock';
 import SiteNav from './SiteNav';
@@ -16,8 +16,8 @@ type ToolKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
 // y hệt thẻ chọn của trang /kaiwa/ bên web Phá Đảo Tiếng Nhật (hình vẽ sẵn + tiêu đề + mô tả + dòng phụ).
 const LEARNING_TOOLS: { key: ToolKey; href: string; title: string; caption: string; meta: string }[] = [
   { key: 'shadowing', href: HREF.shadowing, title: 'Sách kaiwa', caption: 'Nhập vai hội thoại theo bài', meta: '11 giáo trình' },
-  // Giáo trình Tokutei đang soạn: chỉ hiện khi chạy ở máy. Dòng phụ đổi thành số ngành đang có (xem Home).
-  ...(LOCAL_PREVIEW ? [{ key: 'tokutei' as const, href: HREF.tokutei, title: 'Tokutei', caption: 'Hội thoại đi làm theo ngành', meta: 'Theo ngành nghề' }] : []),
+  // Giáo trình Tokutei: dòng phụ đổi thành số ngành đang có (xem Home).
+  { key: 'tokutei', href: HREF.tokutei, title: 'Tokutei', caption: 'Hội thoại đi làm theo ngành', meta: 'Theo ngành nghề' },
   { key: 'nghechinhta', href: HREF.nghechinhta, title: 'Nghe chính tả', caption: 'Chép chính tả & đục lỗ', meta: 'Nghe và chép lại' },
   { key: 'podcast', href: HREF.podcast, title: 'Video', caption: 'Shadowing theo người bản xứ', meta: 'N5-N1' },
 ];

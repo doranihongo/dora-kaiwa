@@ -89,8 +89,7 @@ async function post(path: string, body: Record<string, string>): Promise<Respons
   }
 }
 
-// Sách ĐANG SOẠN, chỉ xem thử ở máy: đọc public/kaiwa-local/ (đã .gitignore) và chỉ hiện khi chạy ở localhost.
-export const LOCAL_PREVIEW = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+// Giáo trình Tokutei (id bắt đầu bằng "tokutei"): dữ liệu là file tĩnh public/kaiwa-local/ (books.json + sachkaiwa<id>.json), không qua VPS.
 const isLocalBook = (book: string) => book.startsWith('tokutei');
 
 const fetchLocalJson = async (file: string): Promise<any> => {
@@ -112,7 +111,7 @@ export type LocalBook = {
 
 /** Danh sách sách đang soạn (public/kaiwa-local/books.json); không có thì rỗng. */
 export async function fetchLocalBookList(): Promise<LocalBook[]> {
-  const data = LOCAL_PREVIEW ? await fetchLocalJson('books.json') : null;
+  const data = await fetchLocalJson('books.json');
   return Array.isArray(data) ? data : [];
 }
 
@@ -126,7 +125,7 @@ async function fetchLocalBook(book: string): Promise<any[]> {
 
 /** Mảng bài của 1 cuốn (vd 'nameraka'). */
 export async function fetchKaiwaBook(book: string): Promise<any[]> {
-  if (LOCAL_PREVIEW && isLocalBook(book)) return fetchLocalBook(book);
+  if (isLocalBook(book)) return fetchLocalBook(book);
   const res = await post('/data', { book });
   const data = await res.json().catch(() => null);
   if (!Array.isArray(data)) throw new KaiwaError('network');

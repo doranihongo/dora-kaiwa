@@ -9,5 +9,8 @@ site/
 # - đặt tay ở đây để test local, không phải nội dung thật, không đẩy lên repo.
 public/kaiwa-files/
 
-# Sách kaiwa đang soạn, chỉ xem thử ở máy (kaiwa/src/utils/kaiwaApi.ts) - chưa đẩy lên repo công khai.
-public/kaiwa-local/
+# Giáo trình Tokutei (user 01/12 cho lên công khai): chỉ đẩy books.json + sachkaiwatokutei*.json mà web đọc (kaiwa/src/utils/kaiwaApi.ts).
+# Nguồn bài (nguon/), công cụ dựng, trang từ vựng / soát lỗi ở cùng thư mục vẫn chỉ nằm ở máy.
+public/kaiwa-local/*
+!public/kaiwa-local/books.json
+!public/kaiwa-local/sachkaiwatokutei*.json
