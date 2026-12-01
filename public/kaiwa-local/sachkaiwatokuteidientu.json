@@ -4,8 +4,8 @@
   "title": "1. 空港に着く(入国審査と出迎え)",
   "titleF": "1. [空港](くうこう)に[着](つ)く([入国審査](にゅうこくしんさ)と[出迎](でむか)え)",
   "translation": "Đến sân bay: nhập cảnh, nhận thẻ cư trú, gặp người đón",
-  "explanation": "Mục tiêu: qua cửa nhập cảnh, nhận thẻ cư trú, tìm đúng người đón.\nLưu ý:\n• Khi nhập cảnh, người từ 16 tuổi phải lấy vân tay và chụp ảnh.\n• Sân bay lớn (như Narita, Haneda, Kansai) cấp thẻ cư trú ngay.\n• Sân bay khác cấp sau khi đăng ký địa chỉ.\n• Hãy luôn mang thẻ theo người.\n• Mất thì xin cấp lại trong 14 ngày.\n• Công ty, nghiệp đoàn không được giữ hộ chiếu, thẻ của bạn.\n• Thực tập sinh thường do nghiệp đoàn đón.\n• Người 特定技能1号 do công ty hoặc cơ quan hỗ trợ đón.",
-  "explanationF": "Mục tiêu: qua cửa nhập cảnh, nhận thẻ cư trú, tìm đúng người đón.\nLưu ý:\n• Khi nhập cảnh, người từ 16 tuổi phải lấy vân tay và chụp ảnh.\n• Sân bay lớn (như Narita, Haneda, Kansai) cấp thẻ cư trú ngay.\n• Sân bay khác cấp sau khi đăng ký địa chỉ.\n• Hãy luôn mang thẻ theo người.\n• Mất thì xin cấp lại trong 14 ngày.\n• Công ty, nghiệp đoàn không được giữ hộ chiếu, thẻ của bạn.\n• Thực tập sinh thường do nghiệp đoàn đón.\n• Người [特定技能](とくていぎのう)1[号](ごう) do công ty hoặc cơ quan hỗ trợ đón.",
+  "explanation": "Mục tiêu: qua cửa nhập cảnh, nhận thẻ cư trú, tìm đúng người đón.\nLưu ý:\n• Khi nhập cảnh, người từ 16 tuổi phải lấy vân tay và chụp ảnh.\n• Sân bay lớn (như Narita, Haneda, Kansai) cấp thẻ cư trú ngay; sân bay khác cấp sau khi đăng ký địa chỉ. Hãy luôn mang thẻ theo người; mất thì xin cấp lại trong 14 ngày.\n• Công ty, nghiệp đoàn không được giữ hộ chiếu, thẻ của bạn.\n• Thực tập sinh thường do nghiệp đoàn đón; người 特定技能1号 do công ty hoặc cơ quan hỗ trợ đón.",
+  "explanationF": "Mục tiêu: qua cửa nhập cảnh, nhận thẻ cư trú, tìm đúng người đón.\nLưu ý:\n• Khi nhập cảnh, người từ 16 tuổi phải lấy vân tay và chụp ảnh.\n• Sân bay lớn (như Narita, Haneda, Kansai) cấp thẻ cư trú ngay; sân bay khác cấp sau khi đăng ký địa chỉ. Hãy luôn mang thẻ theo người; mất thì xin cấp lại trong 14 ngày.\n• Công ty, nghiệp đoàn không được giữ hộ chiếu, thẻ của bạn.\n• Thực tập sinh thường do nghiệp đoàn đón; người [特定技能](とくていぎのう)1[号](ごう) do công ty hoặc cơ quan hỗ trợ đón.",
   "vai": {
    "A": "Cán bộ nhập cảnh",
    "B": "Minh",
@@ -171,8 +171,8 @@
   "title": "2. 入国後講習",
   "titleF": "2. [入国後講習](にゅうこくごこうしゅう)",
   "translation": "Khóa học sau khi nhập cảnh (trước khi vào làm)",
-  "explanation": "Mục tiêu: nghe hiểu lịch học, biết hỏi lại và hỏi người liên lạc.\nLưu ý:\n• Trước khi đi làm, thực tập sinh qua nghiệp đoàn học một khóa tập trung: tiếng Nhật, cuộc sống ở Nhật, luật bảo vệ người lao động và kiến thức về nghề.\n• Trong thời gian học, công ty không được bắt bạn đi làm.\n• Nếu bạn phải tự trả tiền ăn, ở thì được nhận trợ cấp học ít nhất bằng số tiền đó.\n• Người làm 特定技能1号 không bắt buộc học khóa này, nhưng vẫn được hướng dẫn bằng thứ tiếng bạn hiểu.",
-  "explanationF": "Mục tiêu: nghe hiểu lịch học, biết hỏi lại và hỏi người liên lạc.\nLưu ý:\n• Trước khi đi làm, thực tập sinh qua nghiệp đoàn học một khóa tập trung: tiếng Nhật, cuộc sống ở Nhật, luật bảo vệ người lao động và kiến thức về nghề.\n• Trong thời gian học, công ty không được bắt bạn đi làm.\n• Nếu bạn phải tự trả tiền ăn, ở thì được nhận trợ cấp học ít nhất bằng số tiền đó.\n• Người làm [特定技能](とくていぎのう)1[号](ごう) không bắt buộc học khóa này, nhưng vẫn được hướng dẫn bằng thứ tiếng bạn hiểu.",
+  "explanation": "Mục tiêu: nghe hiểu lịch học, biết hỏi lại và hỏi người liên lạc.\nLưu ý:\n• Trước khi đi làm, thực tập sinh qua nghiệp đoàn học một khóa tập trung: tiếng Nhật, cuộc sống ở Nhật, luật bảo vệ người lao động và kiến thức về nghề.\n• Trong thời gian học, công ty không được bắt bạn đi làm. Nếu bạn phải tự trả tiền ăn, ở thì được nhận trợ cấp học ít nhất bằng số tiền đó.\n• Người làm 特定技能1号 không bắt buộc học khóa này, nhưng vẫn được hướng dẫn bằng thứ tiếng bạn hiểu.",
+  "explanationF": "Mục tiêu: nghe hiểu lịch học, biết hỏi lại và hỏi người liên lạc.\nLưu ý:\n• Trước khi đi làm, thực tập sinh qua nghiệp đoàn học một khóa tập trung: tiếng Nhật, cuộc sống ở Nhật, luật bảo vệ người lao động và kiến thức về nghề.\n• Trong thời gian học, công ty không được bắt bạn đi làm. Nếu bạn phải tự trả tiền ăn, ở thì được nhận trợ cấp học ít nhất bằng số tiền đó.\n• Người làm [特定技能](とくていぎのう)1[号](ごう) không bắt buộc học khóa này, nhưng vẫn được hướng dẫn bằng thứ tiếng bạn hiểu.",
   "vai": {
    "A": "Giảng viên",
    "B": "Minh",
@@ -333,8 +333,8 @@
   "title": "3. 市役所の手続き(住所・保険・マイナンバー)",
   "titleF": "3. [市役所](しやくしょ)の[手続](てつづ)き([住所](じゅうしょ)・[保険](ほけん)・マイナンバー)",
   "translation": "Thủ tục ở ủy ban: địa chỉ, bảo hiểm, My Number",
-  "explanation": "Mục tiêu: đăng ký địa chỉ, làm bảo hiểm, hỏi về My Number.\nLưu ý:\n• Trong 14 ngày từ khi có chỗ ở, mang thẻ cư trú và hộ chiếu đến ủy ban đăng ký địa chỉ.\n• Chuyển nhà cũng đăng ký lại trong 14 ngày.\n• Thực tập sinh đang học thì tự đóng bảo hiểm y tế và hưu trí quốc dân (国民健康保険, 国民年金).\n• Vào làm thì sang 健康保険, 厚生年金 do công ty làm.\n• Thẻ My Number miễn phí, hạn theo thời hạn lưu trú nên phải gia hạn.\n• Người 特定技能1号 được đi cùng làm thủ tục khi cần.",
-  "explanationF": "Mục tiêu: đăng ký địa chỉ, làm bảo hiểm, hỏi về My Number.\nLưu ý:\n• Trong 14 ngày từ khi có chỗ ở, mang thẻ cư trú và hộ chiếu đến ủy ban đăng ký địa chỉ.\n• Chuyển nhà cũng đăng ký lại trong 14 ngày.\n• Thực tập sinh đang học thì tự đóng bảo hiểm y tế và hưu trí quốc dân ([国民健康保険](こくみんけんこうほけん), [国民年金](こくみんねんきん)).\n• Vào làm thì sang [健康保険](けんこうほけん), [厚生年金](こうせいねんきん) do công ty làm.\n• Thẻ My Number miễn phí, hạn theo thời hạn lưu trú nên phải gia hạn.\n• Người [特定技能](とくていぎのう)1[号](ごう) được đi cùng làm thủ tục khi cần.",
+  "explanation": "Mục tiêu: đăng ký địa chỉ, làm bảo hiểm, hỏi về My Number.\nLưu ý:\n• Trong 14 ngày từ khi có chỗ ở, mang thẻ cư trú và hộ chiếu đến ủy ban đăng ký địa chỉ; chuyển nhà cũng đăng ký lại trong 14 ngày.\n• Thực tập sinh đang học thì tự đóng bảo hiểm y tế và hưu trí quốc dân (国民健康保険, 国民年金); vào làm thì sang 健康保険, 厚生年金 do công ty làm.\n• Thẻ My Number miễn phí, hạn theo thời hạn lưu trú nên phải gia hạn.\n• Người 特定技能1号 được đi cùng làm thủ tục khi cần.",
+  "explanationF": "Mục tiêu: đăng ký địa chỉ, làm bảo hiểm, hỏi về My Number.\nLưu ý:\n• Trong 14 ngày từ khi có chỗ ở, mang thẻ cư trú và hộ chiếu đến ủy ban đăng ký địa chỉ; chuyển nhà cũng đăng ký lại trong 14 ngày.\n• Thực tập sinh đang học thì tự đóng bảo hiểm y tế và hưu trí quốc dân ([国民健康保険](こくみんけんこうほけん), [国民年金](こくみんねんきん)); vào làm thì sang [健康保険](けんこうほけん), [厚生年金](こうせいねんきん) do công ty làm.\n• Thẻ My Number miễn phí, hạn theo thời hạn lưu trú nên phải gia hạn.\n• Người [特定技能](とくていぎのう)1[号](ごう) được đi cùng làm thủ tục khi cần.",
   "vai": {
    "A": "Nhân viên ủy ban",
    "B": "Minh",
@@ -500,8 +500,8 @@
   "title": "4. 寮の生活とゴミの出し方",
   "titleF": "4. [寮](りょう)の[生活](せいかつ)とゴミの[出](だ)し[方](かた)",
   "translation": "Sống ở ký túc xá: đổ rác, hàng xóm",
-  "explanation": "Mục tiêu: hỏi ngày đổ rác, xin lỗi hàng xóm, báo đồ hỏng.\nLưu ý:\n• Cách phân loại và ngày giờ đổ rác tùy địa phương: xem lịch, không rõ thì hỏi ủy ban.\n• Vứt rác bừa là phạm luật.\n• Đêm khuya, sáng sớm tránh nói to, giặt giũ, hút bụi.\n• Chú ý lửa, tiết kiệm điện; làm bẩn, hỏng phòng do bất cẩn có thể phải đền.\n• Tiền nhà trừ vào lương phải hợp lý và bạn đã hiểu, đồng ý.\n• Biết trước chỗ sơ tán.\n• Người 特定技能1号 được hỗ trợ tìm chỗ ở.",
-  "explanationF": "Mục tiêu: hỏi ngày đổ rác, xin lỗi hàng xóm, báo đồ hỏng.\nLưu ý:\n• Cách phân loại và ngày giờ đổ rác tùy địa phương: xem lịch, không rõ thì hỏi ủy ban.\n• Vứt rác bừa là phạm luật.\n• Đêm khuya, sáng sớm tránh nói to, giặt giũ, hút bụi.\n• Chú ý lửa, tiết kiệm điện; làm bẩn, hỏng phòng do bất cẩn có thể phải đền.\n• Tiền nhà trừ vào lương phải hợp lý và bạn đã hiểu, đồng ý.\n• Biết trước chỗ sơ tán.\n• Người [特定技能](とくていぎのう)1[号](ごう) được hỗ trợ tìm chỗ ở.",
+  "explanation": "Mục tiêu: hỏi ngày đổ rác, xin lỗi hàng xóm, báo đồ hỏng.\nLưu ý:\n• Cách phân loại và ngày giờ đổ rác tùy địa phương: xem lịch, không rõ thì hỏi ủy ban. Vứt rác bừa là phạm luật. Đêm khuya, sáng sớm tránh nói to, giặt giũ, hút bụi.\n• Chú ý lửa, tiết kiệm điện; làm bẩn, hỏng phòng do bất cẩn có thể phải đền.\n• Tiền nhà trừ vào lương phải hợp lý và bạn đã hiểu, đồng ý.\n• Biết trước chỗ sơ tán.\n• Người 特定技能1号 được hỗ trợ tìm chỗ ở.",
+  "explanationF": "Mục tiêu: hỏi ngày đổ rác, xin lỗi hàng xóm, báo đồ hỏng.\nLưu ý:\n• Cách phân loại và ngày giờ đổ rác tùy địa phương: xem lịch, không rõ thì hỏi ủy ban. Vứt rác bừa là phạm luật. Đêm khuya, sáng sớm tránh nói to, giặt giũ, hút bụi.\n• Chú ý lửa, tiết kiệm điện; làm bẩn, hỏng phòng do bất cẩn có thể phải đền.\n• Tiền nhà trừ vào lương phải hợp lý và bạn đã hiểu, đồng ý.\n• Biết trước chỗ sơ tán.\n• Người [特定技能](とくていぎのう)1[号](ごう) được hỗ trợ tìm chỗ ở.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh",
@@ -666,8 +666,8 @@
   "title": "5. 銀行口座・携帯電話・送金",
   "titleF": "5. [銀行口座](ぎんこうこうざ)・[携帯電話](けいたいでんわ)・[送金](そうきん)",
   "translation": "Mở tài khoản, làm điện thoại, gửi tiền an toàn",
-  "explanation": "Mục tiêu: mở tài khoản, đăng ký điện thoại, tránh bẫy mua bán tài khoản.\nLưu ý:\n• Mở tài khoản cần thẻ cư trú và hộ chiếu, tùy nơi thêm giấy của công ty hoặc con dấu.\n• Đổi địa chỉ, thời hạn lưu trú phải báo ngân hàng, nếu không tài khoản có thể bị hạn chế.\n• Gửi tiền về nước chỉ qua ngân hàng hoặc công ty chuyển tiền có đăng ký; đường khác là phạm pháp.\n• Bán hay đưa tài khoản, thẻ, SIM của mình cho người khác (kể cả miễn phí) là phạm pháp.\n• \"Việc nhẹ lương cao\" như nhận hàng hộ, rút tiền hộ có thể là tội phạm.",
-  "explanationF": "Mục tiêu: mở tài khoản, đăng ký điện thoại, tránh bẫy mua bán tài khoản.\nLưu ý:\n• Mở tài khoản cần thẻ cư trú và hộ chiếu, tùy nơi thêm giấy của công ty hoặc con dấu.\n• Đổi địa chỉ, thời hạn lưu trú phải báo ngân hàng, nếu không tài khoản có thể bị hạn chế.\n• Gửi tiền về nước chỉ qua ngân hàng hoặc công ty chuyển tiền có đăng ký; đường khác là phạm pháp.\n• Bán hay đưa tài khoản, thẻ, SIM của mình cho người khác (kể cả miễn phí) là phạm pháp.\n• \"Việc nhẹ lương cao\" như nhận hàng hộ, rút tiền hộ có thể là tội phạm.",
+  "explanation": "Mục tiêu: mở tài khoản, đăng ký điện thoại, tránh bẫy mua bán tài khoản.\nLưu ý:\n• Mở tài khoản cần thẻ cư trú và hộ chiếu, tùy nơi thêm giấy của công ty hoặc con dấu. Đổi địa chỉ, thời hạn lưu trú phải báo ngân hàng, nếu không tài khoản có thể bị hạn chế.\n• Gửi tiền về nước chỉ qua ngân hàng hoặc công ty chuyển tiền có đăng ký; đường khác là phạm pháp.\n• Bán hay đưa tài khoản, thẻ, SIM của mình cho người khác (kể cả miễn phí) là phạm pháp. \"Việc nhẹ lương cao\" như nhận hàng hộ, rút tiền hộ có thể là tội phạm.",
+  "explanationF": "Mục tiêu: mở tài khoản, đăng ký điện thoại, tránh bẫy mua bán tài khoản.\nLưu ý:\n• Mở tài khoản cần thẻ cư trú và hộ chiếu, tùy nơi thêm giấy của công ty hoặc con dấu. Đổi địa chỉ, thời hạn lưu trú phải báo ngân hàng, nếu không tài khoản có thể bị hạn chế.\n• Gửi tiền về nước chỉ qua ngân hàng hoặc công ty chuyển tiền có đăng ký; đường khác là phạm pháp.\n• Bán hay đưa tài khoản, thẻ, SIM của mình cho người khác (kể cả miễn phí) là phạm pháp. \"Việc nhẹ lương cao\" như nhận hàng hộ, rút tiền hộ có thể là tội phạm.",
   "vai": {
    "A": "Nhân viên ngân hàng",
    "B": "Minh",
@@ -834,8 +834,8 @@
   "title": "6. 自転車と電車のルール",
   "titleF": "6. [自転車](じてんしゃ)と[電車](でんしゃ)のルール",
   "translation": "Đi xe đạp, đi tàu",
-  "explanation": "Mục tiêu: nắm luật xe đạp, trả lời cảnh sát, hỏi tàu ở ga.\nLưu ý:\n• Xe đạp đi sát bên trái lòng đường, phải làm 防犯登録 (đăng ký chống trộm).\n• Cấm vừa đi vừa dùng điện thoại, đèo hai, đi hàng ngang, che ô; tối phải bật đèn.\n• Gặp biển \"止まれ\" phải dừng.\n• Từ 4/2026, người từ 16 tuổi vi phạm có thể bị phạt; uống rượu đi xe là tội nặng.\n• Lái ô tô, xe máy cần bằng Nhật hoặc bằng quốc tế theo Công ước Geneva, bằng Việt Nam không đủ.\n• Tai nạn thì cứu người, báo cảnh sát dù không ai bị thương.",
-  "explanationF": "Mục tiêu: nắm luật xe đạp, trả lời cảnh sát, hỏi tàu ở ga.\nLưu ý:\n• Xe đạp đi sát bên trái lòng đường, phải làm [防犯登録](ぼうはんとうろく) (đăng ký chống trộm).\n• Cấm vừa đi vừa dùng điện thoại, đèo hai, đi hàng ngang, che ô; tối phải bật đèn.\n• Gặp biển \"[止](と)まれ\" phải dừng.\n• Từ 4/2026, người từ 16 tuổi vi phạm có thể bị phạt; uống rượu đi xe là tội nặng.\n• Lái ô tô, xe máy cần bằng Nhật hoặc bằng quốc tế theo Công ước Geneva, bằng Việt Nam không đủ.\n• Tai nạn thì cứu người, báo cảnh sát dù không ai bị thương.",
+  "explanation": "Mục tiêu: nắm luật xe đạp, trả lời cảnh sát, hỏi tàu ở ga.\nLưu ý:\n• Xe đạp đi sát bên trái lòng đường, phải làm 防犯登録 (đăng ký chống trộm). Cấm vừa đi vừa dùng điện thoại, đèo hai, đi hàng ngang, che ô; tối phải bật đèn; gặp biển \"止まれ\" phải dừng.\n• Từ 4/2026, người từ 16 tuổi vi phạm có thể bị phạt; uống rượu đi xe là tội nặng.\n• Lái ô tô, xe máy cần bằng Nhật hoặc bằng quốc tế theo Công ước Geneva, bằng Việt Nam không đủ.\n• Tai nạn thì cứu người, báo cảnh sát dù không ai bị thương.",
+  "explanationF": "Mục tiêu: nắm luật xe đạp, trả lời cảnh sát, hỏi tàu ở ga.\nLưu ý:\n• Xe đạp đi sát bên trái lòng đường, phải làm [防犯登録](ぼうはんとうろく) (đăng ký chống trộm). Cấm vừa đi vừa dùng điện thoại, đèo hai, đi hàng ngang, che ô; tối phải bật đèn; gặp biển \"[止](と)まれ\" phải dừng.\n• Từ 4/2026, người từ 16 tuổi vi phạm có thể bị phạt; uống rượu đi xe là tội nặng.\n• Lái ô tô, xe máy cần bằng Nhật hoặc bằng quốc tế theo Công ước Geneva, bằng Việt Nam không đủ.\n• Tai nạn thì cứu người, báo cảnh sát dù không ai bị thương.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh",
@@ -1002,8 +1002,8 @@
   "title": "7. 困ったときの連絡先(110番・119番)",
   "titleF": "7. [困](こま)ったときの[連絡先](れんらくさき)(110[番](ばん)・119[番](ばん))",
   "translation": "Gặp chuyện thì gọi ai",
-  "explanation": "Mục tiêu: gọi cấp cứu, báo mất đồ, báo tai nạn.\nLưu ý:\n• 110 cảnh sát, 119 cứu hỏa và cấp cứu.\n• Phân vân có cần cấp cứu: #7119 (một số vùng); hỏi cảnh sát chuyện không khẩn: #9110.\n• Mất thẻ cư trú thì báo cảnh sát, rồi xin cấp lại trong 14 ngày.\n• Tư vấn tiếng Việt cho thực tập sinh (miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ, nghỉ lễ.\n• Khẩn cấp như bị đánh, bị ép về nước thì bấm 1 sau lời thoại.\n• Lao động: 0120-531-406 (miễn cước; mở thứ 3, 4, 6, 7, CN; ngày thường 17-22 giờ, cuối tuần và lễ 9-21 giờ).\n• Lưu trú: 0570-013904 (ngày thường 8:30-17:15).\n• Đại sứ quán Việt Nam (bảo hộ công dân): 080-3590-9136.\n• Người 特定技能 lưu số của công ty và cơ quan hỗ trợ.\n• Số, giờ có thể đổi.",
-  "explanationF": "Mục tiêu: gọi cấp cứu, báo mất đồ, báo tai nạn.\nLưu ý:\n• 110 cảnh sát, 119 cứu hỏa và cấp cứu.\n• Phân vân có cần cấp cứu: #7119 (một số vùng); hỏi cảnh sát chuyện không khẩn: #9110.\n• Mất thẻ cư trú thì báo cảnh sát, rồi xin cấp lại trong 14 ngày.\n• Tư vấn tiếng Việt cho thực tập sinh (miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ, nghỉ lễ.\n• Khẩn cấp như bị đánh, bị ép về nước thì bấm 1 sau lời thoại.\n• Lao động: 0120-531-406 (miễn cước; mở thứ 3, 4, 6, 7, CN; ngày thường 17-22 giờ, cuối tuần và lễ 9-21 giờ).\n• Lưu trú: 0570-013904 (ngày thường 8:30-17:15).\n• Đại sứ quán Việt Nam (bảo hộ công dân): 080-3590-9136.\n• Người [特定技能](とくていぎのう) lưu số của công ty và cơ quan hỗ trợ.\n• Số, giờ có thể đổi.",
+  "explanation": "Mục tiêu: gọi cấp cứu, báo mất đồ, báo tai nạn.\nLưu ý:\n• 110 cảnh sát, 119 cứu hỏa và cấp cứu. Phân vân có cần cấp cứu: #7119 (một số vùng); hỏi cảnh sát chuyện không khẩn: #9110. Mất thẻ cư trú thì báo cảnh sát, rồi xin cấp lại trong 14 ngày.\n• Tư vấn tiếng Việt cho thực tập sinh (miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ, nghỉ lễ; khẩn cấp như bị đánh, bị ép về nước thì bấm 1 sau lời thoại.\n• Lao động: 0120-531-406 (miễn cước; mở thứ 3, 4, 6, 7, CN; ngày thường 17-22 giờ, cuối tuần và lễ 9-21 giờ). Lưu trú: 0570-013904 (ngày thường 8:30-17:15). Đại sứ quán Việt Nam (bảo hộ công dân): 080-3590-9136.\n• Người 特定技能 lưu số của công ty và cơ quan hỗ trợ. Số, giờ có thể đổi.",
+  "explanationF": "Mục tiêu: gọi cấp cứu, báo mất đồ, báo tai nạn.\nLưu ý:\n• 110 cảnh sát, 119 cứu hỏa và cấp cứu. Phân vân có cần cấp cứu: #7119 (một số vùng); hỏi cảnh sát chuyện không khẩn: #9110. Mất thẻ cư trú thì báo cảnh sát, rồi xin cấp lại trong 14 ngày.\n• Tư vấn tiếng Việt cho thực tập sinh (miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ, nghỉ lễ; khẩn cấp như bị đánh, bị ép về nước thì bấm 1 sau lời thoại.\n• Lao động: 0120-531-406 (miễn cước; mở thứ 3, 4, 6, 7, CN; ngày thường 17-22 giờ, cuối tuần và lễ 9-21 giờ). Lưu trú: 0570-013904 (ngày thường 8:30-17:15). Đại sứ quán Việt Nam (bảo hộ công dân): 080-3590-9136.\n• Người [特定技能](とくていぎのう) lưu số của công ty và cơ quan hỗ trợ. Số, giờ có thể đổi.",
   "vai": {
    "A": "Tổng đài 119",
    "B": "Minh",
@@ -1467,8 +1467,8 @@
   "title": "10. 聞き取れないとき",
   "titleF": "10. [聞](き)き[取](と)れないとき",
   "translation": "Khi nghe không kịp, không hiểu",
-  "explanation": "Mục tiêu: không hiểu thì hỏi lại ngay, không đoán.\nLưu ý:\n• Đừng nói はい khi chưa hiểu.\n• Cắm sai một linh kiện có thể làm hỏng cả bảng mạch, nên hỏi lại luôn tốt hơn đoán.\n• Từ khó thì xin chỉ vào vật thật.",
-  "explanationF": "Mục tiêu: không hiểu thì hỏi lại ngay, không đoán.\nLưu ý:\n• Đừng nói はい khi chưa hiểu.\n• Cắm sai một linh kiện có thể làm hỏng cả bảng mạch, nên hỏi lại luôn tốt hơn đoán.\n• Từ khó thì xin chỉ vào vật thật.",
+  "explanation": "Mục tiêu: không hiểu thì hỏi lại ngay, không đoán.\nLưu ý:\n• Đừng nói はい khi chưa hiểu. Cắm sai một linh kiện có thể làm hỏng cả bảng mạch, nên hỏi lại luôn tốt hơn đoán.\n• Từ khó thì xin chỉ vào vật thật.",
+  "explanationF": "Mục tiêu: không hiểu thì hỏi lại ngay, không đoán.\nLưu ý:\n• Đừng nói はい khi chưa hiểu. Cắm sai một linh kiện có thể làm hỏng cả bảng mạch, nên hỏi lại luôn tốt hơn đoán.\n• Từ khó thì xin chỉ vào vật thật.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh"
@@ -1608,8 +1608,8 @@
   "title": "11. 返事と指示の確認",
   "titleF": "11. [返事](へんじ)と[指示](しじ)の[確認](かくにん)",
   "translation": "Đáp lời và xác nhận chỉ thị",
-  "explanation": "Mục tiêu: nhận việc, nhắc lại số lượng và giờ, báo khi làm xong.\nLưu ý:\n• Báo cáo (報告), liên lạc (連絡), hỏi ý kiến (相談) gọi tắt là ほうれんそう.\n• Nói kết luận trước, lý do sau.\n• Mang bút, sổ vào khu sản xuất phải theo quy định của xưởng.",
-  "explanationF": "Mục tiêu: nhận việc, nhắc lại số lượng và giờ, báo khi làm xong.\nLưu ý:\n• Báo cáo ([報告](ほうこく)), liên lạc ([連絡](れんらく)), hỏi ý kiến ([相談](そうだん)) gọi tắt là ほうれんそう.\n• Nói kết luận trước, lý do sau.\n• Mang bút, sổ vào khu sản xuất phải theo quy định của xưởng.",
+  "explanation": "Mục tiêu: nhận việc, nhắc lại số lượng và giờ, báo khi làm xong.\nLưu ý:\n• Báo cáo (報告), liên lạc (連絡), hỏi ý kiến (相談) gọi tắt là ほうれんそう. Nói kết luận trước, lý do sau.\n• Mang bút, sổ vào khu sản xuất phải theo quy định của xưởng.",
+  "explanationF": "Mục tiêu: nhận việc, nhắc lại số lượng và giờ, báo khi làm xong.\nLưu ý:\n• Báo cáo ([報告](ほうこく)), liên lạc ([連絡](れんらく)), hỏi ý kiến ([相談](そうだん)) gọi tắt là ほうれんそう. Nói kết luận trước, lý do sau.\n• Mang bút, sổ vào khu sản xuất phải theo quy định của xưởng.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh"
@@ -1907,8 +1907,8 @@
   "title": "13. 作業服と身だしなみ",
   "titleF": "13. [作業服](さぎょうふく)と[身](み)だしなみ",
   "translation": "Trang phục khi vào xưởng",
-  "explanation": "Mục tiêu: mặc đúng đồ chống tĩnh điện, tháo phụ kiện, hiểu lời nhắc về trang phục.\nLưu ý:\n• Cài kín cổ tay và vạt áo.\n• Không đeo cà vạt, khăn quàng.\n• Buộc gọn tóc dài để khỏi bị cuốn vào vật quay.\n• Khi làm với điện áp cao thì tháo đồ kim loại.\n• Đồ bảo hộ cần dùng khác nhau theo công việc và công ty.",
-  "explanationF": "Mục tiêu: mặc đúng đồ chống tĩnh điện, tháo phụ kiện, hiểu lời nhắc về trang phục.\nLưu ý:\n• Cài kín cổ tay và vạt áo.\n• Không đeo cà vạt, khăn quàng.\n• Buộc gọn tóc dài để khỏi bị cuốn vào vật quay.\n• Khi làm với điện áp cao thì tháo đồ kim loại.\n• Đồ bảo hộ cần dùng khác nhau theo công việc và công ty.",
+  "explanation": "Mục tiêu: mặc đúng đồ chống tĩnh điện, tháo phụ kiện, hiểu lời nhắc về trang phục.\nLưu ý:\n• Cài kín cổ tay và vạt áo. Không đeo cà vạt, khăn quàng; buộc gọn tóc dài để khỏi bị cuốn vào vật quay.\n• Khi làm với điện áp cao thì tháo đồ kim loại. Đồ bảo hộ cần dùng khác nhau theo công việc và công ty.",
+  "explanationF": "Mục tiêu: mặc đúng đồ chống tĩnh điện, tháo phụ kiện, hiểu lời nhắc về trang phục.\nLưu ý:\n• Cài kín cổ tay và vạt áo. Không đeo cà vạt, khăn quàng; buộc gọn tóc dài để khỏi bị cuốn vào vật quay.\n• Khi làm với điện áp cao thì tháo đồ kim loại. Đồ bảo hộ cần dùng khác nhau theo công việc và công ty.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -2053,8 +2053,8 @@
   "title": "14. 静電気対策の始業点検",
   "titleF": "14. [静電気](せいでんき)[対策](たいさく)の[始業点検](しぎょうてんけん)",
   "translation": "Kiểm tra chống tĩnh điện đầu ca",
-  "explanation": "Mục tiêu: đo giày và vòng đeo tay trước khi làm, ghi kết quả, báo khi không đạt.\nLưu ý:\n• Tĩnh điện trên người không nhìn thấy nhưng có thể làm hỏng IC (chip).\n• Vòng tay phải áp sát da, dây kẹp vào chỗ tiếp đất đã quy định.\n• Chưa đạt thì chưa bắt đầu làm.\n• Cách đo và số lần đo tùy nhà máy.",
-  "explanationF": "Mục tiêu: đo giày và vòng đeo tay trước khi làm, ghi kết quả, báo khi không đạt.\nLưu ý:\n• Tĩnh điện trên người không nhìn thấy nhưng có thể làm hỏng IC (chip).\n• Vòng tay phải áp sát da, dây kẹp vào chỗ tiếp đất đã quy định.\n• Chưa đạt thì chưa bắt đầu làm.\n• Cách đo và số lần đo tùy nhà máy.",
+  "explanation": "Mục tiêu: đo giày và vòng đeo tay trước khi làm, ghi kết quả, báo khi không đạt.\nLưu ý:\n• Tĩnh điện trên người không nhìn thấy nhưng có thể làm hỏng IC (chip). Vòng tay phải áp sát da, dây kẹp vào chỗ tiếp đất đã quy định.\n• Chưa đạt thì chưa bắt đầu làm. Cách đo và số lần đo tùy nhà máy.",
+  "explanationF": "Mục tiêu: đo giày và vòng đeo tay trước khi làm, ghi kết quả, báo khi không đạt.\nLưu ý:\n• Tĩnh điện trên người không nhìn thấy nhưng có thể làm hỏng IC (chip). Vòng tay phải áp sát da, dây kẹp vào chỗ tiếp đất đã quy định.\n• Chưa đạt thì chưa bắt đầu làm. Cách đo và số lần đo tùy nhà máy.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -2204,8 +2204,8 @@
   "title": "15. 静電気に弱い部品の扱い",
   "titleF": "15. [静電気](せいでんき)に[弱](よわ)い[部品](ぶひん)の[扱](あつか)い",
   "translation": "Cầm linh kiện sợ tĩnh điện",
-  "explanation": "Mục tiêu: lấy, đặt, chuyển linh kiện và bảng mạch mà không để tĩnh điện làm hỏng.\nLưu ý:\n• Dùng bàn, thảm, hộp đã xử lý chống tĩnh điện.\n• Khi vận chuyển dùng túi chống ẩm hoặc túi chống tĩnh điện.\n• Hỏng do tĩnh điện có khi không lộ ra ngay, nên làm đúng quy định cả khi không ai nhìn.",
-  "explanationF": "Mục tiêu: lấy, đặt, chuyển linh kiện và bảng mạch mà không để tĩnh điện làm hỏng.\nLưu ý:\n• Dùng bàn, thảm, hộp đã xử lý chống tĩnh điện.\n• Khi vận chuyển dùng túi chống ẩm hoặc túi chống tĩnh điện.\n• Hỏng do tĩnh điện có khi không lộ ra ngay, nên làm đúng quy định cả khi không ai nhìn.",
+  "explanation": "Mục tiêu: lấy, đặt, chuyển linh kiện và bảng mạch mà không để tĩnh điện làm hỏng.\nLưu ý:\n• Dùng bàn, thảm, hộp đã xử lý chống tĩnh điện; khi vận chuyển dùng túi chống ẩm hoặc túi chống tĩnh điện.\n• Hỏng do tĩnh điện có khi không lộ ra ngay, nên làm đúng quy định cả khi không ai nhìn.",
+  "explanationF": "Mục tiêu: lấy, đặt, chuyển linh kiện và bảng mạch mà không để tĩnh điện làm hỏng.\nLưu ý:\n• Dùng bàn, thảm, hộp đã xử lý chống tĩnh điện; khi vận chuyển dùng túi chống ẩm hoặc túi chống tĩnh điện.\n• Hỏng do tĩnh điện có khi không lộ ra ngay, nên làm đúng quy định cả khi không ai nhìn.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -2356,8 +2356,8 @@
   "title": "16. クリーンルームの入り方",
   "titleF": "16. クリーンルームの[入](はい)り[方](かた)",
   "translation": "Cách vào phòng sạch",
-  "explanation": "Mục tiêu: thay đồ phòng sạch đúng thứ tự, qua buồng thổi khí, biết đồ không được mang vào.\nLưu ý:\n• Phòng sạch giúp hạn chế bụi bám vào sản phẩm.\n• Thứ tự mặc đồ, thời gian thổi khí, việc cấm trang điểm, nước hoa, giấy thường do từng nhà máy quy định.\n• Người không khỏe hoặc có vết thương thì báo trước khi vào.",
-  "explanationF": "Mục tiêu: thay đồ phòng sạch đúng thứ tự, qua buồng thổi khí, biết đồ không được mang vào.\nLưu ý:\n• Phòng sạch giúp hạn chế bụi bám vào sản phẩm.\n• Thứ tự mặc đồ, thời gian thổi khí, việc cấm trang điểm, nước hoa, giấy thường do từng nhà máy quy định.\n• Người không khỏe hoặc có vết thương thì báo trước khi vào.",
+  "explanation": "Mục tiêu: thay đồ phòng sạch đúng thứ tự, qua buồng thổi khí, biết đồ không được mang vào.\nLưu ý:\n• Phòng sạch giúp hạn chế bụi bám vào sản phẩm. Thứ tự mặc đồ, thời gian thổi khí, việc cấm trang điểm, nước hoa, giấy thường do từng nhà máy quy định.\n• Người không khỏe hoặc có vết thương thì báo trước khi vào.",
+  "explanationF": "Mục tiêu: thay đồ phòng sạch đúng thứ tự, qua buồng thổi khí, biết đồ không được mang vào.\nLưu ý:\n• Phòng sạch giúp hạn chế bụi bám vào sản phẩm. Thứ tự mặc đồ, thời gian thổi khí, việc cấm trang điểm, nước hoa, giấy thường do từng nhà máy quy định.\n• Người không khỏe hoặc có vết thương thì báo trước khi vào.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -2506,8 +2506,8 @@
   "title": "17. 5Sと作業前の準備",
   "titleF": "17. 5Sと[作業前](さぎょうまえ)の[準備](じゅんび)",
   "translation": "5S và chuẩn bị trước khi làm",
-  "explanation": "Mục tiêu: chuẩn bị bàn làm việc, dụng cụ, bản quy trình; hiểu 5S và \"ba định\".\nLưu ý:\n• 整理 là bỏ thứ không cần, 整頓 là đặt thứ cần vào chỗ dễ lấy.\n• Trước khi làm, đọc quy trình và kiểm tra dụng cụ có mòn, hỏng không.\n• Chỗ chưa rõ thì hỏi trước, đừng vừa làm vừa đoán.",
-  "explanationF": "Mục tiêu: chuẩn bị bàn làm việc, dụng cụ, bản quy trình; hiểu 5S và \"ba định\".\nLưu ý:\n• [整理](せいり) là bỏ thứ không cần, [整頓](せいとん) là đặt thứ cần vào chỗ dễ lấy.\n• Trước khi làm, đọc quy trình và kiểm tra dụng cụ có mòn, hỏng không.\n• Chỗ chưa rõ thì hỏi trước, đừng vừa làm vừa đoán.",
+  "explanation": "Mục tiêu: chuẩn bị bàn làm việc, dụng cụ, bản quy trình; hiểu 5S và \"ba định\".\nLưu ý:\n• 整理 là bỏ thứ không cần, 整頓 là đặt thứ cần vào chỗ dễ lấy.\n• Trước khi làm, đọc quy trình và kiểm tra dụng cụ có mòn, hỏng không. Chỗ chưa rõ thì hỏi trước, đừng vừa làm vừa đoán.",
+  "explanationF": "Mục tiêu: chuẩn bị bàn làm việc, dụng cụ, bản quy trình; hiểu 5S và \"ba định\".\nLưu ý:\n• [整理](せいり) là bỏ thứ không cần, [整頓](せいとん) là đặt thứ cần vào chỗ dễ lấy.\n• Trước khi làm, đọc quy trình và kiểm tra dụng cụ có mòn, hỏng không. Chỗ chưa rõ thì hỏi trước, đừng vừa làm vừa đoán.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -2657,8 +2657,8 @@
   "title": "18. 電子部品の名前と見分け方",
   "titleF": "18. [電子部品](でんしぶひん)の[名前](なまえ)と[見分](みわ)け[方](かた)",
   "translation": "Tên linh kiện và cách phân biệt",
-  "explanation": "Mục tiêu: gọi đúng tên linh kiện, đối chiếu mã hàng và trị số trước khi dùng.\nLưu ý:\n• Nhiều linh kiện nhìn giống hệt nhau nhưng trị số khác.\n• Đừng chọn theo màu hay hình dạng, hãy đối chiếu mã hàng trên nhãn túi, cuộn với 部品表 (bảng linh kiện).\n• Linh kiện rơi xuống sàn thì xử lý theo quy định.",
-  "explanationF": "Mục tiêu: gọi đúng tên linh kiện, đối chiếu mã hàng và trị số trước khi dùng.\nLưu ý:\n• Nhiều linh kiện nhìn giống hệt nhau nhưng trị số khác.\n• Đừng chọn theo màu hay hình dạng, hãy đối chiếu mã hàng trên nhãn túi, cuộn với [部品表](ぶひんひょう) (bảng linh kiện).\n• Linh kiện rơi xuống sàn thì xử lý theo quy định.",
+  "explanation": "Mục tiêu: gọi đúng tên linh kiện, đối chiếu mã hàng và trị số trước khi dùng.\nLưu ý:\n• Nhiều linh kiện nhìn giống hệt nhau nhưng trị số khác. Đừng chọn theo màu hay hình dạng, hãy đối chiếu mã hàng trên nhãn túi, cuộn với 部品表 (bảng linh kiện).\n• Linh kiện rơi xuống sàn thì xử lý theo quy định.",
+  "explanationF": "Mục tiêu: gọi đúng tên linh kiện, đối chiếu mã hàng và trị số trước khi dùng.\nLưu ý:\n• Nhiều linh kiện nhìn giống hệt nhau nhưng trị số khác. Đừng chọn theo màu hay hình dạng, hãy đối chiếu mã hàng trên nhãn túi, cuộn với [部品表](ぶひんひょう) (bảng linh kiện).\n• Linh kiện rơi xuống sàn thì xử lý theo quy định.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -2812,8 +2812,8 @@
   "title": "19. 部品の挿入と極性",
   "titleF": "19. [部品](ぶひん)の[挿入](そうにゅう)と[極性](きょくせい)",
   "translation": "Cắm linh kiện và chú ý cực tính",
-  "explanation": "Mục tiêu: cắm linh kiện đúng lỗ, đúng chiều; xử lý chân linh kiện nhẹ tay.\nLưu ý:\n• Tụ hóa có vạch ở phía chân âm, đi-ốt có vạch ở phía catốt.\n• Đèn LED mới thường có chân dài là cực dương.\n• IC có dấu chấm hoặc khuyết để chỉ chân số 1.\n• Luôn đối chiếu với bản quy trình và hàng mẫu.",
-  "explanationF": "Mục tiêu: cắm linh kiện đúng lỗ, đúng chiều; xử lý chân linh kiện nhẹ tay.\nLưu ý:\n• Tụ hóa có vạch ở phía chân âm, đi-ốt có vạch ở phía catốt.\n• Đèn LED mới thường có chân dài là cực dương.\n• IC có dấu chấm hoặc khuyết để chỉ chân số 1.\n• Luôn đối chiếu với bản quy trình và hàng mẫu.",
+  "explanation": "Mục tiêu: cắm linh kiện đúng lỗ, đúng chiều; xử lý chân linh kiện nhẹ tay.\nLưu ý:\n• Tụ hóa có vạch ở phía chân âm, đi-ốt có vạch ở phía catốt. Đèn LED mới thường có chân dài là cực dương. IC có dấu chấm hoặc khuyết để chỉ chân số 1.\n• Luôn đối chiếu với bản quy trình và hàng mẫu.",
+  "explanationF": "Mục tiêu: cắm linh kiện đúng lỗ, đúng chiều; xử lý chân linh kiện nhẹ tay.\nLưu ý:\n• Tụ hóa có vạch ở phía chân âm, đi-ốt có vạch ở phía catốt. Đèn LED mới thường có chân dài là cực dương. IC có dấu chấm hoặc khuyết để chỉ chân số 1.\n• Luôn đối chiếu với bản quy trình và hàng mẫu.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -2963,8 +2963,8 @@
   "title": "20. はんだごての準備と安全",
   "titleF": "20. はんだごての[準備](じゅんび)と[安全](あんぜん)",
   "translation": "Chuẩn bị mỏ hàn và an toàn",
-  "explanation": "Mục tiêu: bật, kiểm tra nhiệt độ, làm sạch đầu mỏ hàn và cất đúng cách.\nLưu ý:\n• Không dùng tay thử độ nóng.\n• Không vẩy mỏ hàn để rũ thiếc thừa vì thiếc nóng có thể bắn vào mắt.\n• Không dùng thì đặt về giá, xong việc thì tắt điện.\n• Nhiệt độ cài đặt theo bản quy trình của từng sản phẩm.",
-  "explanationF": "Mục tiêu: bật, kiểm tra nhiệt độ, làm sạch đầu mỏ hàn và cất đúng cách.\nLưu ý:\n• Không dùng tay thử độ nóng.\n• Không vẩy mỏ hàn để rũ thiếc thừa vì thiếc nóng có thể bắn vào mắt.\n• Không dùng thì đặt về giá, xong việc thì tắt điện.\n• Nhiệt độ cài đặt theo bản quy trình của từng sản phẩm.",
+  "explanation": "Mục tiêu: bật, kiểm tra nhiệt độ, làm sạch đầu mỏ hàn và cất đúng cách.\nLưu ý:\n• Không dùng tay thử độ nóng. Không vẩy mỏ hàn để rũ thiếc thừa vì thiếc nóng có thể bắn vào mắt. Không dùng thì đặt về giá, xong việc thì tắt điện.\n• Nhiệt độ cài đặt theo bản quy trình của từng sản phẩm.",
+  "explanationF": "Mục tiêu: bật, kiểm tra nhiệt độ, làm sạch đầu mỏ hàn và cất đúng cách.\nLưu ý:\n• Không dùng tay thử độ nóng. Không vẩy mỏ hàn để rũ thiếc thừa vì thiếc nóng có thể bắn vào mắt. Không dùng thì đặt về giá, xong việc thì tắt điện.\n• Nhiệt độ cài đặt theo bản quy trình của từng sản phẩm.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -3114,8 +3114,8 @@
   "title": "21. はんだ付けの手順",
   "titleF": "21. はんだ[付](づ)けの[手順](てじゅん)",
   "translation": "Trình tự hàn thiếc",
-  "explanation": "Mục tiêu: hiểu thứ tự làm nóng, cấp thiếc, rút thiếc, rút mỏ hàn.\nLưu ý:\n• Dùng đầu mỏ hàn làm nóng cả chân linh kiện và điểm hàn, rồi đưa dây thiếc vào chỗ hàn, không đưa thẳng vào đầu mỏ.\n• Thiếc chảy đều thì rút dây thiếc trước, rồi rút mỏ.\n• Chưa nguội thì không động vào.\n• Hàn xong nhớ rửa tay.",
-  "explanationF": "Mục tiêu: hiểu thứ tự làm nóng, cấp thiếc, rút thiếc, rút mỏ hàn.\nLưu ý:\n• Dùng đầu mỏ hàn làm nóng cả chân linh kiện và điểm hàn, rồi đưa dây thiếc vào chỗ hàn, không đưa thẳng vào đầu mỏ.\n• Thiếc chảy đều thì rút dây thiếc trước, rồi rút mỏ.\n• Chưa nguội thì không động vào.\n• Hàn xong nhớ rửa tay.",
+  "explanation": "Mục tiêu: hiểu thứ tự làm nóng, cấp thiếc, rút thiếc, rút mỏ hàn.\nLưu ý:\n• Dùng đầu mỏ hàn làm nóng cả chân linh kiện và điểm hàn, rồi đưa dây thiếc vào chỗ hàn, không đưa thẳng vào đầu mỏ. Thiếc chảy đều thì rút dây thiếc trước, rồi rút mỏ.\n• Chưa nguội thì không động vào. Hàn xong nhớ rửa tay.",
+  "explanationF": "Mục tiêu: hiểu thứ tự làm nóng, cấp thiếc, rút thiếc, rút mỏ hàn.\nLưu ý:\n• Dùng đầu mỏ hàn làm nóng cả chân linh kiện và điểm hàn, rồi đưa dây thiếc vào chỗ hàn, không đưa thẳng vào đầu mỏ. Thiếc chảy đều thì rút dây thiếc trước, rồi rút mỏ.\n• Chưa nguội thì không động vào. Hàn xong nhớ rửa tay.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -3264,8 +3264,8 @@
   "title": "22. はんだ不良と手直し",
   "titleF": "22. はんだ[不良](ふりょう)と[手直](てなお)し",
   "translation": "Lỗi mối hàn và sửa lại",
-  "explanation": "Mục tiêu: gọi đúng tên lỗi hàn, báo vị trí, chỉ sửa khi được phép.\nLưu ý:\n• Lỗi hàn thường gặp là bắc cầu, thiếu thiếc, thừa thiếc, nứt, chưa hàn.\n• Ai được sửa, được sửa mấy lần, ghi chép ra sao là do công ty quy định.\n• Sửa xong phải kiểm tra lại.",
-  "explanationF": "Mục tiêu: gọi đúng tên lỗi hàn, báo vị trí, chỉ sửa khi được phép.\nLưu ý:\n• Lỗi hàn thường gặp là bắc cầu, thiếu thiếc, thừa thiếc, nứt, chưa hàn.\n• Ai được sửa, được sửa mấy lần, ghi chép ra sao là do công ty quy định.\n• Sửa xong phải kiểm tra lại.",
+  "explanation": "Mục tiêu: gọi đúng tên lỗi hàn, báo vị trí, chỉ sửa khi được phép.\nLưu ý:\n• Lỗi hàn thường gặp là bắc cầu, thiếu thiếc, thừa thiếc, nứt, chưa hàn.\n• Ai được sửa, được sửa mấy lần, ghi chép ra sao là do công ty quy định. Sửa xong phải kiểm tra lại.",
+  "explanationF": "Mục tiêu: gọi đúng tên lỗi hàn, báo vị trí, chỉ sửa khi được phép.\nLưu ý:\n• Lỗi hàn thường gặp là bắc cầu, thiếu thiếc, thừa thiếc, nứt, chưa hàn.\n• Ai được sửa, được sửa mấy lần, ghi chép ra sao là do công ty quy định. Sửa xong phải kiểm tra lại.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh",
@@ -3415,8 +3415,8 @@
   "title": "23. 実装ラインとリフロー炉",
   "titleF": "23. [実装](じっそう)ラインとリフロー[炉](ろ)",
   "translation": "Dây chuyền gắn linh kiện và lò hàn reflow",
-  "explanation": "Mục tiêu: hiểu việc ở dây chuyền gắn linh kiện và lò reflow; thay cuộn linh kiện an toàn.\nLưu ý:\n• Trình tự thường là in kem hàn, gắn linh kiện, qua lò reflow (lò làm chảy thiếc), rồi kiểm tra.\n• Kem hàn thường bảo quản lạnh, đưa ra dùng theo quy định về thời gian.\n• Thay cuộn xong phải quét mã và có người kiểm tra lại.\n• Không thò tay vào máy đang chạy.",
-  "explanationF": "Mục tiêu: hiểu việc ở dây chuyền gắn linh kiện và lò reflow; thay cuộn linh kiện an toàn.\nLưu ý:\n• Trình tự thường là in kem hàn, gắn linh kiện, qua lò reflow (lò làm chảy thiếc), rồi kiểm tra.\n• Kem hàn thường bảo quản lạnh, đưa ra dùng theo quy định về thời gian.\n• Thay cuộn xong phải quét mã và có người kiểm tra lại.\n• Không thò tay vào máy đang chạy.",
+  "explanation": "Mục tiêu: hiểu việc ở dây chuyền gắn linh kiện và lò reflow; thay cuộn linh kiện an toàn.\nLưu ý:\n• Trình tự thường là in kem hàn, gắn linh kiện, qua lò reflow (lò làm chảy thiếc), rồi kiểm tra. Kem hàn thường bảo quản lạnh, đưa ra dùng theo quy định về thời gian.\n• Thay cuộn xong phải quét mã và có người kiểm tra lại. Không thò tay vào máy đang chạy.",
+  "explanationF": "Mục tiêu: hiểu việc ở dây chuyền gắn linh kiện và lò reflow; thay cuộn linh kiện an toàn.\nLưu ý:\n• Trình tự thường là in kem hàn, gắn linh kiện, qua lò reflow (lò làm chảy thiếc), rồi kiểm tra. Kem hàn thường bảo quản lạnh, đưa ra dùng theo quy định về thời gian.\n• Thay cuộn xong phải quét mã và có người kiểm tra lại. Không thò tay vào máy đang chạy.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -3565,8 +3565,8 @@
   "title": "24. フロー槽・洗浄とはんだの煙",
   "titleF": "24. フロー[槽](そう)・[洗浄](せんじょう)とはんだの[煙](けむり)",
   "translation": "Bể hàn, rửa bảng mạch và khói hàn",
-  "explanation": "Mục tiêu: làm an toàn gần bể thiếc nóng chảy, dùng dung môi rửa và máy hút khói.\nLưu ý:\n• Nước rơi vào bể thiếc nóng sẽ làm thiếc bắn tung, rất nguy hiểm.\n• Dung môi dễ cháy nên tránh lửa, đậy nắp, ghi tên lên bình và bật thông gió.\n• Đọc SDS (phiếu an toàn hóa chất) trước khi dùng.\n• Rửa tay trước khi ăn uống, dù thiếc có chì hay không.",
-  "explanationF": "Mục tiêu: làm an toàn gần bể thiếc nóng chảy, dùng dung môi rửa và máy hút khói.\nLưu ý:\n• Nước rơi vào bể thiếc nóng sẽ làm thiếc bắn tung, rất nguy hiểm.\n• Dung môi dễ cháy nên tránh lửa, đậy nắp, ghi tên lên bình và bật thông gió.\n• Đọc SDS (phiếu an toàn hóa chất) trước khi dùng.\n• Rửa tay trước khi ăn uống, dù thiếc có chì hay không.",
+  "explanation": "Mục tiêu: làm an toàn gần bể thiếc nóng chảy, dùng dung môi rửa và máy hút khói.\nLưu ý:\n• Nước rơi vào bể thiếc nóng sẽ làm thiếc bắn tung, rất nguy hiểm.\n• Dung môi dễ cháy nên tránh lửa, đậy nắp, ghi tên lên bình và bật thông gió. Đọc SDS (phiếu an toàn hóa chất) trước khi dùng.\n• Rửa tay trước khi ăn uống, dù thiếc có chì hay không.",
+  "explanationF": "Mục tiêu: làm an toàn gần bể thiếc nóng chảy, dùng dung môi rửa và máy hút khói.\nLưu ý:\n• Nước rơi vào bể thiếc nóng sẽ làm thiếc bắn tung, rất nguy hiểm.\n• Dung môi dễ cháy nên tránh lửa, đậy nắp, ghi tên lên bình và bật thông gió. Đọc SDS (phiếu an toàn hóa chất) trước khi dùng.\n• Rửa tay trước khi ăn uống, dù thiếc có chì hay không.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -3716,8 +3716,8 @@
   "title": "25. 図面と部品表を見る",
   "titleF": "25. [図面](ずめん)と[部品表](ぶひんひょう)を[見](み)る",
   "translation": "Xem bản vẽ và bảng linh kiện",
-  "explanation": "Mục tiêu: hỏi ký hiệu trên bản vẽ, tìm đúng vị trí và số lượng linh kiện.\nLưu ý:\n• Bản vẽ lắp cho biết gắn cái gì ở đâu.\n• Sơ đồ mạch cho biết các linh kiện nối với nhau thế nào.\n• Luôn kiểm tra bản vẽ là bản mới nhất.\n• Chưa được phép thì không tự viết, sửa lên bản vẽ.",
-  "explanationF": "Mục tiêu: hỏi ký hiệu trên bản vẽ, tìm đúng vị trí và số lượng linh kiện.\nLưu ý:\n• Bản vẽ lắp cho biết gắn cái gì ở đâu.\n• Sơ đồ mạch cho biết các linh kiện nối với nhau thế nào.\n• Luôn kiểm tra bản vẽ là bản mới nhất.\n• Chưa được phép thì không tự viết, sửa lên bản vẽ.",
+  "explanation": "Mục tiêu: hỏi ký hiệu trên bản vẽ, tìm đúng vị trí và số lượng linh kiện.\nLưu ý:\n• Bản vẽ lắp cho biết gắn cái gì ở đâu; sơ đồ mạch cho biết các linh kiện nối với nhau thế nào.\n• Luôn kiểm tra bản vẽ là bản mới nhất. Chưa được phép thì không tự viết, sửa lên bản vẽ.",
+  "explanationF": "Mục tiêu: hỏi ký hiệu trên bản vẽ, tìm đúng vị trí và số lượng linh kiện.\nLưu ý:\n• Bản vẽ lắp cho biết gắn cái gì ở đâu; sơ đồ mạch cho biết các linh kiện nối với nhau thế nào.\n• Luôn kiểm tra bản vẽ là bản mới nhất. Chưa được phép thì không tự viết, sửa lên bản vẽ.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -3867,8 +3867,8 @@
   "title": "26. 電線の切断と被覆むき",
   "titleF": "26. [電線](でんせん)の[切断](せつだん)と[被覆](ひふく)むき",
   "translation": "Cắt dây điện và tuốt vỏ",
-  "explanation": "Mục tiêu: chọn đúng loại, màu, cỡ dây; cắt đúng chiều dài; tuốt vỏ không đứt lõi.\nLưu ý:\n• Kìm tuốt phải chọn rãnh đúng cỡ dây.\n• Số ghi trên lưỡi thường là đường kính, còn dây bện quy định theo tiết diện nên đừng dùng thẳng con số đó.\n• Màu và cỡ dây làm theo bản vẽ, ví dụ dây mạch điều khiển thường màu vàng, dây tiếp đất màu xanh lá.",
-  "explanationF": "Mục tiêu: chọn đúng loại, màu, cỡ dây; cắt đúng chiều dài; tuốt vỏ không đứt lõi.\nLưu ý:\n• Kìm tuốt phải chọn rãnh đúng cỡ dây.\n• Số ghi trên lưỡi thường là đường kính, còn dây bện quy định theo tiết diện nên đừng dùng thẳng con số đó.\n• Màu và cỡ dây làm theo bản vẽ, ví dụ dây mạch điều khiển thường màu vàng, dây tiếp đất màu xanh lá.",
+  "explanation": "Mục tiêu: chọn đúng loại, màu, cỡ dây; cắt đúng chiều dài; tuốt vỏ không đứt lõi.\nLưu ý:\n• Kìm tuốt phải chọn rãnh đúng cỡ dây. Số ghi trên lưỡi thường là đường kính, còn dây bện quy định theo tiết diện nên đừng dùng thẳng con số đó.\n• Màu và cỡ dây làm theo bản vẽ, ví dụ dây mạch điều khiển thường màu vàng, dây tiếp đất màu xanh lá.",
+  "explanationF": "Mục tiêu: chọn đúng loại, màu, cỡ dây; cắt đúng chiều dài; tuốt vỏ không đứt lõi.\nLưu ý:\n• Kìm tuốt phải chọn rãnh đúng cỡ dây. Số ghi trên lưỡi thường là đường kính, còn dây bện quy định theo tiết diện nên đừng dùng thẳng con số đó.\n• Màu và cỡ dây làm theo bản vẽ, ví dụ dây mạch điều khiển thường màu vàng, dây tiếp đất màu xanh lá.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -4018,8 +4018,8 @@
   "title": "27. 圧着端子の取り付け",
   "titleF": "27. [圧着](あっちゃく)[端子](たんし)の[取](と)り[付](つ)け",
   "translation": "Bấm đầu cốt",
-  "explanation": "Mục tiêu: chọn đúng đầu cốt và kìm bấm, bấm và kiểm tra, báo khi dụng cụ có vấn đề.\nLưu ý:\n• Đầu cốt và kìm bấm có nhiều loại, phải dùng đúng cặp và đúng cỡ dây.\n• Nhiều xưởng đo chiều cao mối bấm hoặc thử lực kéo vào đầu ca.\n• Lõi dây không được lòi quá dài hay quá ngắn.\n• Mối bấm hỏng thì cắt bỏ, không bấm đè lại.",
-  "explanationF": "Mục tiêu: chọn đúng đầu cốt và kìm bấm, bấm và kiểm tra, báo khi dụng cụ có vấn đề.\nLưu ý:\n• Đầu cốt và kìm bấm có nhiều loại, phải dùng đúng cặp và đúng cỡ dây.\n• Nhiều xưởng đo chiều cao mối bấm hoặc thử lực kéo vào đầu ca.\n• Lõi dây không được lòi quá dài hay quá ngắn.\n• Mối bấm hỏng thì cắt bỏ, không bấm đè lại.",
+  "explanation": "Mục tiêu: chọn đúng đầu cốt và kìm bấm, bấm và kiểm tra, báo khi dụng cụ có vấn đề.\nLưu ý:\n• Đầu cốt và kìm bấm có nhiều loại, phải dùng đúng cặp và đúng cỡ dây. Nhiều xưởng đo chiều cao mối bấm hoặc thử lực kéo vào đầu ca.\n• Lõi dây không được lòi quá dài hay quá ngắn. Mối bấm hỏng thì cắt bỏ, không bấm đè lại.",
+  "explanationF": "Mục tiêu: chọn đúng đầu cốt và kìm bấm, bấm và kiểm tra, báo khi dụng cụ có vấn đề.\nLưu ý:\n• Đầu cốt và kìm bấm có nhiều loại, phải dùng đúng cặp và đúng cỡ dây. Nhiều xưởng đo chiều cao mối bấm hoặc thử lực kéo vào đầu ca.\n• Lõi dây không được lòi quá dài hay quá ngắn. Mối bấm hỏng thì cắt bỏ, không bấm đè lại.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -4169,8 +4169,8 @@
   "title": "28. コネクタとハーネスの結束",
   "titleF": "28. コネクタとハーネスの[結束](けっそく)",
   "translation": "Cắm đầu nối và bó dây thành bộ",
-  "explanation": "Mục tiêu: cắm đúng chân, đúng màu; đi dây trên bảng gá; buộc dây gọn và chắc.\nLưu ý:\n• Cắm đầu nối đến khi nghe tiếng khớp, rồi kéo nhẹ kiểm tra nếu quy trình yêu cầu.\n• Khi rút thì kéo thân đầu nối, đừng giật dây.\n• Cắt đuôi dây rút sát gốc để không còn cạnh sắc.\n• Không gập gắt hay buộc dây quá chặt.",
-  "explanationF": "Mục tiêu: cắm đúng chân, đúng màu; đi dây trên bảng gá; buộc dây gọn và chắc.\nLưu ý:\n• Cắm đầu nối đến khi nghe tiếng khớp, rồi kéo nhẹ kiểm tra nếu quy trình yêu cầu.\n• Khi rút thì kéo thân đầu nối, đừng giật dây.\n• Cắt đuôi dây rút sát gốc để không còn cạnh sắc.\n• Không gập gắt hay buộc dây quá chặt.",
+  "explanation": "Mục tiêu: cắm đúng chân, đúng màu; đi dây trên bảng gá; buộc dây gọn và chắc.\nLưu ý:\n• Cắm đầu nối đến khi nghe tiếng khớp, rồi kéo nhẹ kiểm tra nếu quy trình yêu cầu. Khi rút thì kéo thân đầu nối, đừng giật dây.\n• Cắt đuôi dây rút sát gốc để không còn cạnh sắc. Không gập gắt hay buộc dây quá chặt.",
+  "explanationF": "Mục tiêu: cắm đúng chân, đúng màu; đi dây trên bảng gá; buộc dây gọn và chắc.\nLưu ý:\n• Cắm đầu nối đến khi nghe tiếng khớp, rồi kéo nhẹ kiểm tra nếu quy trình yêu cầu. Khi rút thì kéo thân đầu nối, đừng giật dây.\n• Cắt đuôi dây rút sát gốc để không còn cạnh sắc. Không gập gắt hay buộc dây quá chặt.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -4320,8 +4320,8 @@
   "title": "29. ねじ締めと電動ドライバー",
   "titleF": "29. ねじ[締](し)めと[電動](でんどう)ドライバー",
   "translation": "Siết vít bằng máy bắt vít",
-  "explanation": "Mục tiêu: chọn đúng vít, vòng đệm, mũi vít; siết thẳng, đúng thứ tự; báo vít hỏng hoặc thiếu.\nLưu ý:\n• Chọn mũi đúng cỡ đầu vít và giữ máy vuông góc.\n• Nhiều chỗ yêu cầu siết tạm rồi siết chính theo thứ tự đối góc.\n• Đếm vít trước và sau; thừa hay thiếu đều phải báo vì vít rơi trong máy có thể gây chập điện.",
-  "explanationF": "Mục tiêu: chọn đúng vít, vòng đệm, mũi vít; siết thẳng, đúng thứ tự; báo vít hỏng hoặc thiếu.\nLưu ý:\n• Chọn mũi đúng cỡ đầu vít và giữ máy vuông góc.\n• Nhiều chỗ yêu cầu siết tạm rồi siết chính theo thứ tự đối góc.\n• Đếm vít trước và sau; thừa hay thiếu đều phải báo vì vít rơi trong máy có thể gây chập điện.",
+  "explanation": "Mục tiêu: chọn đúng vít, vòng đệm, mũi vít; siết thẳng, đúng thứ tự; báo vít hỏng hoặc thiếu.\nLưu ý:\n• Chọn mũi đúng cỡ đầu vít và giữ máy vuông góc. Nhiều chỗ yêu cầu siết tạm rồi siết chính theo thứ tự đối góc.\n• Đếm vít trước và sau; thừa hay thiếu đều phải báo vì vít rơi trong máy có thể gây chập điện.",
+  "explanationF": "Mục tiêu: chọn đúng vít, vòng đệm, mũi vít; siết thẳng, đúng thứ tự; báo vít hỏng hoặc thiếu.\nLưu ý:\n• Chọn mũi đúng cỡ đầu vít và giữ máy vuông góc. Nhiều chỗ yêu cầu siết tạm rồi siết chính theo thứ tự đối góc.\n• Đếm vít trước và sau; thừa hay thiếu đều phải báo vì vít rơi trong máy có thể gây chập điện.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -4474,8 +4474,8 @@
   "title": "30. トルク管理と合いマーク",
   "titleF": "30. トルク[管理](かんり)と[合](あ)いマーク",
   "translation": "Quản lý lực siết và vạch đánh dấu",
-  "explanation": "Mục tiêu: kiểm tra dụng cụ lực đầu ca, siết đúng lực, vạch dấu, không tự chỉnh.\nLưu ý:\n• Dụng cụ siết có đo lực sẽ ngắt hoặc kêu tách khi đạt lực đã đặt; đạt rồi thì không siết thêm.\n• Vạch dấu kẻ liền từ đầu vít sang mặt chi tiết, vạch lệch là dấu hiệu vít đã xoay.\n• Giá trị lực và cách vạch theo quy trình.",
-  "explanationF": "Mục tiêu: kiểm tra dụng cụ lực đầu ca, siết đúng lực, vạch dấu, không tự chỉnh.\nLưu ý:\n• Dụng cụ siết có đo lực sẽ ngắt hoặc kêu tách khi đạt lực đã đặt; đạt rồi thì không siết thêm.\n• Vạch dấu kẻ liền từ đầu vít sang mặt chi tiết, vạch lệch là dấu hiệu vít đã xoay.\n• Giá trị lực và cách vạch theo quy trình.",
+  "explanation": "Mục tiêu: kiểm tra dụng cụ lực đầu ca, siết đúng lực, vạch dấu, không tự chỉnh.\nLưu ý:\n• Dụng cụ siết có đo lực sẽ ngắt hoặc kêu tách khi đạt lực đã đặt; đạt rồi thì không siết thêm.\n• Vạch dấu kẻ liền từ đầu vít sang mặt chi tiết, vạch lệch là dấu hiệu vít đã xoay. Giá trị lực và cách vạch theo quy trình.",
+  "explanationF": "Mục tiêu: kiểm tra dụng cụ lực đầu ca, siết đúng lực, vạch dấu, không tự chỉnh.\nLưu ý:\n• Dụng cụ siết có đo lực sẽ ngắt hoặc kêu tách khi đạt lực đã đặt; đạt rồi thì không siết thêm.\n• Vạch dấu kẻ liền từ đầu vít sang mặt chi tiết, vạch lệch là dấu hiệu vít đã xoay. Giá trị lực và cách vạch theo quy trình.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh",
@@ -4630,8 +4630,8 @@
   "title": "31. 配電盤・制御盤と開閉器具の組立て",
   "titleF": "31. [配電盤](はいでんばん)・[制御盤](せいぎょばん)と[開閉器具](かいへいきぐ)の[組立](くみた)て",
   "translation": "Lắp tủ điện và khí cụ đóng cắt",
-  "explanation": "Mục tiêu: gắn khí cụ lên tủ, đấu dây theo sơ đồ, kiểm tra tiếp điểm.\nLưu ý:\n• Đấu từng dây theo 接続図 (sơ đồ đấu nối), dây nào xong thì đánh dấu trên sơ đồ để khỏi sót.\n• Kiểm tra số dây khớp ký hiệu cầu đấu và siết vít cầu đấu đúng lực.\n• Mẩu dây, vít rơi trong tủ phải lấy hết trước khi cấp điện.",
-  "explanationF": "Mục tiêu: gắn khí cụ lên tủ, đấu dây theo sơ đồ, kiểm tra tiếp điểm.\nLưu ý:\n• Đấu từng dây theo [接続図](せつぞくず) (sơ đồ đấu nối), dây nào xong thì đánh dấu trên sơ đồ để khỏi sót.\n• Kiểm tra số dây khớp ký hiệu cầu đấu và siết vít cầu đấu đúng lực.\n• Mẩu dây, vít rơi trong tủ phải lấy hết trước khi cấp điện.",
+  "explanation": "Mục tiêu: gắn khí cụ lên tủ, đấu dây theo sơ đồ, kiểm tra tiếp điểm.\nLưu ý:\n• Đấu từng dây theo 接続図 (sơ đồ đấu nối), dây nào xong thì đánh dấu trên sơ đồ để khỏi sót. Kiểm tra số dây khớp ký hiệu cầu đấu và siết vít cầu đấu đúng lực.\n• Mẩu dây, vít rơi trong tủ phải lấy hết trước khi cấp điện.",
+  "explanationF": "Mục tiêu: gắn khí cụ lên tủ, đấu dây theo sơ đồ, kiểm tra tiếp điểm.\nLưu ý:\n• Đấu từng dây theo [接続図](せつぞくず) (sơ đồ đấu nối), dây nào xong thì đánh dấu trên sơ đồ để khỏi sót. Kiểm tra số dây khớp ký hiệu cầu đấu và siết vít cầu đấu đúng lực.\n• Mẩu dây, vít rơi trong tủ phải lấy hết trước khi cấp điện.",
   "vai": {
    "A": "Anh/chị Ito (tổ tủ điện)",
    "B": "Minh"
@@ -4785,8 +4785,8 @@
   "title": "32. モータの組立てと巻線",
   "titleF": "32. モータの[組立](くみた)てと[巻線](まきせん)",
   "translation": "Lắp động cơ và quấn dây",
-  "explanation": "Mục tiêu: chạy máy quấn dây, giữ đúng số vòng, lắp ổ bi và rô-to cẩn thận.\nLưu ý:\n• Dây quấn có lớp men cách điện mỏng, xước là có thể chập.\n• Số vòng, đường kính dây, lực căng làm theo phiếu thao tác.\n• Khi đang quấn, không chạm tay vào phần quay và không đeo găng tay vì găng dễ bị cuốn vào máy.\n• Khi tẩm và sấy sơn, chú ý hơi dung môi và nhiệt.",
-  "explanationF": "Mục tiêu: chạy máy quấn dây, giữ đúng số vòng, lắp ổ bi và rô-to cẩn thận.\nLưu ý:\n• Dây quấn có lớp men cách điện mỏng, xước là có thể chập.\n• Số vòng, đường kính dây, lực căng làm theo phiếu thao tác.\n• Khi đang quấn, không chạm tay vào phần quay và không đeo găng tay vì găng dễ bị cuốn vào máy.\n• Khi tẩm và sấy sơn, chú ý hơi dung môi và nhiệt.",
+  "explanation": "Mục tiêu: chạy máy quấn dây, giữ đúng số vòng, lắp ổ bi và rô-to cẩn thận.\nLưu ý:\n• Dây quấn có lớp men cách điện mỏng, xước là có thể chập. Số vòng, đường kính dây, lực căng làm theo phiếu thao tác.\n• Khi đang quấn, không chạm tay vào phần quay và không đeo găng tay vì găng dễ bị cuốn vào máy. Khi tẩm và sấy sơn, chú ý hơi dung môi và nhiệt.",
+  "explanationF": "Mục tiêu: chạy máy quấn dây, giữ đúng số vòng, lắp ổ bi và rô-to cẩn thận.\nLưu ý:\n• Dây quấn có lớp men cách điện mỏng, xước là có thể chập. Số vòng, đường kính dây, lực căng làm theo phiếu thao tác.\n• Khi đang quấn, không chạm tay vào phần quay và không đeo găng tay vì găng dễ bị cuốn vào máy. Khi tẩm và sấy sơn, chú ý hơi dung môi và nhiệt.",
   "vai": {
    "A": "Anh/chị Mori (tổ động cơ)",
    "B": "Minh"
@@ -4939,8 +4939,8 @@
   "title": "33. 変圧器の組立て",
   "titleF": "33. [変圧器](へんあつき)の[組立](くみた)て",
   "translation": "Lắp máy biến áp",
-  "explanation": "Mục tiêu: xếp lõi thép, quấn cách điện, đấu đầu ra đúng ký hiệu.\nLưu ý:\n• Nhầm cuộn sơ cấp với cuộn thứ cấp thì điện áp sẽ sai và gây nguy hiểm.\n• Lá thép mỏng có cạnh sắc nên đeo găng theo quy định.\n• Khối lõi nặng, dễ kẹp tay và đau lưng.\n• Sau khi tẩm sơn, sấy, đồ còn rất nóng.",
-  "explanationF": "Mục tiêu: xếp lõi thép, quấn cách điện, đấu đầu ra đúng ký hiệu.\nLưu ý:\n• Nhầm cuộn sơ cấp với cuộn thứ cấp thì điện áp sẽ sai và gây nguy hiểm.\n• Lá thép mỏng có cạnh sắc nên đeo găng theo quy định.\n• Khối lõi nặng, dễ kẹp tay và đau lưng.\n• Sau khi tẩm sơn, sấy, đồ còn rất nóng.",
+  "explanation": "Mục tiêu: xếp lõi thép, quấn cách điện, đấu đầu ra đúng ký hiệu.\nLưu ý:\n• Nhầm cuộn sơ cấp với cuộn thứ cấp thì điện áp sẽ sai và gây nguy hiểm.\n• Lá thép mỏng có cạnh sắc nên đeo găng theo quy định. Khối lõi nặng, dễ kẹp tay và đau lưng.\n• Sau khi tẩm sơn, sấy, đồ còn rất nóng.",
+  "explanationF": "Mục tiêu: xếp lõi thép, quấn cách điện, đấu đầu ra đúng ký hiệu.\nLưu ý:\n• Nhầm cuộn sơ cấp với cuộn thứ cấp thì điện áp sẽ sai và gây nguy hiểm.\n• Lá thép mỏng có cạnh sắc nên đeo găng theo quy định. Khối lõi nặng, dễ kẹp tay và đau lưng.\n• Sau khi tẩm sơn, sấy, đồ còn rất nóng.",
   "vai": {
    "A": "Anh/chị Mori (tổ biến áp)",
    "B": "Minh"
@@ -5090,8 +5090,8 @@
   "title": "34. 外観検査と限度見本",
   "titleF": "34. [外観検査](がいかんけんさ)と[限度見本](げんどみほん)",
   "translation": "Kiểm tra ngoại quan và mẫu giới hạn",
-  "explanation": "Mục tiêu: xem sản phẩm theo thứ tự, so với mẫu giới hạn, đưa hàng khó phán đoán sang giữ lại.\nLưu ý:\n• Ngoại quan gồm xước, bẩn, biến dạng, vỡ.\n• Bảng mạch còn xem lỗi hàn, thiếu linh kiện, sai cực.\n• Mẫu giới hạn là mẫu cho thấy mức lỗi còn chấp nhận được.\n• Phân vân thì để riêng và hỏi, đừng phán đoán theo cảm giác.\n• Mỏi mắt dễ sót nên nghỉ theo quy định.",
-  "explanationF": "Mục tiêu: xem sản phẩm theo thứ tự, so với mẫu giới hạn, đưa hàng khó phán đoán sang giữ lại.\nLưu ý:\n• Ngoại quan gồm xước, bẩn, biến dạng, vỡ.\n• Bảng mạch còn xem lỗi hàn, thiếu linh kiện, sai cực.\n• Mẫu giới hạn là mẫu cho thấy mức lỗi còn chấp nhận được.\n• Phân vân thì để riêng và hỏi, đừng phán đoán theo cảm giác.\n• Mỏi mắt dễ sót nên nghỉ theo quy định.",
+  "explanation": "Mục tiêu: xem sản phẩm theo thứ tự, so với mẫu giới hạn, đưa hàng khó phán đoán sang giữ lại.\nLưu ý:\n• Ngoại quan gồm xước, bẩn, biến dạng, vỡ; bảng mạch còn xem lỗi hàn, thiếu linh kiện, sai cực.\n• Mẫu giới hạn là mẫu cho thấy mức lỗi còn chấp nhận được. Phân vân thì để riêng và hỏi, đừng phán đoán theo cảm giác.\n• Mỏi mắt dễ sót nên nghỉ theo quy định.",
+  "explanationF": "Mục tiêu: xem sản phẩm theo thứ tự, so với mẫu giới hạn, đưa hàng khó phán đoán sang giữ lại.\nLưu ý:\n• Ngoại quan gồm xước, bẩn, biến dạng, vỡ; bảng mạch còn xem lỗi hàn, thiếu linh kiện, sai cực.\n• Mẫu giới hạn là mẫu cho thấy mức lỗi còn chấp nhận được. Phân vân thì để riêng và hỏi, đừng phán đoán theo cảm giác.\n• Mỏi mắt dễ sót nên nghỉ theo quy định.",
   "vai": {
    "A": "Anh/chị Suzuki (phòng chất lượng)",
    "B": "Minh"
@@ -5245,8 +5245,8 @@
   "title": "35. テスターで導通と電圧を測る",
   "titleF": "35. テスターで[導通](どうつう)と[電圧](でんあつ)を[測](はか)る",
   "translation": "Đo thông mạch và điện áp bằng đồng hồ",
-  "explanation": "Mục tiêu: chọn đúng thang đo, đặt que đo đúng cách, đọc số và báo giá trị bất thường.\nLưu ý:\n• Đo điện áp thì mắc song song, đo dòng thì mắc nối tiếp.\n• Đo điện trở, thông mạch phải ngắt nguồn trước.\n• Chưa đoán được giá trị thì bắt đầu từ thang lớn nhất.\n• Không chạm tay vào đầu kim loại của que đo.\n• Que đỏ cắm cực cộng, que đen cực trừ.",
-  "explanationF": "Mục tiêu: chọn đúng thang đo, đặt que đo đúng cách, đọc số và báo giá trị bất thường.\nLưu ý:\n• Đo điện áp thì mắc song song, đo dòng thì mắc nối tiếp.\n• Đo điện trở, thông mạch phải ngắt nguồn trước.\n• Chưa đoán được giá trị thì bắt đầu từ thang lớn nhất.\n• Không chạm tay vào đầu kim loại của que đo.\n• Que đỏ cắm cực cộng, que đen cực trừ.",
+  "explanation": "Mục tiêu: chọn đúng thang đo, đặt que đo đúng cách, đọc số và báo giá trị bất thường.\nLưu ý:\n• Đo điện áp thì mắc song song, đo dòng thì mắc nối tiếp. Đo điện trở, thông mạch phải ngắt nguồn trước.\n• Chưa đoán được giá trị thì bắt đầu từ thang lớn nhất.\n• Không chạm tay vào đầu kim loại của que đo; que đỏ cắm cực cộng, que đen cực trừ.",
+  "explanationF": "Mục tiêu: chọn đúng thang đo, đặt que đo đúng cách, đọc số và báo giá trị bất thường.\nLưu ý:\n• Đo điện áp thì mắc song song, đo dòng thì mắc nối tiếp. Đo điện trở, thông mạch phải ngắt nguồn trước.\n• Chưa đoán được giá trị thì bắt đầu từ thang lớn nhất.\n• Không chạm tay vào đầu kim loại của que đo; que đỏ cắm cực cộng, que đen cực trừ.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -5399,8 +5399,8 @@
   "title": "36. 絶縁・耐電圧と機能の検査",
   "titleF": "36. [絶縁](ぜつえん)・[耐電圧](たいでんあつ)と[機能](きのう)の[検査](けんさ)",
   "translation": "Thử cách điện, chịu điện áp và chức năng",
-  "explanation": "Mục tiêu: làm thử nghiệm điện áp cao đúng quy trình, thử chức năng, kiểm tra hạn hiệu chuẩn.\nLưu ý:\n• Thử chịu điện áp dùng điện áp cao, chỉ người đã được đào tạo và cho phép mới làm.\n• Trước khi bấm nút phải nhìn xung quanh.\n• Đang thử và khi chưa xả điện thì không chạm.\n• Máy đo quá hạn hiệu chuẩn (hạn kiểm tra độ chính xác) thì không được dùng.",
-  "explanationF": "Mục tiêu: làm thử nghiệm điện áp cao đúng quy trình, thử chức năng, kiểm tra hạn hiệu chuẩn.\nLưu ý:\n• Thử chịu điện áp dùng điện áp cao, chỉ người đã được đào tạo và cho phép mới làm.\n• Trước khi bấm nút phải nhìn xung quanh.\n• Đang thử và khi chưa xả điện thì không chạm.\n• Máy đo quá hạn hiệu chuẩn (hạn kiểm tra độ chính xác) thì không được dùng.",
+  "explanation": "Mục tiêu: làm thử nghiệm điện áp cao đúng quy trình, thử chức năng, kiểm tra hạn hiệu chuẩn.\nLưu ý:\n• Thử chịu điện áp dùng điện áp cao, chỉ người đã được đào tạo và cho phép mới làm. Trước khi bấm nút phải nhìn xung quanh. Đang thử và khi chưa xả điện thì không chạm.\n• Máy đo quá hạn hiệu chuẩn (hạn kiểm tra độ chính xác) thì không được dùng.",
+  "explanationF": "Mục tiêu: làm thử nghiệm điện áp cao đúng quy trình, thử chức năng, kiểm tra hạn hiệu chuẩn.\nLưu ý:\n• Thử chịu điện áp dùng điện áp cao, chỉ người đã được đào tạo và cho phép mới làm. Trước khi bấm nút phải nhìn xung quanh. Đang thử và khi chưa xả điện thì không chạm.\n• Máy đo quá hạn hiệu chuẩn (hạn kiểm tra độ chính xác) thì không được dùng.",
   "vai": {
    "A": "Anh/chị Suzuki (phòng chất lượng)",
    "B": "Minh"
@@ -5553,8 +5553,8 @@
   "title": "37. 不良品の扱いと報告",
   "titleF": "37. [不良品](ふりょうひん)の[扱](あつか)いと[報告](ほうこく)",
   "translation": "Xử lý hàng lỗi và báo cáo",
-  "explanation": "Mục tiêu: cách ly hàng lỗi, báo nhanh và rõ, nhận mình làm sai.\nLưu ý:\n• Hàng lỗi để vào chỗ quy định và ghi phiếu, không tự sửa, không tự vứt.\n• Báo theo thứ tự: chuyện gì, mã hàng nào, mấy cái, từ lúc nào.\n• Một lỗi lặp lại thì dừng tay và báo ngay.\n• Giấu lỗi gây thiệt hại lớn hơn nhiều.",
-  "explanationF": "Mục tiêu: cách ly hàng lỗi, báo nhanh và rõ, nhận mình làm sai.\nLưu ý:\n• Hàng lỗi để vào chỗ quy định và ghi phiếu, không tự sửa, không tự vứt.\n• Báo theo thứ tự: chuyện gì, mã hàng nào, mấy cái, từ lúc nào.\n• Một lỗi lặp lại thì dừng tay và báo ngay.\n• Giấu lỗi gây thiệt hại lớn hơn nhiều.",
+  "explanation": "Mục tiêu: cách ly hàng lỗi, báo nhanh và rõ, nhận mình làm sai.\nLưu ý:\n• Hàng lỗi để vào chỗ quy định và ghi phiếu, không tự sửa, không tự vứt.\n• Báo theo thứ tự: chuyện gì, mã hàng nào, mấy cái, từ lúc nào.\n• Một lỗi lặp lại thì dừng tay và báo ngay. Giấu lỗi gây thiệt hại lớn hơn nhiều.",
+  "explanationF": "Mục tiêu: cách ly hàng lỗi, báo nhanh và rõ, nhận mình làm sai.\nLưu ý:\n• Hàng lỗi để vào chỗ quy định và ghi phiếu, không tự sửa, không tự vứt.\n• Báo theo thứ tự: chuyện gì, mã hàng nào, mấy cái, từ lúc nào.\n• Một lỗi lặp lại thì dừng tay và báo ngay. Giấu lỗi gây thiệt hại lớn hơn nhiều.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh"
@@ -5709,8 +5709,8 @@
   "title": "38. 記録とトレーサビリティ",
   "titleF": "38. [記録](きろく)とトレーサビリティ",
   "translation": "Ghi chép và truy xuất nguồn gốc",
-  "explanation": "Mục tiêu: quét mã, ghi số lô, ghi ngay khi làm, sửa ghi chép đúng cách.\nLưu ý:\n• Truy xuất nguồn gốc giúp biết sản phẩm nào dùng linh kiện lô nào, ai làm, lúc nào, để khoanh vùng khi có lỗi.\n• Hãy ghi đúng sự thật và ghi ngay.\n• Nhiều công ty cấm bút xóa: gạch ngang chỗ sai, ghi lại, ký tên; làm theo quy định nơi mình.",
-  "explanationF": "Mục tiêu: quét mã, ghi số lô, ghi ngay khi làm, sửa ghi chép đúng cách.\nLưu ý:\n• Truy xuất nguồn gốc giúp biết sản phẩm nào dùng linh kiện lô nào, ai làm, lúc nào, để khoanh vùng khi có lỗi.\n• Hãy ghi đúng sự thật và ghi ngay.\n• Nhiều công ty cấm bút xóa: gạch ngang chỗ sai, ghi lại, ký tên; làm theo quy định nơi mình.",
+  "explanation": "Mục tiêu: quét mã, ghi số lô, ghi ngay khi làm, sửa ghi chép đúng cách.\nLưu ý:\n• Truy xuất nguồn gốc giúp biết sản phẩm nào dùng linh kiện lô nào, ai làm, lúc nào, để khoanh vùng khi có lỗi.\n• Hãy ghi đúng sự thật và ghi ngay. Nhiều công ty cấm bút xóa: gạch ngang chỗ sai, ghi lại, ký tên; làm theo quy định nơi mình.",
+  "explanationF": "Mục tiêu: quét mã, ghi số lô, ghi ngay khi làm, sửa ghi chép đúng cách.\nLưu ý:\n• Truy xuất nguồn gốc giúp biết sản phẩm nào dùng linh kiện lô nào, ai làm, lúc nào, để khoanh vùng khi có lỗi.\n• Hãy ghi đúng sự thật và ghi ngay. Nhiều công ty cấm bút xóa: gạch ngang chỗ sai, ghi lại, ký tên; làm theo quy định nơi mình.",
   "vai": {
    "A": "Anh/chị Suzuki (phòng chất lượng)",
    "B": "Minh"
@@ -5864,8 +5864,8 @@
   "title": "39. 原因を調べて再発を防ぐ",
   "titleF": "39. [原因](げんいん)を[調](しら)べて[再発](さいはつ)を[防](ふせ)ぐ",
   "translation": "Tìm nguyên nhân và ngăn tái diễn",
-  "explanation": "Mục tiêu: kể lại đúng tình huống, nói về 4M và điểm thay đổi, đề xuất đối sách.\nLưu ý:\n• Tìm nguyên nhân không phải để đổ lỗi.\n• Hãy đến tận nơi, xem tận vật, dựa trên sự thật.\n• Kể đúng điều đã thấy, đã làm; không nhớ thì nói không nhớ.\n• Lỗi dễ sinh khi có thay đổi ở 4M (người, máy, vật liệu, cách làm), ví dụ đổi người hay đổi lô linh kiện.",
-  "explanationF": "Mục tiêu: kể lại đúng tình huống, nói về 4M và điểm thay đổi, đề xuất đối sách.\nLưu ý:\n• Tìm nguyên nhân không phải để đổ lỗi.\n• Hãy đến tận nơi, xem tận vật, dựa trên sự thật.\n• Kể đúng điều đã thấy, đã làm; không nhớ thì nói không nhớ.\n• Lỗi dễ sinh khi có thay đổi ở 4M (người, máy, vật liệu, cách làm), ví dụ đổi người hay đổi lô linh kiện.",
+  "explanation": "Mục tiêu: kể lại đúng tình huống, nói về 4M và điểm thay đổi, đề xuất đối sách.\nLưu ý:\n• Tìm nguyên nhân không phải để đổ lỗi. Hãy đến tận nơi, xem tận vật, dựa trên sự thật.\n• Kể đúng điều đã thấy, đã làm; không nhớ thì nói không nhớ.\n• Lỗi dễ sinh khi có thay đổi ở 4M (người, máy, vật liệu, cách làm), ví dụ đổi người hay đổi lô linh kiện.",
+  "explanationF": "Mục tiêu: kể lại đúng tình huống, nói về 4M và điểm thay đổi, đề xuất đối sách.\nLưu ý:\n• Tìm nguyên nhân không phải để đổ lỗi. Hãy đến tận nơi, xem tận vật, dựa trên sự thật.\n• Kể đúng điều đã thấy, đã làm; không nhớ thì nói không nhớ.\n• Lỗi dễ sinh khi có thay đổi ở 4M (người, máy, vật liệu, cách làm), ví dụ đổi người hay đổi lô linh kiện.",
   "vai": {
    "A": "Anh/chị Suzuki (phòng chất lượng)",
    "B": "Minh",
@@ -6166,8 +6166,8 @@
   "title": "41. 設備の停止と段取り替え",
   "titleF": "41. [設備](せつび)の[停止](ていし)と[段取](だんど)り[替](が)え",
   "translation": "Máy dừng và chuyển đổi mã hàng",
-  "explanation": "Mục tiêu: dừng, gọi, chờ khi máy lỗi; đọc lại mã lỗi; chuyển mã hàng không để sót đồ cũ.\nLưu ý:\n• Khi máy trục trặc thì dừng, gọi, chờ.\n• Không tự mở nắp, không vô hiệu hóa cảm biến an toàn, không tự khởi động lại khi chưa được phép.\n• Khi đổi mã hàng, cất hết linh kiện và bản vẽ cũ rồi mới đưa đồ mới ra.\n• Sản phẩm đầu phải được xác nhận.",
-  "explanationF": "Mục tiêu: dừng, gọi, chờ khi máy lỗi; đọc lại mã lỗi; chuyển mã hàng không để sót đồ cũ.\nLưu ý:\n• Khi máy trục trặc thì dừng, gọi, chờ.\n• Không tự mở nắp, không vô hiệu hóa cảm biến an toàn, không tự khởi động lại khi chưa được phép.\n• Khi đổi mã hàng, cất hết linh kiện và bản vẽ cũ rồi mới đưa đồ mới ra.\n• Sản phẩm đầu phải được xác nhận.",
+  "explanation": "Mục tiêu: dừng, gọi, chờ khi máy lỗi; đọc lại mã lỗi; chuyển mã hàng không để sót đồ cũ.\nLưu ý:\n• Khi máy trục trặc thì dừng, gọi, chờ. Không tự mở nắp, không vô hiệu hóa cảm biến an toàn, không tự khởi động lại khi chưa được phép.\n• Khi đổi mã hàng, cất hết linh kiện và bản vẽ cũ rồi mới đưa đồ mới ra; sản phẩm đầu phải được xác nhận.",
+  "explanationF": "Mục tiêu: dừng, gọi, chờ khi máy lỗi; đọc lại mã lỗi; chuyển mã hàng không để sót đồ cũ.\nLưu ý:\n• Khi máy trục trặc thì dừng, gọi, chờ. Không tự mở nắp, không vô hiệu hóa cảm biến an toàn, không tự khởi động lại khi chưa được phép.\n• Khi đổi mã hàng, cất hết linh kiện và bản vẽ cũ rồi mới đưa đồ mới ra; sản phẩm đầu phải được xác nhận.",
   "vai": {
    "A": "Anh/chị Takahashi (bảo trì)",
    "B": "Minh",
@@ -6317,8 +6317,8 @@
   "title": "42. 日常点検と保全",
   "titleF": "42. [日常点検](にちじょうてんけん)と[保全](ほぜん)",
   "translation": "Kiểm tra hằng ngày và bảo dưỡng",
-  "explanation": "Mục tiêu: kiểm tra máy theo bảng, báo tiếng, mùi, rung bất thường, tra mỡ đúng chỗ.\nLưu ý:\n• Bảo dưỡng phòng ngừa là kiểm tra, thay thế trước khi hỏng.\n• Chỉ đánh dấu bảng kiểm tra sau khi đã xem thật.\n• Tra dầu mỡ đúng loại, đúng chỗ, không để dính vào sản phẩm.\n• Việc sửa chữa, mở tủ điện để người được giao làm.",
-  "explanationF": "Mục tiêu: kiểm tra máy theo bảng, báo tiếng, mùi, rung bất thường, tra mỡ đúng chỗ.\nLưu ý:\n• Bảo dưỡng phòng ngừa là kiểm tra, thay thế trước khi hỏng.\n• Chỉ đánh dấu bảng kiểm tra sau khi đã xem thật.\n• Tra dầu mỡ đúng loại, đúng chỗ, không để dính vào sản phẩm.\n• Việc sửa chữa, mở tủ điện để người được giao làm.",
+  "explanation": "Mục tiêu: kiểm tra máy theo bảng, báo tiếng, mùi, rung bất thường, tra mỡ đúng chỗ.\nLưu ý:\n• Bảo dưỡng phòng ngừa là kiểm tra, thay thế trước khi hỏng. Chỉ đánh dấu bảng kiểm tra sau khi đã xem thật.\n• Tra dầu mỡ đúng loại, đúng chỗ, không để dính vào sản phẩm. Việc sửa chữa, mở tủ điện để người được giao làm.",
+  "explanationF": "Mục tiêu: kiểm tra máy theo bảng, báo tiếng, mùi, rung bất thường, tra mỡ đúng chỗ.\nLưu ý:\n• Bảo dưỡng phòng ngừa là kiểm tra, thay thế trước khi hỏng. Chỉ đánh dấu bảng kiểm tra sau khi đã xem thật.\n• Tra dầu mỡ đúng loại, đúng chỗ, không để dính vào sản phẩm. Việc sửa chữa, mở tủ điện để người được giao làm.",
   "vai": {
    "A": "Anh/chị Takahashi (bảo trì)",
    "B": "Minh"
@@ -6472,8 +6472,8 @@
   "title": "43. 梱包と出荷",
   "titleF": "43. [梱包](こんぽう)と[出荷](しゅっか)",
   "translation": "Đóng gói và xuất hàng",
-  "explanation": "Mục tiêu: đóng gói đúng vật liệu, đúng số lượng, dán nhãn chú ý, xếp hàng an toàn.\nLưu ý:\n• Đóng gói công nghiệp để giữ chất lượng khi lưu kho, vận chuyển: chống va đập, ẩm, tĩnh điện.\n• Phải đúng số lượng, đúng hàng, đúng nơi gửi.\n• Vật nặng thì hạ thấp người rồi mới nhấc.\n• Quá nặng thì dùng xe hoặc hai người.",
-  "explanationF": "Mục tiêu: đóng gói đúng vật liệu, đúng số lượng, dán nhãn chú ý, xếp hàng an toàn.\nLưu ý:\n• Đóng gói công nghiệp để giữ chất lượng khi lưu kho, vận chuyển: chống va đập, ẩm, tĩnh điện.\n• Phải đúng số lượng, đúng hàng, đúng nơi gửi.\n• Vật nặng thì hạ thấp người rồi mới nhấc.\n• Quá nặng thì dùng xe hoặc hai người.",
+  "explanation": "Mục tiêu: đóng gói đúng vật liệu, đúng số lượng, dán nhãn chú ý, xếp hàng an toàn.\nLưu ý:\n• Đóng gói công nghiệp để giữ chất lượng khi lưu kho, vận chuyển: chống va đập, ẩm, tĩnh điện. Phải đúng số lượng, đúng hàng, đúng nơi gửi.\n• Vật nặng thì hạ thấp người rồi mới nhấc; quá nặng thì dùng xe hoặc hai người.",
+  "explanationF": "Mục tiêu: đóng gói đúng vật liệu, đúng số lượng, dán nhãn chú ý, xếp hàng an toàn.\nLưu ý:\n• Đóng gói công nghiệp để giữ chất lượng khi lưu kho, vận chuyển: chống va đập, ẩm, tĩnh điện. Phải đúng số lượng, đúng hàng, đúng nơi gửi.\n• Vật nặng thì hạ thấp người rồi mới nhấc; quá nặng thì dùng xe hoặc hai người.",
   "vai": {
    "A": "Anh/chị Kobayashi (kho)",
    "B": "Minh"
@@ -6625,8 +6625,8 @@
   "title": "44. 後片づけと交代の引き継ぎ",
   "titleF": "44. [後片](あとかた)づけと[交代](こうたい)の[引](ひ)き[継](つ)ぎ",
   "translation": "Dọn dẹp và bàn giao ca",
-  "explanation": "Mục tiêu: dọn chỗ làm, tắt thiết bị, bàn giao số lượng, hàng dở, lỗi và việc cần chú ý.\nLưu ý:\n• Dọn dẹp giúp giảm dị vật, tránh lấy nhầm và vấp ngã.\n• Trả dụng cụ, linh kiện, quy trình về chỗ cũ và tắt mỏ hàn.\n• Bàn giao bằng cả lời và giấy: làm được bao nhiêu, còn dở ở bước nào, lỗi gì, máy nào bất thường.",
-  "explanationF": "Mục tiêu: dọn chỗ làm, tắt thiết bị, bàn giao số lượng, hàng dở, lỗi và việc cần chú ý.\nLưu ý:\n• Dọn dẹp giúp giảm dị vật, tránh lấy nhầm và vấp ngã.\n• Trả dụng cụ, linh kiện, quy trình về chỗ cũ và tắt mỏ hàn.\n• Bàn giao bằng cả lời và giấy: làm được bao nhiêu, còn dở ở bước nào, lỗi gì, máy nào bất thường.",
+  "explanation": "Mục tiêu: dọn chỗ làm, tắt thiết bị, bàn giao số lượng, hàng dở, lỗi và việc cần chú ý.\nLưu ý:\n• Dọn dẹp giúp giảm dị vật, tránh lấy nhầm và vấp ngã. Trả dụng cụ, linh kiện, quy trình về chỗ cũ và tắt mỏ hàn.\n• Bàn giao bằng cả lời và giấy: làm được bao nhiêu, còn dở ở bước nào, lỗi gì, máy nào bất thường.",
+  "explanationF": "Mục tiêu: dọn chỗ làm, tắt thiết bị, bàn giao số lượng, hàng dở, lỗi và việc cần chú ý.\nLưu ý:\n• Dọn dẹp giúp giảm dị vật, tránh lấy nhầm và vấp ngã. Trả dụng cụ, linh kiện, quy trình về chỗ cũ và tắt mỏ hàn.\n• Bàn giao bằng cả lời và giấy: làm được bao nhiêu, còn dở ở bước nào, lỗi gì, máy nào bất thường.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -6777,8 +6777,8 @@
   "title": "45. プリント配線板の製造",
   "titleF": "45. プリント[配線板](はいせんばん)の[製造](せいぞう)",
   "translation": "Sản xuất bảng mạch in",
-  "explanation": "Mục tiêu: hiểu các bước phơi sáng, hiện ảnh, ăn mòn; kiểm tra dữ liệu thiết kế; dùng hóa chất an toàn.\nLưu ý:\n• Một cách phổ biến là phủ chất cảm quang, phơi sáng qua phim, hiện ảnh, ăn mòn phần đồng thừa rồi rửa bỏ lớp bảo vệ.\n• Nồng độ và nhiệt độ dung dịch phải quản lý chặt.\n• Dùng kính và găng chịu hóa chất.\n• Bị dính thì rửa ngay bằng nhiều nước và báo.\n• Mỗi xưởng làm một khác.",
-  "explanationF": "Mục tiêu: hiểu các bước phơi sáng, hiện ảnh, ăn mòn; kiểm tra dữ liệu thiết kế; dùng hóa chất an toàn.\nLưu ý:\n• Một cách phổ biến là phủ chất cảm quang, phơi sáng qua phim, hiện ảnh, ăn mòn phần đồng thừa rồi rửa bỏ lớp bảo vệ.\n• Nồng độ và nhiệt độ dung dịch phải quản lý chặt.\n• Dùng kính và găng chịu hóa chất.\n• Bị dính thì rửa ngay bằng nhiều nước và báo.\n• Mỗi xưởng làm một khác.",
+  "explanation": "Mục tiêu: hiểu các bước phơi sáng, hiện ảnh, ăn mòn; kiểm tra dữ liệu thiết kế; dùng hóa chất an toàn.\nLưu ý:\n• Một cách phổ biến là phủ chất cảm quang, phơi sáng qua phim, hiện ảnh, ăn mòn phần đồng thừa rồi rửa bỏ lớp bảo vệ.\n• Nồng độ và nhiệt độ dung dịch phải quản lý chặt.\n• Dùng kính và găng chịu hóa chất; bị dính thì rửa ngay bằng nhiều nước và báo. Mỗi xưởng làm một khác.",
+  "explanationF": "Mục tiêu: hiểu các bước phơi sáng, hiện ảnh, ăn mòn; kiểm tra dữ liệu thiết kế; dùng hóa chất an toàn.\nLưu ý:\n• Một cách phổ biến là phủ chất cảm quang, phơi sáng qua phim, hiện ảnh, ăn mòn phần đồng thừa rồi rửa bỏ lớp bảo vệ.\n• Nồng độ và nhiệt độ dung dịch phải quản lý chặt.\n• Dùng kính và găng chịu hóa chất; bị dính thì rửa ngay bằng nhiều nước và báo. Mỗi xưởng làm một khác.",
   "vai": {
    "A": "Anh/chị Ogawa (xưởng bảng mạch)",
    "B": "Minh"
@@ -6932,8 +6932,8 @@
   "title": "46. 射出成形の作業",
   "titleF": "46. [射出成形](しゃしゅつせいけい)の[作業](さぎょう)",
   "translation": "Vận hành máy ép phun nhựa",
-  "explanation": "Mục tiêu: sấy và nạp hạt nhựa, lấy sản phẩm an toàn, không tự đổi điều kiện ép.\nLưu ý:\n• Nhựa nóng chảy được bơm vào khuôn rồi làm nguội.\n• Xi-lanh, khuôn, nhựa xả ra đều rất nóng.\n• Cửa an toàn chưa mở hẳn hoặc máy chưa dừng thì tuyệt đối không thò tay vào vùng khuôn, và không bao giờ vô hiệu hóa cửa.\n• Đổi điều kiện ép là việc của người được chỉ định.",
-  "explanationF": "Mục tiêu: sấy và nạp hạt nhựa, lấy sản phẩm an toàn, không tự đổi điều kiện ép.\nLưu ý:\n• Nhựa nóng chảy được bơm vào khuôn rồi làm nguội.\n• Xi-lanh, khuôn, nhựa xả ra đều rất nóng.\n• Cửa an toàn chưa mở hẳn hoặc máy chưa dừng thì tuyệt đối không thò tay vào vùng khuôn, và không bao giờ vô hiệu hóa cửa.\n• Đổi điều kiện ép là việc của người được chỉ định.",
+  "explanation": "Mục tiêu: sấy và nạp hạt nhựa, lấy sản phẩm an toàn, không tự đổi điều kiện ép.\nLưu ý:\n• Nhựa nóng chảy được bơm vào khuôn rồi làm nguội. Xi-lanh, khuôn, nhựa xả ra đều rất nóng.\n• Cửa an toàn chưa mở hẳn hoặc máy chưa dừng thì tuyệt đối không thò tay vào vùng khuôn, và không bao giờ vô hiệu hóa cửa.\n• Đổi điều kiện ép là việc của người được chỉ định.",
+  "explanationF": "Mục tiêu: sấy và nạp hạt nhựa, lấy sản phẩm an toàn, không tự đổi điều kiện ép.\nLưu ý:\n• Nhựa nóng chảy được bơm vào khuôn rồi làm nguội. Xi-lanh, khuôn, nhựa xả ra đều rất nóng.\n• Cửa an toàn chưa mở hẳn hoặc máy chưa dừng thì tuyệt đối không thò tay vào vùng khuôn, và không bao giờ vô hiệu hóa cửa.\n• Đổi điều kiện ép là việc của người được chỉ định.",
   "vai": {
    "A": "Anh/chị Kato (tổ ép nhựa)",
    "B": "Minh"
@@ -7086,8 +7086,8 @@
   "title": "47. 成形不良と金型の扱い",
   "titleF": "47. [成形](せいけい)[不良](ふりょう)と[金型](かながた)の[扱](あつか)い",
   "translation": "Lỗi ép nhựa và giữ khuôn",
-  "explanation": "Mục tiêu: gọi tên lỗi ép nhựa, cắt cuống, giữ khuôn sạch và chống gỉ.\nLưu ý:\n• So sản phẩm với mẫu giới hạn để phát hiện các lỗi hay gặp như bavia (phần nhựa thừa ở mép), thiếu nhựa, lõm, cong.\n• Cắt cuống nhựa bằng kìm hay dao thì chú ý tay.\n• Khuôn đắt và chính xác, phải tránh va đập và gỉ.\n• Thay khuôn nặng dùng cẩu, chỉ người đủ điều kiện làm.",
-  "explanationF": "Mục tiêu: gọi tên lỗi ép nhựa, cắt cuống, giữ khuôn sạch và chống gỉ.\nLưu ý:\n• So sản phẩm với mẫu giới hạn để phát hiện các lỗi hay gặp như bavia (phần nhựa thừa ở mép), thiếu nhựa, lõm, cong.\n• Cắt cuống nhựa bằng kìm hay dao thì chú ý tay.\n• Khuôn đắt và chính xác, phải tránh va đập và gỉ.\n• Thay khuôn nặng dùng cẩu, chỉ người đủ điều kiện làm.",
+  "explanation": "Mục tiêu: gọi tên lỗi ép nhựa, cắt cuống, giữ khuôn sạch và chống gỉ.\nLưu ý:\n• So sản phẩm với mẫu giới hạn để phát hiện các lỗi hay gặp như bavia (phần nhựa thừa ở mép), thiếu nhựa, lõm, cong. Cắt cuống nhựa bằng kìm hay dao thì chú ý tay.\n• Khuôn đắt và chính xác, phải tránh va đập và gỉ. Thay khuôn nặng dùng cẩu, chỉ người đủ điều kiện làm.",
+  "explanationF": "Mục tiêu: gọi tên lỗi ép nhựa, cắt cuống, giữ khuôn sạch và chống gỉ.\nLưu ý:\n• So sản phẩm với mẫu giới hạn để phát hiện các lỗi hay gặp như bavia (phần nhựa thừa ở mép), thiếu nhựa, lõm, cong. Cắt cuống nhựa bằng kìm hay dao thì chú ý tay.\n• Khuôn đắt và chính xác, phải tránh va đập và gỉ. Thay khuôn nặng dùng cẩu, chỉ người đủ điều kiện làm.",
   "vai": {
    "A": "Anh/chị Kato (tổ ép nhựa)",
    "B": "Minh"
@@ -7241,8 +7241,8 @@
   "title": "48. 圧縮・ブロー・積層などの成形",
   "titleF": "48. [圧縮](あっしゅく)・ブロー・[積層](せきそう)などの[成形](せいけい)",
   "translation": "Ép nén, thổi, đắp lớp và xốp",
-  "explanation": "Mục tiêu: hiểu việc ở các kiểu tạo hình khác: ép nén, thổi, đắp sợi thủy tinh, xốp, phối trộn.\nLưu ý:\n• Nhựa nhiệt rắn đã cứng thì nung lại không mềm, còn nhựa nhiệt dẻo nung lại sẽ mềm.\n• Đắp sợi thủy tinh với nhựa lỏng cần thông gió và mặt nạ phù hợp.\n• Làm xốp có hơi nước nóng.\n• Thùng phối trộn đang quay thì không thò tay.",
-  "explanationF": "Mục tiêu: hiểu việc ở các kiểu tạo hình khác: ép nén, thổi, đắp sợi thủy tinh, xốp, phối trộn.\nLưu ý:\n• Nhựa nhiệt rắn đã cứng thì nung lại không mềm, còn nhựa nhiệt dẻo nung lại sẽ mềm.\n• Đắp sợi thủy tinh với nhựa lỏng cần thông gió và mặt nạ phù hợp.\n• Làm xốp có hơi nước nóng.\n• Thùng phối trộn đang quay thì không thò tay.",
+  "explanation": "Mục tiêu: hiểu việc ở các kiểu tạo hình khác: ép nén, thổi, đắp sợi thủy tinh, xốp, phối trộn.\nLưu ý:\n• Nhựa nhiệt rắn đã cứng thì nung lại không mềm, còn nhựa nhiệt dẻo nung lại sẽ mềm.\n• Đắp sợi thủy tinh với nhựa lỏng cần thông gió và mặt nạ phù hợp. Làm xốp có hơi nước nóng. Thùng phối trộn đang quay thì không thò tay.",
+  "explanationF": "Mục tiêu: hiểu việc ở các kiểu tạo hình khác: ép nén, thổi, đắp sợi thủy tinh, xốp, phối trộn.\nLưu ý:\n• Nhựa nhiệt rắn đã cứng thì nung lại không mềm, còn nhựa nhiệt dẻo nung lại sẽ mềm.\n• Đắp sợi thủy tinh với nhựa lỏng cần thông gió và mặt nạ phù hợp. Làm xốp có hơi nước nóng. Thùng phối trộn đang quay thì không thò tay.",
   "vai": {
    "A": "Anh/chị Kato (tổ ép nhựa)",
    "B": "Minh"
@@ -7394,8 +7394,8 @@
   "title": "49. フィルム加工",
   "titleF": "49. フィルム[加工](かこう)",
   "translation": "Gia công màng: ghép, xẻ cuộn, làm túi",
-  "explanation": "Mục tiêu: thay cuộn, theo dõi ghép màng, xẻ cuộn và hàn túi an toàn.\nLưu ý:\n• Tai nạn hay gặp quanh trục quay là bị cuốn, lại có dao xẻ nên dễ đứt tay.\n• Luồn màng, gỡ rối khi máy đã dừng theo quy trình.\n• Công đoạn dùng dung môi phải thông gió, tránh lửa và tĩnh điện.\n• Cuộn màng nặng nên nâng bằng thiết bị.",
-  "explanationF": "Mục tiêu: thay cuộn, theo dõi ghép màng, xẻ cuộn và hàn túi an toàn.\nLưu ý:\n• Tai nạn hay gặp quanh trục quay là bị cuốn, lại có dao xẻ nên dễ đứt tay.\n• Luồn màng, gỡ rối khi máy đã dừng theo quy trình.\n• Công đoạn dùng dung môi phải thông gió, tránh lửa và tĩnh điện.\n• Cuộn màng nặng nên nâng bằng thiết bị.",
+  "explanation": "Mục tiêu: thay cuộn, theo dõi ghép màng, xẻ cuộn và hàn túi an toàn.\nLưu ý:\n• Tai nạn hay gặp quanh trục quay là bị cuốn, lại có dao xẻ nên dễ đứt tay. Luồn màng, gỡ rối khi máy đã dừng theo quy trình.\n• Công đoạn dùng dung môi phải thông gió, tránh lửa và tĩnh điện. Cuộn màng nặng nên nâng bằng thiết bị.",
+  "explanationF": "Mục tiêu: thay cuộn, theo dõi ghép màng, xẻ cuộn và hàn túi an toàn.\nLưu ý:\n• Tai nạn hay gặp quanh trục quay là bị cuốn, lại có dao xẻ nên dễ đứt tay. Luồn màng, gỡ rối khi máy đã dừng theo quy trình.\n• Công đoạn dùng dung môi phải thông gió, tránh lửa và tĩnh điện. Cuộn màng nặng nên nâng bằng thiết bị.",
   "vai": {
    "A": "Anh/chị Fujii (tổ màng)",
    "B": "Minh"
@@ -7548,8 +7548,8 @@
   "title": "50. 感電を防ぐ・停電作業",
   "titleF": "50. [感電](かんでん)を[防](ふせ)ぐ・[停電作業](ていでんさぎょう)",
   "translation": "Phòng điện giật và làm việc khi cắt điện",
-  "explanation": "Mục tiêu: báo dây hỏng, rò điện; cắt điện, treo thẻ, xác nhận không còn điện.\nLưu ý:\n• Không chạm đồ điện bằng tay ướt.\n• Dây tiếp đất và áp-tô-mát chống rò đều cần thiết.\n• Làm bên trong thiết bị thì phải cắt nguồn, khóa hoặc treo thẻ, rồi kiểm tra chắc chắn không còn điện; tụ còn tích điện phải xả.\n• Công việc điện cần được đào tạo, chỉ làm phần được giao.",
-  "explanationF": "Mục tiêu: báo dây hỏng, rò điện; cắt điện, treo thẻ, xác nhận không còn điện.\nLưu ý:\n• Không chạm đồ điện bằng tay ướt.\n• Dây tiếp đất và áp-tô-mát chống rò đều cần thiết.\n• Làm bên trong thiết bị thì phải cắt nguồn, khóa hoặc treo thẻ, rồi kiểm tra chắc chắn không còn điện; tụ còn tích điện phải xả.\n• Công việc điện cần được đào tạo, chỉ làm phần được giao.",
+  "explanation": "Mục tiêu: báo dây hỏng, rò điện; cắt điện, treo thẻ, xác nhận không còn điện.\nLưu ý:\n• Không chạm đồ điện bằng tay ướt. Dây tiếp đất và áp-tô-mát chống rò đều cần thiết.\n• Làm bên trong thiết bị thì phải cắt nguồn, khóa hoặc treo thẻ, rồi kiểm tra chắc chắn không còn điện; tụ còn tích điện phải xả. Công việc điện cần được đào tạo, chỉ làm phần được giao.",
+  "explanationF": "Mục tiêu: báo dây hỏng, rò điện; cắt điện, treo thẻ, xác nhận không còn điện.\nLưu ý:\n• Không chạm đồ điện bằng tay ướt. Dây tiếp đất và áp-tô-mát chống rò đều cần thiết.\n• Làm bên trong thiết bị thì phải cắt nguồn, khóa hoặc treo thẻ, rồi kiểm tra chắc chắn không còn điện; tụ còn tích điện phải xả. Công việc điện cần được đào tạo, chỉ làm phần được giao.",
   "vai": {
    "A": "Anh/chị Takahashi (bảo trì)",
    "B": "Minh",
@@ -7703,8 +7703,8 @@
   "title": "51. 感電事故が起きたら",
   "titleF": "51. [感電](かんでん)[事故](じこ)が[起](お)きたら",
   "translation": "Khi xảy ra tai nạn điện giật",
-  "explanation": "Mục tiêu: cắt điện trước, gọi to, gọi cấp cứu, báo đúng tình trạng.\nLưu ý:\n• Không chạm tay trần vào người đang bị điện giật vì mình sẽ bị giật theo.\n• Cắt điện trước rồi gọi người giúp.\n• Một người gọi 119, một người khác đi lấy AED (máy sốc tim) ngay, theo quy trình công ty.\n• Dù người đó thấy ổn vẫn nên đi khám vì tổn thương bên trong có khi khó thấy.",
-  "explanationF": "Mục tiêu: cắt điện trước, gọi to, gọi cấp cứu, báo đúng tình trạng.\nLưu ý:\n• Không chạm tay trần vào người đang bị điện giật vì mình sẽ bị giật theo.\n• Cắt điện trước rồi gọi người giúp.\n• Một người gọi 119, một người khác đi lấy AED (máy sốc tim) ngay, theo quy trình công ty.\n• Dù người đó thấy ổn vẫn nên đi khám vì tổn thương bên trong có khi khó thấy.",
+  "explanation": "Mục tiêu: cắt điện trước, gọi to, gọi cấp cứu, báo đúng tình trạng.\nLưu ý:\n• Không chạm tay trần vào người đang bị điện giật vì mình sẽ bị giật theo. Cắt điện trước rồi gọi người giúp.\n• Một người gọi 119, một người khác đi lấy AED (máy sốc tim) ngay, theo quy trình công ty.\n• Dù người đó thấy ổn vẫn nên đi khám vì tổn thương bên trong có khi khó thấy.",
+  "explanationF": "Mục tiêu: cắt điện trước, gọi to, gọi cấp cứu, báo đúng tình trạng.\nLưu ý:\n• Không chạm tay trần vào người đang bị điện giật vì mình sẽ bị giật theo. Cắt điện trước rồi gọi người giúp.\n• Một người gọi 119, một người khác đi lấy AED (máy sốc tim) ngay, theo quy trình công ty.\n• Dù người đó thấy ổn vẫn nên đi khám vì tổn thương bên trong có khi khó thấy.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -7853,8 +7853,8 @@
   "title": "52. やけど・目や手のけが",
   "titleF": "52. やけど・[目](め)や[手](て)のけが",
   "translation": "Bỏng, tổn thương mắt và đứt tay",
-  "explanation": "Mục tiêu: sơ cứu bỏng, thiếc bắn vào mắt, đứt tay; nói rõ đã xảy ra thế nào.\nLưu ý:\n• Bỏng thì làm mát ngay bằng nước chảy.\n• Dị vật hay thiếc vào mắt thì không dụi, đi khám ngay.\n• Vết thương nhỏ cũng phải báo, vì đó là tai nạn lao động và máu có thể dính vào sản phẩm.\n• Hãy kể đúng: đang làm gì, bị thế nào, mấy giờ.",
-  "explanationF": "Mục tiêu: sơ cứu bỏng, thiếc bắn vào mắt, đứt tay; nói rõ đã xảy ra thế nào.\nLưu ý:\n• Bỏng thì làm mát ngay bằng nước chảy.\n• Dị vật hay thiếc vào mắt thì không dụi, đi khám ngay.\n• Vết thương nhỏ cũng phải báo, vì đó là tai nạn lao động và máu có thể dính vào sản phẩm.\n• Hãy kể đúng: đang làm gì, bị thế nào, mấy giờ.",
+  "explanation": "Mục tiêu: sơ cứu bỏng, thiếc bắn vào mắt, đứt tay; nói rõ đã xảy ra thế nào.\nLưu ý:\n• Bỏng thì làm mát ngay bằng nước chảy. Dị vật hay thiếc vào mắt thì không dụi, đi khám ngay.\n• Vết thương nhỏ cũng phải báo, vì đó là tai nạn lao động và máu có thể dính vào sản phẩm. Hãy kể đúng: đang làm gì, bị thế nào, mấy giờ.",
+  "explanationF": "Mục tiêu: sơ cứu bỏng, thiếc bắn vào mắt, đứt tay; nói rõ đã xảy ra thế nào.\nLưu ý:\n• Bỏng thì làm mát ngay bằng nước chảy. Dị vật hay thiếc vào mắt thì không dụi, đi khám ngay.\n• Vết thương nhỏ cũng phải báo, vì đó là tai nạn lao động và máu có thể dính vào sản phẩm. Hãy kể đúng: đang làm gì, bị thế nào, mấy giờ.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh"
@@ -8008,8 +8008,8 @@
   "title": "53. 火事と地震",
   "titleF": "53. [火事](かじ)と[地震](じしん)",
   "translation": "Cháy và động đất",
-  "explanation": "Mục tiêu: báo khói, mùi khét; cắt điện khi an toàn; sơ tán đúng chỗ.\nLưu ý:\n• Cháy do điện thì không dội nước vì dễ bị giật, hãy dùng bình phù hợp.\n• Lửa lan lên cao thì bỏ chạy.\n• Pin phồng hoặc nóng bất thường phải báo ngay.\n• Khi động đất: che đầu, tránh giá cao, tắt mỏ hàn nếu làm được, hết rung thì đi bộ ra điểm tập trung, không dùng thang máy.",
-  "explanationF": "Mục tiêu: báo khói, mùi khét; cắt điện khi an toàn; sơ tán đúng chỗ.\nLưu ý:\n• Cháy do điện thì không dội nước vì dễ bị giật, hãy dùng bình phù hợp.\n• Lửa lan lên cao thì bỏ chạy.\n• Pin phồng hoặc nóng bất thường phải báo ngay.\n• Khi động đất: che đầu, tránh giá cao, tắt mỏ hàn nếu làm được, hết rung thì đi bộ ra điểm tập trung, không dùng thang máy.",
+  "explanation": "Mục tiêu: báo khói, mùi khét; cắt điện khi an toàn; sơ tán đúng chỗ.\nLưu ý:\n• Cháy do điện thì không dội nước vì dễ bị giật, hãy dùng bình phù hợp. Lửa lan lên cao thì bỏ chạy. Pin phồng hoặc nóng bất thường phải báo ngay.\n• Khi động đất: che đầu, tránh giá cao, tắt mỏ hàn nếu làm được, hết rung thì đi bộ ra điểm tập trung, không dùng thang máy.",
+  "explanationF": "Mục tiêu: báo khói, mùi khét; cắt điện khi an toàn; sơ tán đúng chỗ.\nLưu ý:\n• Cháy do điện thì không dội nước vì dễ bị giật, hãy dùng bình phù hợp. Lửa lan lên cao thì bỏ chạy. Pin phồng hoặc nóng bất thường phải báo ngay.\n• Khi động đất: che đầu, tránh giá cao, tắt mỏ hàn nếu làm được, hết rung thì đi bộ ra điểm tập trung, không dùng thang máy.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh"
@@ -8161,8 +8161,8 @@
   "title": "54. 熱中症と体調の異変",
   "titleF": "54. [熱中症](ねっちゅうしょう)と[体調](たいちょう)の[異変](いへん)",
   "translation": "Say nóng và thay đổi sức khỏe",
-  "explanation": "Mục tiêu: nói mình mệt, chóng mặt; nhận ra người bên cạnh có vấn đề; phòng say nóng.\nLưu ý:\n• Nóng nhất là gần lò sấy, lò reflow, máy ép nhựa và khi mặc đồ phòng sạch.\n• Uống nước đều theo quy định của khu vực.\n• Thấy trong người khác lạ thì nói ngay, đừng cố.\n• Người bên cạnh lảo đảo thì đưa đến chỗ mát, gọi người, không để một mình; không tỉnh thì gọi 119.\n• Chóng mặt vì mùi dung môi thì ra chỗ thoáng.",
-  "explanationF": "Mục tiêu: nói mình mệt, chóng mặt; nhận ra người bên cạnh có vấn đề; phòng say nóng.\nLưu ý:\n• Nóng nhất là gần lò sấy, lò reflow, máy ép nhựa và khi mặc đồ phòng sạch.\n• Uống nước đều theo quy định của khu vực.\n• Thấy trong người khác lạ thì nói ngay, đừng cố.\n• Người bên cạnh lảo đảo thì đưa đến chỗ mát, gọi người, không để một mình; không tỉnh thì gọi 119.\n• Chóng mặt vì mùi dung môi thì ra chỗ thoáng.",
+  "explanation": "Mục tiêu: nói mình mệt, chóng mặt; nhận ra người bên cạnh có vấn đề; phòng say nóng.\nLưu ý:\n• Nóng nhất là gần lò sấy, lò reflow, máy ép nhựa và khi mặc đồ phòng sạch. Uống nước đều theo quy định của khu vực.\n• Thấy trong người khác lạ thì nói ngay, đừng cố.\n• Người bên cạnh lảo đảo thì đưa đến chỗ mát, gọi người, không để một mình; không tỉnh thì gọi 119.\n• Chóng mặt vì mùi dung môi thì ra chỗ thoáng.",
+  "explanationF": "Mục tiêu: nói mình mệt, chóng mặt; nhận ra người bên cạnh có vấn đề; phòng say nóng.\nLưu ý:\n• Nóng nhất là gần lò sấy, lò reflow, máy ép nhựa và khi mặc đồ phòng sạch. Uống nước đều theo quy định của khu vực.\n• Thấy trong người khác lạ thì nói ngay, đừng cố.\n• Người bên cạnh lảo đảo thì đưa đến chỗ mát, gọi người, không để một mình; không tỉnh thì gọi 119.\n• Chóng mặt vì mùi dung môi thì ra chỗ thoáng.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh",
@@ -8313,8 +8313,8 @@
   "title": "55. 体調不良で休む電話",
   "titleF": "55. [体調不良](たいちょうふりょう)で[休](やす)む[電話](でんわ)",
   "translation": "Gọi điện xin nghỉ vì ốm",
-  "explanation": "Mục tiêu: gọi trước giờ làm, nói tên, lý do, triệu chứng.\nLưu ý:\n• Gọi trước giờ vào ca; gọi điện hay nhắn tin, gọi cho ai là tùy công ty.\n• Bị sốt, tiêu chảy hay bệnh có thể lây thì báo sớm cho 責任者 (người phụ trách).\n• Nơi làm thực phẩm hoặc chăm sóc người khác càng phải báo ngay.\n• Đừng giấu để cố đi làm.\n• Đi khám xong thì báo kết quả.",
-  "explanationF": "Mục tiêu: gọi trước giờ làm, nói tên, lý do, triệu chứng.\nLưu ý:\n• Gọi trước giờ vào ca; gọi điện hay nhắn tin, gọi cho ai là tùy công ty.\n• Bị sốt, tiêu chảy hay bệnh có thể lây thì báo sớm cho [責任者](せきにんしゃ) (người phụ trách).\n• Nơi làm thực phẩm hoặc chăm sóc người khác càng phải báo ngay.\n• Đừng giấu để cố đi làm.\n• Đi khám xong thì báo kết quả.",
+  "explanation": "Mục tiêu: gọi trước giờ làm, nói tên, lý do, triệu chứng.\nLưu ý:\n• Gọi trước giờ vào ca; gọi điện hay nhắn tin, gọi cho ai là tùy công ty.\n• Bị sốt, tiêu chảy hay bệnh có thể lây thì báo sớm cho 責任者 (người phụ trách). Nơi làm thực phẩm hoặc chăm sóc người khác càng phải báo ngay. Đừng giấu để cố đi làm. Đi khám xong thì báo kết quả.",
+  "explanationF": "Mục tiêu: gọi trước giờ làm, nói tên, lý do, triệu chứng.\nLưu ý:\n• Gọi trước giờ vào ca; gọi điện hay nhắn tin, gọi cho ai là tùy công ty.\n• Bị sốt, tiêu chảy hay bệnh có thể lây thì báo sớm cho [責任者](せきにんしゃ) (người phụ trách). Nơi làm thực phẩm hoặc chăm sóc người khác càng phải báo ngay. Đừng giấu để cố đi làm. Đi khám xong thì báo kết quả.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -8470,8 +8470,8 @@
   "title": "56. 遅刻の連絡",
   "titleF": "56. [遅刻](ちこく)の[連絡](れんらく)",
   "translation": "Báo đi muộn",
-  "explanation": "Mục tiêu: biết sẽ muộn thì gọi ngay, nói lý do và giờ đến.\nLưu ý:\n• Gọi trước giờ vào ca, đừng đợi đến nơi mới nói.\n• Ngủ quên cũng nên nói thật.\n• Tàu trễ thì hỏi công ty có cần giấy xác nhận không (tùy nơi).\n• Đang đi xe đạp thì dừng lại rồi mới gọi, đừng vội mà gây tai nạn.\n• Đến nơi thì xin lỗi và hỏi mình vào vị trí nào.",
-  "explanationF": "Mục tiêu: biết sẽ muộn thì gọi ngay, nói lý do và giờ đến.\nLưu ý:\n• Gọi trước giờ vào ca, đừng đợi đến nơi mới nói.\n• Ngủ quên cũng nên nói thật.\n• Tàu trễ thì hỏi công ty có cần giấy xác nhận không (tùy nơi).\n• Đang đi xe đạp thì dừng lại rồi mới gọi, đừng vội mà gây tai nạn.\n• Đến nơi thì xin lỗi và hỏi mình vào vị trí nào.",
+  "explanation": "Mục tiêu: biết sẽ muộn thì gọi ngay, nói lý do và giờ đến.\nLưu ý:\n• Gọi trước giờ vào ca, đừng đợi đến nơi mới nói. Ngủ quên cũng nên nói thật.\n• Tàu trễ thì hỏi công ty có cần giấy xác nhận không (tùy nơi).\n• Đang đi xe đạp thì dừng lại rồi mới gọi, đừng vội mà gây tai nạn.\n• Đến nơi thì xin lỗi và hỏi mình vào vị trí nào.",
+  "explanationF": "Mục tiêu: biết sẽ muộn thì gọi ngay, nói lý do và giờ đến.\nLưu ý:\n• Gọi trước giờ vào ca, đừng đợi đến nơi mới nói. Ngủ quên cũng nên nói thật.\n• Tàu trễ thì hỏi công ty có cần giấy xác nhận không (tùy nơi).\n• Đang đi xe đạp thì dừng lại rồi mới gọi, đừng vội mà gây tai nạn.\n• Đến nơi thì xin lỗi và hỏi mình vào vị trí nào.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh"
@@ -8621,8 +8621,8 @@
   "title": "57. 早退したい",
   "titleF": "57. [早退](そうたい)したい",
   "translation": "Xin về sớm",
-  "explanation": "Mục tiêu: xin về sớm, nói rõ lý do và bàn giao việc.\nLưu ý:\n• Xin càng sớm càng tốt; việc biết trước như đi làm thủ tục hay đi khám thì xin từ trước ngày đó.\n• Không tự ý rời chỗ làm.\n• Trước khi về, nói rõ mình làm đến đâu và ai làm tiếp.\n• Giờ về sớm tính lương ra sao, có dùng ngày phép thay được không là tùy quy định công ty.",
-  "explanationF": "Mục tiêu: xin về sớm, nói rõ lý do và bàn giao việc.\nLưu ý:\n• Xin càng sớm càng tốt; việc biết trước như đi làm thủ tục hay đi khám thì xin từ trước ngày đó.\n• Không tự ý rời chỗ làm.\n• Trước khi về, nói rõ mình làm đến đâu và ai làm tiếp.\n• Giờ về sớm tính lương ra sao, có dùng ngày phép thay được không là tùy quy định công ty.",
+  "explanation": "Mục tiêu: xin về sớm, nói rõ lý do và bàn giao việc.\nLưu ý:\n• Xin càng sớm càng tốt; việc biết trước như đi làm thủ tục hay đi khám thì xin từ trước ngày đó. Không tự ý rời chỗ làm.\n• Trước khi về, nói rõ mình làm đến đâu và ai làm tiếp.\n• Giờ về sớm tính lương ra sao, có dùng ngày phép thay được không là tùy quy định công ty.",
+  "explanationF": "Mục tiêu: xin về sớm, nói rõ lý do và bàn giao việc.\nLưu ý:\n• Xin càng sớm càng tốt; việc biết trước như đi làm thủ tục hay đi khám thì xin từ trước ngày đó. Không tự ý rời chỗ làm.\n• Trước khi về, nói rõ mình làm đến đâu và ai làm tiếp.\n• Giờ về sớm tính lương ra sao, có dùng ngày phép thay được không là tùy quy định công ty.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh"
@@ -8767,8 +8767,8 @@
   "title": "58. 休みの希望と有給休暇",
   "titleF": "58. [休](やす)みの[希望](きぼう)と[有給休暇](ゆうきゅうきゅうか)",
   "translation": "Đăng ký ngày nghỉ và phép có lương",
-  "explanation": "Mục tiêu: đăng ký ngày nghỉ và hỏi về phép có lương.\nLưu ý:\n• Theo 労働基準法 (luật lao động), làm đủ 6 tháng và đi làm đều thì được 10 ngày phép có lương.\n• Dùng phép vào việc gì là quyền của bạn.\n• Công ty chỉ được đề nghị đổi sang ngày khác khi bạn nghỉ đúng hôm đó sẽ cản trở hoạt động bình thường, chứ không được cấm nghỉ.\n• Hạn nộp đơn tùy công ty.",
-  "explanationF": "Mục tiêu: đăng ký ngày nghỉ và hỏi về phép có lương.\nLưu ý:\n• Theo [労働基準法](ろうどうきじゅんほう) (luật lao động), làm đủ 6 tháng và đi làm đều thì được 10 ngày phép có lương.\n• Dùng phép vào việc gì là quyền của bạn.\n• Công ty chỉ được đề nghị đổi sang ngày khác khi bạn nghỉ đúng hôm đó sẽ cản trở hoạt động bình thường, chứ không được cấm nghỉ.\n• Hạn nộp đơn tùy công ty.",
+  "explanation": "Mục tiêu: đăng ký ngày nghỉ và hỏi về phép có lương.\nLưu ý:\n• Theo 労働基準法 (luật lao động), làm đủ 6 tháng và đi làm đều thì được 10 ngày phép có lương. Dùng phép vào việc gì là quyền của bạn.\n• Công ty chỉ được đề nghị đổi sang ngày khác khi bạn nghỉ đúng hôm đó sẽ cản trở hoạt động bình thường, chứ không được cấm nghỉ. Hạn nộp đơn tùy công ty.",
+  "explanationF": "Mục tiêu: đăng ký ngày nghỉ và hỏi về phép có lương.\nLưu ý:\n• Theo [労働基準法](ろうどうきじゅんほう) (luật lao động), làm đủ 6 tháng và đi làm đều thì được 10 ngày phép có lương. Dùng phép vào việc gì là quyền của bạn.\n• Công ty chỉ được đề nghị đổi sang ngày khác khi bạn nghỉ đúng hôm đó sẽ cản trở hoạt động bình thường, chứ không được cấm nghỉ. Hạn nộp đơn tùy công ty.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -8916,8 +8916,8 @@
   "title": "59. 残業を頼まれた",
   "titleF": "59. [残業](ざんぎょう)を[頼](たの)まれた",
   "translation": "Được nhờ làm thêm giờ",
-  "explanation": "Mục tiêu: nhận hoặc từ chối lịch sự, hỏi giờ kết thúc.\nLưu ý:\n• Muốn cho làm quá giờ luật định (8 giờ/ngày, 40 giờ/tuần), công ty phải có thỏa thuận 36協定 (đọc \"saburoku kyoutei\").\n• Tiền cộng thêm tối thiểu: làm quá giờ 25%, làm đêm (22 giờ đến 5 giờ) 25%, ngày nghỉ theo luật 35%.\n• Không làm được thì nói sớm, rõ.",
-  "explanationF": "Mục tiêu: nhận hoặc từ chối lịch sự, hỏi giờ kết thúc.\nLưu ý:\n• Muốn cho làm quá giờ luật định (8 giờ/ngày, 40 giờ/tuần), công ty phải có thỏa thuận 36[協定](きょうてい) (đọc \"saburoku kyoutei\").\n• Tiền cộng thêm tối thiểu: làm quá giờ 25%, làm đêm (22 giờ đến 5 giờ) 25%, ngày nghỉ theo luật 35%.\n• Không làm được thì nói sớm, rõ.",
+  "explanation": "Mục tiêu: nhận hoặc từ chối lịch sự, hỏi giờ kết thúc.\nLưu ý:\n• Muốn cho làm quá giờ luật định (8 giờ/ngày, 40 giờ/tuần), công ty phải có thỏa thuận 36協定 (đọc \"saburoku kyoutei\"). Tiền cộng thêm tối thiểu: làm quá giờ 25%, làm đêm (22 giờ đến 5 giờ) 25%, ngày nghỉ theo luật 35%.\n• Không làm được thì nói sớm, rõ.",
+  "explanationF": "Mục tiêu: nhận hoặc từ chối lịch sự, hỏi giờ kết thúc.\nLưu ý:\n• Muốn cho làm quá giờ luật định (8 giờ/ngày, 40 giờ/tuần), công ty phải có thỏa thuận 36[協定](きょうてい) (đọc \"saburoku kyoutei\"). Tiền cộng thêm tối thiểu: làm quá giờ 25%, làm đêm (22 giờ đến 5 giờ) 25%, ngày nghỉ theo luật 35%.\n• Không làm được thì nói sớm, rõ.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -9225,8 +9225,8 @@
   "title": "61. 注意されたとき",
   "titleF": "61. [注意](ちゅうい)されたとき",
   "translation": "Khi bị nhắc nhở",
-  "explanation": "Mục tiêu: xin lỗi, nắm đúng lỗi và nói cách sửa.\nLưu ý:\n• Hãy trả lời theo thứ tự: xin lỗi, nhắc lại điều được dặn, nói cách sửa.\n• Đừng im lặng, đừng cười trừ, đừng cãi ngay.\n• Nếu bị hiểu nhầm, nghe hết rồi bình tĩnh giải thích.\n• Chưa rõ mình sai ở đâu thì hỏi.\n• Được nhắc việc là bình thường.\n• Bị đánh, chửi mắng, xúc phạm thì không bình thường, hãy tìm người tư vấn (bài sau).",
-  "explanationF": "Mục tiêu: xin lỗi, nắm đúng lỗi và nói cách sửa.\nLưu ý:\n• Hãy trả lời theo thứ tự: xin lỗi, nhắc lại điều được dặn, nói cách sửa.\n• Đừng im lặng, đừng cười trừ, đừng cãi ngay.\n• Nếu bị hiểu nhầm, nghe hết rồi bình tĩnh giải thích.\n• Chưa rõ mình sai ở đâu thì hỏi.\n• Được nhắc việc là bình thường.\n• Bị đánh, chửi mắng, xúc phạm thì không bình thường, hãy tìm người tư vấn (bài sau).",
+  "explanation": "Mục tiêu: xin lỗi, nắm đúng lỗi và nói cách sửa.\nLưu ý:\n• Hãy trả lời theo thứ tự: xin lỗi, nhắc lại điều được dặn, nói cách sửa. Đừng im lặng, đừng cười trừ, đừng cãi ngay.\n• Nếu bị hiểu nhầm, nghe hết rồi bình tĩnh giải thích. Chưa rõ mình sai ở đâu thì hỏi.\n• Được nhắc việc là bình thường; bị đánh, chửi mắng, xúc phạm thì không bình thường, hãy tìm người tư vấn (bài sau).",
+  "explanationF": "Mục tiêu: xin lỗi, nắm đúng lỗi và nói cách sửa.\nLưu ý:\n• Hãy trả lời theo thứ tự: xin lỗi, nhắc lại điều được dặn, nói cách sửa. Đừng im lặng, đừng cười trừ, đừng cãi ngay.\n• Nếu bị hiểu nhầm, nghe hết rồi bình tĩnh giải thích. Chưa rõ mình sai ở đâu thì hỏi.\n• Được nhắc việc là bình thường; bị đánh, chửi mắng, xúc phạm thì không bình thường, hãy tìm người tư vấn (bài sau).",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -9374,8 +9374,8 @@
   "title": "62. 困ったときの相談(人間関係・パスポート)",
   "titleF": "62. [困](こま)ったときの[相談](そうだん)([人間関係](にんげんかんけい)・パスポート)",
   "translation": "Xin tư vấn khi gặp khó (quan hệ, hộ chiếu)",
-  "explanation": "Mục tiêu: nói được chuyện khó xử và biết hỏi ai.\nLưu ý:\n• Công ty, nghiệp đoàn không được giữ hộ chiếu hay thẻ cư trú của bạn, kể cả khi bạn đồng ý.\n• Người 特定技能 cũng vậy.\n• Thực tập sinh gọi OTIT (tư vấn tiếng Việt, miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ.\n• Người 特定技能 hỏi người hỗ trợ của công ty, hoặc gọi 0570-001706 (tiếng Việt, tính cước, thứ 2-6 10-15 giờ trừ 12-13 giờ).\n• Giờ có thể đổi, nên xem trang chính thức.",
-  "explanationF": "Mục tiêu: nói được chuyện khó xử và biết hỏi ai.\nLưu ý:\n• Công ty, nghiệp đoàn không được giữ hộ chiếu hay thẻ cư trú của bạn, kể cả khi bạn đồng ý.\n• Người [特定技能](とくていぎのう) cũng vậy.\n• Thực tập sinh gọi OTIT (tư vấn tiếng Việt, miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ.\n• Người [特定技能](とくていぎのう) hỏi người hỗ trợ của công ty, hoặc gọi 0570-001706 (tiếng Việt, tính cước, thứ 2-6 10-15 giờ trừ 12-13 giờ).\n• Giờ có thể đổi, nên xem trang chính thức.",
+  "explanation": "Mục tiêu: nói được chuyện khó xử và biết hỏi ai.\nLưu ý:\n• Công ty, nghiệp đoàn không được giữ hộ chiếu hay thẻ cư trú của bạn, kể cả khi bạn đồng ý; người 特定技能 cũng vậy.\n• Thực tập sinh gọi OTIT (tư vấn tiếng Việt, miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ. Người 特定技能 hỏi người hỗ trợ của công ty, hoặc gọi 0570-001706 (tiếng Việt, tính cước, thứ 2-6 10-15 giờ trừ 12-13 giờ). Giờ có thể đổi, nên xem trang chính thức.",
+  "explanationF": "Mục tiêu: nói được chuyện khó xử và biết hỏi ai.\nLưu ý:\n• Công ty, nghiệp đoàn không được giữ hộ chiếu hay thẻ cư trú của bạn, kể cả khi bạn đồng ý; người [特定技能](とくていぎのう) cũng vậy.\n• Thực tập sinh gọi OTIT (tư vấn tiếng Việt, miễn cước): 0120-250-168, thứ 2-6 11-19 giờ, thứ 7 9-17 giờ. Người [特定技能](とくていぎのう) hỏi người hỗ trợ của công ty, hoặc gọi 0570-001706 (tiếng Việt, tính cước, thứ 2-6 10-15 giờ trừ 12-13 giờ). Giờ có thể đổi, nên xem trang chính thức.",
   "vai": {
    "A": "Tiền bối Tanaka",
    "B": "Minh",
@@ -9523,8 +9523,8 @@
   "title": "63. 監理団体との面談",
   "titleF": "63. [監理団体](かんりだんたい)との[面談](めんだん)",
   "translation": "Trao đổi với cán bộ nghiệp đoàn",
-  "explanation": "Mục tiêu: trả lời thật về công việc, lương, chỗ ở.\nLưu ý:\n• Nghiệp đoàn kiểm tra công ty ít nhất 3 tháng một lần và có gặp thực tập sinh.\n• Có vấn đề thì nói thật, ghi sẵn ngày giờ.\n• Cần thì xin gặp riêng hoặc xin phiên dịch.\n• Người 特定技能1号 cũng được người hỗ trợ gặp ít nhất 3 tháng một lần, bằng thứ tiếng bạn hiểu.\n• Từ 4/2027 thực tập sinh chuyển sang 育成就労: hãy hỏi nghiệp đoàn về quy định chuyển tiếp.",
-  "explanationF": "Mục tiêu: trả lời thật về công việc, lương, chỗ ở.\nLưu ý:\n• Nghiệp đoàn kiểm tra công ty ít nhất 3 tháng một lần và có gặp thực tập sinh.\n• Có vấn đề thì nói thật, ghi sẵn ngày giờ.\n• Cần thì xin gặp riêng hoặc xin phiên dịch.\n• Người [特定技能](とくていぎのう)1[号](ごう) cũng được người hỗ trợ gặp ít nhất 3 tháng một lần, bằng thứ tiếng bạn hiểu.\n• Từ 4/2027 thực tập sinh chuyển sang [育成就労](いくせいしゅうろう): hãy hỏi nghiệp đoàn về quy định chuyển tiếp.",
+  "explanation": "Mục tiêu: trả lời thật về công việc, lương, chỗ ở.\nLưu ý:\n• Nghiệp đoàn kiểm tra công ty ít nhất 3 tháng một lần và có gặp thực tập sinh. Có vấn đề thì nói thật, ghi sẵn ngày giờ; cần thì xin gặp riêng hoặc xin phiên dịch.\n• Người 特定技能1号 cũng được người hỗ trợ gặp ít nhất 3 tháng một lần, bằng thứ tiếng bạn hiểu.\n• Từ 4/2027 thực tập sinh chuyển sang 育成就労: hãy hỏi nghiệp đoàn về quy định chuyển tiếp.",
+  "explanationF": "Mục tiêu: trả lời thật về công việc, lương, chỗ ở.\nLưu ý:\n• Nghiệp đoàn kiểm tra công ty ít nhất 3 tháng một lần và có gặp thực tập sinh. Có vấn đề thì nói thật, ghi sẵn ngày giờ; cần thì xin gặp riêng hoặc xin phiên dịch.\n• Người [特定技能](とくていぎのう)1[号](ごう) cũng được người hỗ trợ gặp ít nhất 3 tháng một lần, bằng thứ tiếng bạn hiểu.\n• Từ 4/2027 thực tập sinh chuyển sang [育成就労](いくせいしゅうろう): hãy hỏi nghiệp đoàn về quy định chuyển tiếp.",
   "vai": {
    "A": "Cán bộ nghiệp đoàn Takahashi",
    "B": "Minh"
@@ -9681,8 +9681,8 @@
   "title": "64. 病院で症状を伝える",
   "titleF": "64. [病院](びょういん)で[症状](しょうじょう)を[伝](つた)える",
   "translation": "Nói triệu chứng ở bệnh viện",
-  "explanation": "Mục tiêu: nói chỗ đau, bị từ khi nào, dị ứng gì.\nLưu ý:\n• Mang マイナ保険証 (thẻ My Number dùng làm thẻ bảo hiểm) hoặc 資格確認書 (giấy xác nhận tư cách bảo hiểm).\n• Thẻ bảo hiểm kiểu cũ đã hết hạn.\n• Bị thương, bị bệnh do công việc hoặc trên đường đi làm thì nói ngay ở quầy, vì trường hợp 労災 (tai nạn lao động) không dùng bảo hiểm y tế.\n• Ghi sẵn thuốc đang uống và dị ứng.\n• Cấp cứu gọi 119.",
-  "explanationF": "Mục tiêu: nói chỗ đau, bị từ khi nào, dị ứng gì.\nLưu ý:\n• Mang マイナ[保険証](ほけんしょう) (thẻ My Number dùng làm thẻ bảo hiểm) hoặc [資格確認書](しかくかくにんしょ) (giấy xác nhận tư cách bảo hiểm).\n• Thẻ bảo hiểm kiểu cũ đã hết hạn.\n• Bị thương, bị bệnh do công việc hoặc trên đường đi làm thì nói ngay ở quầy, vì trường hợp [労災](ろうさい) (tai nạn lao động) không dùng bảo hiểm y tế.\n• Ghi sẵn thuốc đang uống và dị ứng.\n• Cấp cứu gọi 119.",
+  "explanation": "Mục tiêu: nói chỗ đau, bị từ khi nào, dị ứng gì.\nLưu ý:\n• Mang マイナ保険証 (thẻ My Number dùng làm thẻ bảo hiểm) hoặc 資格確認書 (giấy xác nhận tư cách bảo hiểm); thẻ bảo hiểm kiểu cũ đã hết hạn.\n• Bị thương, bị bệnh do công việc hoặc trên đường đi làm thì nói ngay ở quầy, vì trường hợp 労災 (tai nạn lao động) không dùng bảo hiểm y tế.\n• Ghi sẵn thuốc đang uống và dị ứng. Cấp cứu gọi 119.",
+  "explanationF": "Mục tiêu: nói chỗ đau, bị từ khi nào, dị ứng gì.\nLưu ý:\n• Mang マイナ[保険証](ほけんしょう) (thẻ My Number dùng làm thẻ bảo hiểm) hoặc [資格確認書](しかくかくにんしょ) (giấy xác nhận tư cách bảo hiểm); thẻ bảo hiểm kiểu cũ đã hết hạn.\n• Bị thương, bị bệnh do công việc hoặc trên đường đi làm thì nói ngay ở quầy, vì trường hợp [労災](ろうさい) (tai nạn lao động) không dùng bảo hiểm y tế.\n• Ghi sẵn thuốc đang uống và dị ứng. Cấp cứu gọi 119.",
   "vai": {
    "A": "Bác sĩ",
    "B": "Minh"
@@ -9847,8 +9847,8 @@
   "title": "65. 技能検定と次の段階",
   "titleF": "65. [技能検定](ぎのうけんてい)と[次](つぎ)の[段階](だんかい)",
   "translation": "Thi kỹ năng và chuyển giai đoạn",
-  "explanation": "Mục tiêu: hỏi lịch thi, báo kết quả, hỏi điều kiện lên giai đoạn sau.\nLưu ý:\n• Lên thực tập số 2 phải đỗ 基礎級 (cấp cơ bản).\n• Cuối số 2 thi thực hành 3級, cuối số 3 thi 2級; trượt được thi lại một lần.\n• Số 3 chỉ dành cho nghiệp đoàn và công ty được xếp loại ưu tú.\n• Khi lên số 3 có thể chọn công ty khác.\n• Từ 4/2027 có 育成就労: người đang thực tập vẫn theo chế độ cũ, chỉ ai đã làm số 2 từ 1 năm trở lên tính đến 1/4/2027 mới lên được số 3.\n• Người 特定技能 muốn lên 2号 phải thi đỗ (chỉ một số lĩnh vực).",
-  "explanationF": "Mục tiêu: hỏi lịch thi, báo kết quả, hỏi điều kiện lên giai đoạn sau.\nLưu ý:\n• Lên thực tập số 2 phải đỗ [基礎級](きそきゅう) (cấp cơ bản).\n• Cuối số 2 thi thực hành 3[級](きゅう), cuối số 3 thi 2[級](きゅう); trượt được thi lại một lần.\n• Số 3 chỉ dành cho nghiệp đoàn và công ty được xếp loại ưu tú.\n• Khi lên số 3 có thể chọn công ty khác.\n• Từ 4/2027 có [育成就労](いくせいしゅうろう): người đang thực tập vẫn theo chế độ cũ, chỉ ai đã làm số 2 từ 1 năm trở lên tính đến 1/4/2027 mới lên được số 3.\n• Người [特定技能](とくていぎのう) muốn lên 2[号](ごう) phải thi đỗ (chỉ một số lĩnh vực).",
+  "explanation": "Mục tiêu: hỏi lịch thi, báo kết quả, hỏi điều kiện lên giai đoạn sau.\nLưu ý:\n• Lên thực tập số 2 phải đỗ 基礎級 (cấp cơ bản). Cuối số 2 thi thực hành 3級, cuối số 3 thi 2級; trượt được thi lại một lần.\n• Số 3 chỉ dành cho nghiệp đoàn và công ty được xếp loại ưu tú; khi lên số 3 có thể chọn công ty khác.\n• Từ 4/2027 có 育成就労: người đang thực tập vẫn theo chế độ cũ, chỉ ai đã làm số 2 từ 1 năm trở lên tính đến 1/4/2027 mới lên được số 3.\n• Người 特定技能 muốn lên 2号 phải thi đỗ (chỉ một số lĩnh vực).",
+  "explanationF": "Mục tiêu: hỏi lịch thi, báo kết quả, hỏi điều kiện lên giai đoạn sau.\nLưu ý:\n• Lên thực tập số 2 phải đỗ [基礎級](きそきゅう) (cấp cơ bản). Cuối số 2 thi thực hành 3[級](きゅう), cuối số 3 thi 2[級](きゅう); trượt được thi lại một lần.\n• Số 3 chỉ dành cho nghiệp đoàn và công ty được xếp loại ưu tú; khi lên số 3 có thể chọn công ty khác.\n• Từ 4/2027 có [育成就労](いくせいしゅうろう): người đang thực tập vẫn theo chế độ cũ, chỉ ai đã làm số 2 từ 1 năm trở lên tính đến 1/4/2027 mới lên được số 3.\n• Người [特定技能](とくていぎのう) muốn lên 2[号](ごう) phải thi đỗ (chỉ một số lĩnh vực).",
   "vai": {
    "A": "Chủ nhiệm Suzuki",
    "B": "Minh",
@@ -10004,8 +10004,8 @@
   "title": "66. 一時帰国",
   "titleF": "66. [一時帰国](いちじきこく)",
   "translation": "Về nước tạm thời",
-  "explanation": "Mục tiêu: xin nghỉ về nước, kiểm tra giấy tờ, làm đúng thủ tục ở sân bay.\nLưu ý:\n• Khi xuất cảnh, mang hộ chiếu, thẻ cư trú, đánh dấu trên tờ khai và cho biết sẽ quay lại (みなし再入国許可).\n• Phải quay lại trong 1 năm và trước khi hết hạn lưu trú.\n• Ở nước ngoài không gia hạn được, về muộn có thể mất tư cách.\n• Thực tập sinh lên số 3 phải về nước ít nhất 1 tháng, tiền đi lại do nghiệp đoàn chịu.\n• Người 特定技能 về tạm thời thì công ty phải cho nghỉ phép có lương cần thiết.\n• Bị ép về hẳn thì nói với cán bộ ở sân bay.",
-  "explanationF": "Mục tiêu: xin nghỉ về nước, kiểm tra giấy tờ, làm đúng thủ tục ở sân bay.\nLưu ý:\n• Khi xuất cảnh, mang hộ chiếu, thẻ cư trú, đánh dấu trên tờ khai và cho biết sẽ quay lại (みなし[再入国許可](さいにゅうこくきょか)).\n• Phải quay lại trong 1 năm và trước khi hết hạn lưu trú.\n• Ở nước ngoài không gia hạn được, về muộn có thể mất tư cách.\n• Thực tập sinh lên số 3 phải về nước ít nhất 1 tháng, tiền đi lại do nghiệp đoàn chịu.\n• Người [特定技能](とくていぎのう) về tạm thời thì công ty phải cho nghỉ phép có lương cần thiết.\n• Bị ép về hẳn thì nói với cán bộ ở sân bay.",
+  "explanation": "Mục tiêu: xin nghỉ về nước, kiểm tra giấy tờ, làm đúng thủ tục ở sân bay.\nLưu ý:\n• Khi xuất cảnh, mang hộ chiếu, thẻ cư trú, đánh dấu trên tờ khai và cho biết sẽ quay lại (みなし再入国許可).\n• Phải quay lại trong 1 năm và trước khi hết hạn lưu trú; ở nước ngoài không gia hạn được, về muộn có thể mất tư cách.\n• Thực tập sinh lên số 3 phải về nước ít nhất 1 tháng, tiền đi lại do nghiệp đoàn chịu. Người 特定技能 về tạm thời thì công ty phải cho nghỉ phép có lương cần thiết.\n• Bị ép về hẳn thì nói với cán bộ ở sân bay.",
+  "explanationF": "Mục tiêu: xin nghỉ về nước, kiểm tra giấy tờ, làm đúng thủ tục ở sân bay.\nLưu ý:\n• Khi xuất cảnh, mang hộ chiếu, thẻ cư trú, đánh dấu trên tờ khai và cho biết sẽ quay lại (みなし[再入国許可](さいにゅうこくきょか)).\n• Phải quay lại trong 1 năm và trước khi hết hạn lưu trú; ở nước ngoài không gia hạn được, về muộn có thể mất tư cách.\n• Thực tập sinh lên số 3 phải về nước ít nhất 1 tháng, tiền đi lại do nghiệp đoàn chịu. Người [特定技能](とくていぎのう) về tạm thời thì công ty phải cho nghỉ phép có lương cần thiết.\n• Bị ép về hẳn thì nói với cán bộ ở sân bay.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -10162,8 +10162,8 @@
   "title": "67. 特定技能に切り替える",
   "titleF": "67. [特定技能](とくていぎのう)に[切](き)り[替](か)える",
   "translation": "Chuyển sang kỹ năng đặc định: có gì thay đổi",
-  "explanation": "Mục tiêu: nói nguyện vọng, hỏi chế độ hỗ trợ và thủ tục.\nLưu ý:\n• Hoàn thành tốt thực tập số 2 thì được miễn thi tiếng Nhật, và miễn thi kỹ năng nếu việc mới liên quan nghề đã làm.\n• Ngành chăm sóc còn kỳ tiếng Nhật riêng, chỉ người thực tập đúng nghề này được miễn.\n• Phải được phép đổi tư cách lưu trú rồi mới làm theo diện mới.\n• Loại 1号: tổng cộng thường tối đa 5 năm, về nguyên tắc chưa đưa gia đình sang.\n• Lương không thấp hơn người Nhật làm cùng việc.\n• Bạn không phải trả phí hỗ trợ.\n• Nợ thuế, bảo hiểm có thể ảnh hưởng việc xét duyệt.",
-  "explanationF": "Mục tiêu: nói nguyện vọng, hỏi chế độ hỗ trợ và thủ tục.\nLưu ý:\n• Hoàn thành tốt thực tập số 2 thì được miễn thi tiếng Nhật, và miễn thi kỹ năng nếu việc mới liên quan nghề đã làm.\n• Ngành chăm sóc còn kỳ tiếng Nhật riêng, chỉ người thực tập đúng nghề này được miễn.\n• Phải được phép đổi tư cách lưu trú rồi mới làm theo diện mới.\n• Loại 1[号](ごう): tổng cộng thường tối đa 5 năm, về nguyên tắc chưa đưa gia đình sang.\n• Lương không thấp hơn người Nhật làm cùng việc.\n• Bạn không phải trả phí hỗ trợ.\n• Nợ thuế, bảo hiểm có thể ảnh hưởng việc xét duyệt.",
+  "explanation": "Mục tiêu: nói nguyện vọng, hỏi chế độ hỗ trợ và thủ tục.\nLưu ý:\n• Hoàn thành tốt thực tập số 2 thì được miễn thi tiếng Nhật, và miễn thi kỹ năng nếu việc mới liên quan nghề đã làm (ngành chăm sóc còn kỳ tiếng Nhật riêng, chỉ người thực tập đúng nghề này được miễn).\n• Phải được phép đổi tư cách lưu trú rồi mới làm theo diện mới.\n• Loại 1号: tổng cộng thường tối đa 5 năm, về nguyên tắc chưa đưa gia đình sang; lương không thấp hơn người Nhật cùng việc; bạn không phải trả phí hỗ trợ.\n• Nợ thuế, bảo hiểm có thể ảnh hưởng việc xét duyệt.",
+  "explanationF": "Mục tiêu: nói nguyện vọng, hỏi chế độ hỗ trợ và thủ tục.\nLưu ý:\n• Hoàn thành tốt thực tập số 2 thì được miễn thi tiếng Nhật, và miễn thi kỹ năng nếu việc mới liên quan nghề đã làm (ngành chăm sóc còn kỳ tiếng Nhật riêng, chỉ người thực tập đúng nghề này được miễn).\n• Phải được phép đổi tư cách lưu trú rồi mới làm theo diện mới.\n• Loại 1[号](ごう): tổng cộng thường tối đa 5 năm, về nguyên tắc chưa đưa gia đình sang; lương không thấp hơn người Nhật cùng việc; bạn không phải trả phí hỗ trợ.\n• Nợ thuế, bảo hiểm có thể ảnh hưởng việc xét duyệt.",
   "vai": {
    "A": "Chủ nhiệm Suzuki",
    "B": "Minh",
@@ -10324,8 +10324,8 @@
   "title": "68. 特定技能の転職",
   "titleF": "68. [特定技能](とくていぎのう)の[転職](てんしょく)",
   "translation": "Chuyển công ty khi là kỹ năng đặc định",
-  "explanation": "Mục tiêu: xin nghỉ việc đúng cách, hỏi thủ tục chuyển công ty.\nLưu ý:\n• 特定技能 được chuyển công ty trong cùng nhóm nghiệp vụ, hoặc nhóm được công nhận tương đương qua thi.\n• Ký hợp đồng mới và được phép đổi tư cách rồi mới làm ở chỗ mới.\n• Hợp đồng kết thúc hay ký hợp đồng mới thì báo 入管 (cục xuất nhập cảnh) trong 14 ngày.\n• Ngừng làm đúng việc liên tục 3 tháng mà không có lý do chính đáng có thể bị hủy tư cách.\n• Có khoảng trống thì chuyển sang bảo hiểm, hưu trí quốc dân trong 14 ngày.\n• Xem hạn báo nghỉ trong hợp đồng.\n• Thực tập sinh chỉ đổi chỗ khi có lý do bất đắc dĩ hoặc khi lên số 3.",
-  "explanationF": "Mục tiêu: xin nghỉ việc đúng cách, hỏi thủ tục chuyển công ty.\nLưu ý:\n• [特定技能](とくていぎのう) được chuyển công ty trong cùng nhóm nghiệp vụ, hoặc nhóm được công nhận tương đương qua thi.\n• Ký hợp đồng mới và được phép đổi tư cách rồi mới làm ở chỗ mới.\n• Hợp đồng kết thúc hay ký hợp đồng mới thì báo [入管](にゅうかん) (cục xuất nhập cảnh) trong 14 ngày.\n• Ngừng làm đúng việc liên tục 3 tháng mà không có lý do chính đáng có thể bị hủy tư cách.\n• Có khoảng trống thì chuyển sang bảo hiểm, hưu trí quốc dân trong 14 ngày.\n• Xem hạn báo nghỉ trong hợp đồng.\n• Thực tập sinh chỉ đổi chỗ khi có lý do bất đắc dĩ hoặc khi lên số 3.",
+  "explanation": "Mục tiêu: xin nghỉ việc đúng cách, hỏi thủ tục chuyển công ty.\nLưu ý:\n• 特定技能 được chuyển công ty trong cùng nhóm nghiệp vụ, hoặc nhóm được công nhận tương đương qua thi. Ký hợp đồng mới và được phép đổi tư cách rồi mới làm ở chỗ mới.\n• Hợp đồng kết thúc hay ký hợp đồng mới thì báo 入管 (cục xuất nhập cảnh) trong 14 ngày. Ngừng làm đúng việc liên tục 3 tháng mà không có lý do chính đáng có thể bị hủy tư cách. Có khoảng trống thì chuyển sang bảo hiểm, hưu trí quốc dân trong 14 ngày.\n• Xem hạn báo nghỉ trong hợp đồng. Thực tập sinh chỉ đổi chỗ khi có lý do bất đắc dĩ hoặc khi lên số 3.",
+  "explanationF": "Mục tiêu: xin nghỉ việc đúng cách, hỏi thủ tục chuyển công ty.\nLưu ý:\n• [特定技能](とくていぎのう) được chuyển công ty trong cùng nhóm nghiệp vụ, hoặc nhóm được công nhận tương đương qua thi. Ký hợp đồng mới và được phép đổi tư cách rồi mới làm ở chỗ mới.\n• Hợp đồng kết thúc hay ký hợp đồng mới thì báo [入管](にゅうかん) (cục xuất nhập cảnh) trong 14 ngày. Ngừng làm đúng việc liên tục 3 tháng mà không có lý do chính đáng có thể bị hủy tư cách. Có khoảng trống thì chuyển sang bảo hiểm, hưu trí quốc dân trong 14 ngày.\n• Xem hạn báo nghỉ trong hợp đồng. Thực tập sinh chỉ đổi chỗ khi có lý do bất đắc dĩ hoặc khi lên số 3.",
   "vai": {
    "A": "Chủ nhiệm Suzuki",
    "B": "Minh",
@@ -10486,8 +10486,8 @@
   "title": "69. 登録支援機関に相談する",
   "titleF": "69. [登録支援機関](とうろくしえんきかん)に[相談](そうだん)する",
   "translation": "Tư vấn với cơ quan hỗ trợ (kỹ năng đặc định)",
-  "explanation": "Mục tiêu: hẹn gặp, trả lời buổi gặp định kỳ, hỏi nơi khác khi chưa được giải quyết.\nLưu ý:\n• 特定技能1号 được hỏi, khiếu nại bằng thứ tiếng mình hiểu.\n• Bên hỗ trợ phải xử lý không chậm trễ, đi cùng làm thủ tục khi cần.\n• Ít nhất 3 tháng một lần, người phụ trách gặp bạn và cấp trên của bạn.\n• Chưa giải quyết được thì gọi 0570-001706 (tiếng Việt, tính cước; thứ 2-6, 10-15 giờ trừ 12-13 giờ, nghỉ lễ) hoặc 0120-531-406.\n• Ghi lại ngày giờ, giữ giấy tờ.",
-  "explanationF": "Mục tiêu: hẹn gặp, trả lời buổi gặp định kỳ, hỏi nơi khác khi chưa được giải quyết.\nLưu ý:\n• [特定技能](とくていぎのう)1[号](ごう) được hỏi, khiếu nại bằng thứ tiếng mình hiểu.\n• Bên hỗ trợ phải xử lý không chậm trễ, đi cùng làm thủ tục khi cần.\n• Ít nhất 3 tháng một lần, người phụ trách gặp bạn và cấp trên của bạn.\n• Chưa giải quyết được thì gọi 0570-001706 (tiếng Việt, tính cước; thứ 2-6, 10-15 giờ trừ 12-13 giờ, nghỉ lễ) hoặc 0120-531-406.\n• Ghi lại ngày giờ, giữ giấy tờ.",
+  "explanation": "Mục tiêu: hẹn gặp, trả lời buổi gặp định kỳ, hỏi nơi khác khi chưa được giải quyết.\nLưu ý:\n• 特定技能1号 được hỏi, khiếu nại bằng thứ tiếng mình hiểu; bên hỗ trợ phải xử lý không chậm trễ, đi cùng làm thủ tục khi cần.\n• Ít nhất 3 tháng một lần, người phụ trách gặp bạn và cấp trên của bạn.\n• Chưa giải quyết được thì gọi 0570-001706 (tiếng Việt, tính cước; thứ 2-6, 10-15 giờ trừ 12-13 giờ, nghỉ lễ) hoặc 0120-531-406. Ghi lại ngày giờ, giữ giấy tờ.",
+  "explanationF": "Mục tiêu: hẹn gặp, trả lời buổi gặp định kỳ, hỏi nơi khác khi chưa được giải quyết.\nLưu ý:\n• [特定技能](とくていぎのう)1[号](ごう) được hỏi, khiếu nại bằng thứ tiếng mình hiểu; bên hỗ trợ phải xử lý không chậm trễ, đi cùng làm thủ tục khi cần.\n• Ít nhất 3 tháng một lần, người phụ trách gặp bạn và cấp trên của bạn.\n• Chưa giải quyết được thì gọi 0570-001706 (tiếng Việt, tính cước; thứ 2-6, 10-15 giờ trừ 12-13 giờ, nghỉ lễ) hoặc 0120-531-406. Ghi lại ngày giờ, giữ giấy tờ.",
   "vai": {
    "A": "Cán bộ cơ quan hỗ trợ Yamamoto",
    "B": "Minh",
@@ -10649,8 +10649,8 @@
   "title": "70. 帰国の準備(税金・年金・在留カード)",
   "titleF": "70. [帰国](きこく)の[準備](じゅんび)([税金](ぜいきん)・[年金](ねんきん)・[在留](ざいりゅう)カード)",
   "translation": "Kết thúc và về nước: thuế, lương hưu, thẻ cư trú",
-  "explanation": "Mục tiêu: hỏi thuế cư trú, xin hoàn tiền hưu trí, trả thẻ khi xuất cảnh.\nLưu ý:\n• Trước khi về, nộp 転出届 (giấy báo chuyển đi).\n• Trả hết 住民税 (thuế cư trú; trừ lương cuối, tự nộp hoặc cử người đại diện).\n• Đóng tài khoản, điện thoại.\n• Xin hoàn tiền hưu trí 脱退一時金: đã đóng từ 6 tháng, chưa đủ 10 năm.\n• Đơn chỉ được chấp nhận khi bạn không còn địa chỉ ở Nhật, hạn nộp 2 năm.\n• Phần 厚生年金 bị trừ thuế 20,42%.\n• Muốn xin hoàn thì khai người đại diện với cơ quan thuế trước khi đi.\n• Luật sửa 6/2025 sẽ thay đổi điều kiện này, hỏi xem đã áp dụng chưa.\n• Về hẳn thì trả thẻ cư trú khi xuất cảnh.\n• Vé về: thực tập sinh không phải trả; người 特定技能 tự trả, không trả nổi thì công ty chịu.",
-  "explanationF": "Mục tiêu: hỏi thuế cư trú, xin hoàn tiền hưu trí, trả thẻ khi xuất cảnh.\nLưu ý:\n• Trước khi về, nộp [転出届](てんしゅつとどけ) (giấy báo chuyển đi).\n• Trả hết [住民税](じゅうみんぜい) (thuế cư trú; trừ lương cuối, tự nộp hoặc cử người đại diện).\n• Đóng tài khoản, điện thoại.\n• Xin hoàn tiền hưu trí [脱退一時金](だったいいちじきん): đã đóng từ 6 tháng, chưa đủ 10 năm.\n• Đơn chỉ được chấp nhận khi bạn không còn địa chỉ ở Nhật, hạn nộp 2 năm.\n• Phần [厚生年金](こうせいねんきん) bị trừ thuế 20,42%.\n• Muốn xin hoàn thì khai người đại diện với cơ quan thuế trước khi đi.\n• Luật sửa 6/2025 sẽ thay đổi điều kiện này, hỏi xem đã áp dụng chưa.\n• Về hẳn thì trả thẻ cư trú khi xuất cảnh.\n• Vé về: thực tập sinh không phải trả; người [特定技能](とくていぎのう) tự trả, không trả nổi thì công ty chịu.",
+  "explanation": "Mục tiêu: hỏi thuế cư trú, xin hoàn tiền hưu trí, trả thẻ khi xuất cảnh.\nLưu ý:\n• Trước khi về, nộp 転出届 (giấy báo chuyển đi), trả hết 住民税 (thuế cư trú; trừ lương cuối, tự nộp hoặc cử người đại diện), đóng tài khoản, điện thoại.\n• Xin hoàn tiền hưu trí 脱退一時金: đã đóng từ 6 tháng, chưa đủ 10 năm; đơn chỉ được chấp nhận khi bạn không còn địa chỉ ở Nhật, hạn nộp 2 năm.\n• Phần 厚生年金 bị trừ thuế 20,42%; muốn xin hoàn thì khai người đại diện với cơ quan thuế trước khi đi. Luật sửa 6/2025 sẽ thay đổi điều kiện này, hỏi xem đã áp dụng chưa.\n• Về hẳn thì trả thẻ cư trú khi xuất cảnh. Vé về: thực tập sinh không phải trả; người 特定技能 tự trả, không trả nổi thì công ty chịu.",
+  "explanationF": "Mục tiêu: hỏi thuế cư trú, xin hoàn tiền hưu trí, trả thẻ khi xuất cảnh.\nLưu ý:\n• Trước khi về, nộp [転出届](てんしゅつとどけ) (giấy báo chuyển đi), trả hết [住民税](じゅうみんぜい) (thuế cư trú; trừ lương cuối, tự nộp hoặc cử người đại diện), đóng tài khoản, điện thoại.\n• Xin hoàn tiền hưu trí [脱退一時金](だったいいちじきん): đã đóng từ 6 tháng, chưa đủ 10 năm; đơn chỉ được chấp nhận khi bạn không còn địa chỉ ở Nhật, hạn nộp 2 năm.\n• Phần [厚生年金](こうせいねんきん) bị trừ thuế 20,42%; muốn xin hoàn thì khai người đại diện với cơ quan thuế trước khi đi. Luật sửa 6/2025 sẽ thay đổi điều kiện này, hỏi xem đã áp dụng chưa.\n• Về hẳn thì trả thẻ cư trú khi xuất cảnh. Vé về: thực tập sinh không phải trả; người [特定技能](とくていぎのう) tự trả, không trả nổi thì công ty chịu.",
   "vai": {
    "A": "Chủ nhiệm Suzuki",
    "B": "Minh",
