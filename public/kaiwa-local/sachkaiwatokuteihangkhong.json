@@ -3873,8 +3873,8 @@
   "title": "26. 到着前の準備と待機",
   "titleF": "26. [到着前](とうちゃくまえ)の[準備](じゅんび)と[待機](たいき)",
   "translation": "Chuẩn bị và chờ trước khi máy bay đến",
-  "explanation": "Mục tiêu: chuẩn bị đồ, dọn bãi đỗ và chờ đúng hiệu lệnh.\nLưu ý (theo giáo trình):\n• Hoàn tất chuẩn bị và chờ tại bãi đỗ khoảng 10 đến 5 phút trước giờ đến. Thiết bị để chỗ không cản đường máy bay vào.\n• Chỉ lại gần sau khi người phụ trách chuyến đến xác nhận tất cả động cơ đã dừng và ra hiệu cho lắp thiết bị.",
-  "explanationF": "Mục tiêu: chuẩn bị đồ, dọn bãi đỗ và chờ đúng hiệu lệnh.\nLưu ý (theo giáo trình):\n• Hoàn tất chuẩn bị và chờ tại bãi đỗ khoảng 10 đến 5 phút trước giờ đến. Thiết bị để chỗ không cản đường máy bay vào.\n• Chỉ lại gần sau khi người phụ trách chuyến đến xác nhận tất cả động cơ đã dừng và ra hiệu cho lắp thiết bị.",
+  "explanation": "Mục tiêu: chuẩn bị đồ, dọn bãi đỗ và chờ đúng hiệu lệnh.\nLưu ý (theo giáo trình):\n• Hoàn tất chuẩn bị và chờ tại bãi đỗ khoảng 5 đến 10 phút trước giờ đến. Thiết bị để chỗ không cản đường máy bay vào.\n• Chỉ lại gần sau khi người phụ trách chuyến đến xác nhận tất cả động cơ đã dừng và ra hiệu cho lắp thiết bị.",
+  "explanationF": "Mục tiêu: chuẩn bị đồ, dọn bãi đỗ và chờ đúng hiệu lệnh.\nLưu ý (theo giáo trình):\n• Hoàn tất chuẩn bị và chờ tại bãi đỗ khoảng 5 đến 10 phút trước giờ đến. Thiết bị để chỗ không cản đường máy bay vào.\n• Chỉ lại gần sau khi người phụ trách chuyến đến xác nhận tất cả động cơ đã dừng và ra hiệu cho lắp thiết bị.",
   "vai": {
    "A": "Tổ trưởng Sato",
    "B": "Minh",
@@ -4776,8 +4776,8 @@
   "title": "32. 機内清掃の段取り",
   "titleF": "32. [機内清掃](きないせいそう)の[段取](だんど)り",
   "translation": "Chuẩn bị và sắp xếp việc dọn khoang",
-  "explanation": "Mục tiêu: hỏi phần việc, chờ khách xuống và xử lý chỗ bẩn khi ít thời gian.\nLưu ý (theo giáo trình):\n• Có dọn giữa hai chuyến, dọn sau chuyến cuối trong ngày và dọn chuyến quốc tế. Nội dung việc thay đổi theo nơi đến, loại máy và ngày bay nên phải xem trước.\n• Dọn giữa hai chuyến bị giới hạn thời gian rất ngặt.",
-  "explanationF": "Mục tiêu: hỏi phần việc, chờ khách xuống và xử lý chỗ bẩn khi ít thời gian.\nLưu ý (theo giáo trình):\n• Có dọn giữa hai chuyến, dọn sau chuyến cuối trong ngày và dọn chuyến quốc tế. Nội dung việc thay đổi theo nơi đến, loại máy và ngày bay nên phải xem trước.\n• Dọn giữa hai chuyến bị giới hạn thời gian rất ngặt.",
+  "explanation": "Mục tiêu: hỏi phần việc, chờ khách xuống và xử lý chỗ bẩn khi ít thời gian.\nLưu ý (theo giáo trình):\n• Có ba loại dọn khoang: dọn giữa hai chuyến, dọn sau chuyến cuối trong ngày và dọn chuyến quốc tế. Nội dung việc thay đổi theo nơi đến, loại máy và ngày bay nên phải xem trước.\n• Dọn giữa hai chuyến bị giới hạn thời gian rất ngặt.",
+  "explanationF": "Mục tiêu: hỏi phần việc, chờ khách xuống và xử lý chỗ bẩn khi ít thời gian.\nLưu ý (theo giáo trình):\n• Có ba loại dọn khoang: dọn giữa hai chuyến, dọn sau chuyến cuối trong ngày và dọn chuyến quốc tế. Nội dung việc thay đổi theo nơi đến, loại máy và ngày bay nên phải xem trước.\n• Dọn giữa hai chuyến bị giới hạn thời gian rất ngặt.",
   "vai": {
    "A": "Anh/chị Yamamoto (trưởng nhóm dọn khoang)",
    "B": "Minh"
@@ -6445,8 +6445,8 @@
   "title": "43. テスターで測る",
   "titleF": "43. テスターで[測](はか)る",
   "translation": "Đo điện bằng đồng hồ vạn năng",
-  "explanation": "Mục tiêu: chọn thang đo đúng, đổi thang an toàn và báo khi kết quả lạ.\nLưu ý (theo giáo trình):\n• Trước khi đo kiểm tra vị trí số 0; chưa biết trị số thì bắt đầu từ thang cao rồi hạ dần; xem núm chọn thang đúng chưa; rời que đo khỏi vật đo rồi mới đổi thang; tránh nơi từ trường mạnh.\n• Máy bay dùng điện xoay chiều 115/200 V, 400 Hz và một chiều 28 V: chưa có chỉ thị thì không chạm vào.",
-  "explanationF": "Mục tiêu: chọn thang đo đúng, đổi thang an toàn và báo khi kết quả lạ.\nLưu ý (theo giáo trình):\n• Trước khi đo kiểm tra vị trí số 0; chưa biết trị số thì bắt đầu từ thang cao rồi hạ dần; xem núm chọn thang đúng chưa; rời que đo khỏi vật đo rồi mới đổi thang; tránh nơi từ trường mạnh.\n• Máy bay dùng điện xoay chiều 115/200 V, 400 Hz và một chiều 28 V: chưa có chỉ thị thì không chạm vào.",
+  "explanation": "Mục tiêu: chọn thang đo đúng, đổi thang an toàn và báo khi kết quả lạ.\nLưu ý (theo giáo trình):\n• Trước khi đo, kiểm tra vị trí số 0; chưa biết trị số thì bắt đầu từ thang cao rồi hạ dần; xem núm chọn thang đúng chưa; rời que đo khỏi vật đo rồi mới đổi thang; tránh nơi từ trường mạnh.\n• Máy bay dùng điện xoay chiều 115/200 V, 400 Hz và một chiều 28 V: chưa có chỉ thị thì không chạm vào.",
+  "explanationF": "Mục tiêu: chọn thang đo đúng, đổi thang an toàn và báo khi kết quả lạ.\nLưu ý (theo giáo trình):\n• Trước khi đo, kiểm tra vị trí số 0; chưa biết trị số thì bắt đầu từ thang cao rồi hạ dần; xem núm chọn thang đúng chưa; rời que đo khỏi vật đo rồi mới đổi thang; tránh nơi từ trường mạnh.\n• Máy bay dùng điện xoay chiều 115/200 V, 400 Hz và một chiều 28 V: chưa có chỉ thị thì không chạm vào.",
   "vai": {
    "A": "Kỹ thuật viên Suzuki",
    "B": "Minh"

@@ -7454,8 +7454,8 @@
   "title": "51. 急病人・けが人",
   "titleF": "51. [急病人](きゅうびょうにん)・けが[人](にん)",
   "translation": "Khách bị ốm, bị thương",
-  "explanation": "Mục tiêu: hỏi han, gọi người hỗ trợ, gọi 119 và nói rõ địa chỉ, tình trạng.\nLưu ý:\n• Gọi to nhờ người, báo cấp trên. Người bất tỉnh hoặc thở bất thường thì gọi 119 và lấy AED (máy sốc tim), làm theo hướng dẫn của tổng đài.\n• Không tự chẩn đoán. Việc đưa thuốc cho khách theo quy định của cơ sở, thường nên hỏi cấp trên.",
-  "explanationF": "Mục tiêu: hỏi han, gọi người hỗ trợ, gọi 119 và nói rõ địa chỉ, tình trạng.\nLưu ý:\n• Gọi to nhờ người, báo cấp trên. Người bất tỉnh hoặc thở bất thường thì gọi 119 và lấy AED (máy sốc tim), làm theo hướng dẫn của tổng đài.\n• Không tự chẩn đoán. Việc đưa thuốc cho khách theo quy định của cơ sở, thường nên hỏi cấp trên.",
+  "explanation": "Mục tiêu: hỏi han, gọi người hỗ trợ, gọi 119 và nói rõ địa chỉ, tình trạng.\nLưu ý:\n• Gọi to nhờ người, báo cấp trên. Người bất tỉnh hoặc thở bất thường thì gọi 119 và lấy AED (máy sốc tim), làm theo hướng dẫn của tổng đài.\n• Không tự chẩn đoán bệnh cho khách. Việc đưa thuốc cho khách phải theo quy định của cơ sở; thường nên hỏi cấp trên.",
+  "explanationF": "Mục tiêu: hỏi han, gọi người hỗ trợ, gọi 119 và nói rõ địa chỉ, tình trạng.\nLưu ý:\n• Gọi to nhờ người, báo cấp trên. Người bất tỉnh hoặc thở bất thường thì gọi 119 và lấy AED (máy sốc tim), làm theo hướng dẫn của tổng đài.\n• Không tự chẩn đoán bệnh cho khách. Việc đưa thuốc cho khách phải theo quy định của cơ sở; thường nên hỏi cấp trên.",
   "vai": {
    "A": "Khách",
    "B": "Minh",
