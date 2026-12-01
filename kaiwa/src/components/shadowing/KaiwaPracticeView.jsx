@@ -451,13 +451,21 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                             {String(lesson.explanationF || lesson.explanation)
                                 .replace(/\\n/g, '\n')
                                 .split('\n')
-                                .map((line, index) => (
+                                .map((line, index) => {
+                                    // Sách Tokutei (khongAudio, user 01/12): mỗi ý một dòng "• ..." thụt đầu dòng kiểu danh sách; nhãn "Mục tiêu:" / "Lưu ý:" in đậm
+                                    const laY = khongAudio && line.startsWith('• ');
+                                    const nhan = khongAudio && !laY ? line.match(/^(Mục tiêu|Lưu ý[^:]*):/) : null;
+                                    const phan = nhan ? line.slice(nhan[0].length) : line;
+                                    const noiDung = khongAudio ? chuKemNgoac(phan) : (lesson.explanationF ? renderFurigana(phan, showFurigana, 'giaithich') : phan);
                                     // MỖI DÒNG 1 khối: dòng không có furigana giãn thường (1.625); dòng có furigana (đang bật) tự cao thêm (cụm furigana nằm trong dòng, xem KaiwaFuri.jsx)
-                                    <div key={index} style={{ lineHeight: 1.625 }}>
-                                        {khongAudio ? chuKemNgoac(line) : (lesson.explanationF ? renderFurigana(line, showFurigana, 'giaithich') : line)}
-                                        {line === '' ? ' ' : null}
-                                    </div>
-                                ))}
+                                    return (
+                                        <div key={index} style={{ lineHeight: 1.625, ...(laY ? { paddingLeft: '1.1em', textIndent: '-1.1em', marginTop: 3 } : null), ...(nhan && index > 0 ? { marginTop: 8 } : null) }}>
+                                            {nhan && <span className="font-bold">{nhan[0]}</span>}
+                                            {noiDung}
+                                            {line === '' ? ' ' : null}
+                                        </div>
+                                    );
+                                })}
                             {/* 2 nút cuối khung giải thích (user 01/12): mở popup danh sách từ vựng / ngữ pháp của bài (bài không có mục nào thì không hiện nút) */}
                             {(lesson.tuVungBai?.length > 0 || lesson.mauCau?.length > 0) && (
                                 <div className="mt-3 flex flex-wrap gap-2">
