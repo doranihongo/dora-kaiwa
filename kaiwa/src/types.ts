@@ -35,7 +35,11 @@ export interface GrammarPoint {
   pattern: string;
   /** Ý nghĩa/cách dùng, vd "Xin phép làm gì đó". */
   meaning: string;
+  /** Ghi chú ngắn về cách dùng, hiện dưới ý nghĩa (vd "Dùng khi xin phép"). */
+  note?: string;
+  /** Các câu ví dụ, mỗi ví dụ 1 dòng (nối nhau bằng ký tự xuống dòng). */
   exampleJapanese?: string;
+  /** Nghĩa tiếng Việt của từng ví dụ, cũng mỗi dòng 1 câu, cùng thứ tự. */
   exampleVietnamese?: string;
 }
 
@@ -46,43 +50,6 @@ export interface Lesson {
   vocabulary?: VocabWord[];
   /** Danh sách ngữ pháp hiển thị trong trang chi tiết buổi học (LessonView). */
   grammar?: GrammarPoint[];
-  /**
-   * File trình chiếu/bài giảng cho bài học này - PDF hoặc PPT/PPTX.
-   * Có thể là:
-   *   - URL đầy đủ (https://...): nhúng trực tiếp (cần URL truy cập được
-   *     từ trình duyệt của người xem, KHÔNG bị chặn đăng nhập).
-   *   - Đường dẫn tương đối (vd "kaiwa-files/lesson-1.pdf"): file đặt trong
-   *     public/kaiwa-files/, phục vụ từ cùng nguồn với web.
-   * Trống = bài chưa có tài liệu, giao diện sẽ hiện trạng thái "chưa có".
-   */
-  lessonFileUrl?: string;
-  /**
-   * Ảnh slide trình chiếu dành cho giáo viên (nút "Slide") - KHÁC với
-   * `lessonFileUrl` (tài liệu học viên tự xem, luôn mở tab mới). 1 thư mục
-   * ảnh đặt tên TUẦN TỰ liên tục "1.svg, 2.svg, 3.svg, ..." (không nhảy
-   * số). Vd ảnh buổi 1 nằm ở public/slides/kaiwa_socap1/buoi1/1.webp .. 18.webp thì set
-   * `slideFolder: "/slides/kaiwa_socap1/buoi1/"` (cùng domain) cùng `slideExt: "webp"` (có hay
-   * không dấu "/" cuối đều được). Đuôi file mặc định là "svg", đổi bằng
-   * `slideExt` nếu dùng jpg/png.
-   *
-   * Số lượng ảnh lấy từ `slideCount` (gõ tay, xem field đó) nếu có - không
-   * thì mới rơi về dò lần lượt (LessonView.tsx, utils/probeSlideImages.ts,
-   * thử tải ảnh 1, 2, 3... tới khi gặp 404 thì dừng) như cách cũ, chỉ để
-   * tương thích buổi học nào chưa kịp điền `slideCount`.
-   * Trống (hoặc slideCount = 0 và dò ra 0 ảnh) = buổi học chưa có slide,
-   * nút "Slide" sẽ bị vô hiệu hóa.
-   */
-  slideFolder?: string;
-  /** Đuôi file ảnh khi dùng `slideFolder`, mặc định "svg" (vd "png", "jpg"). */
-  slideExt?: string;
-  /**
-   * Số lượng ảnh trong `slideFolder`, gõ TAY vào cột `slide_count` của
-   * bảng kaiwa_lessons trên Supabase mỗi khi thêm/bớt slide - có giá trị
-   * này thì bỏ qua hẳn bước dò 404 (probeSlideImages.ts), nút "Slide" bật
-   * ngay lập tức, không còn "Đang tải...". Không điền (0/null) = tự dò như
-   * cách cũ (chậm hơn, chỉ nên dùng tạm trong lúc chưa kịp điền).
-   */
-  slideCount?: number;
 }
 
 export interface Course {

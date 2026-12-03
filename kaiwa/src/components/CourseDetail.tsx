@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
-import { ChevronLeft, PlayCircle, ChevronRight, ChevronDown, Check, Lock, MessagesSquare } from 'lucide-react';
+import { ChevronLeft, PlayCircle, ChevronRight, Check, Lock, MessagesSquare } from 'lucide-react';
 import { useCourses } from '../CoursesContext';
 import { isCourseAllowed } from '../utils/courses/courseAccess';
 import { waitForAuthUser } from '../utils/authState';
-import { getCourseStages } from '../utils/courses/courseStages';
+import { getCourseGroups } from '../utils/courses/courseGroups';
 
 
 export default function CourseDetail({ courseId, onBack, onHome, onSelectLesson }: {
@@ -14,20 +14,6 @@ export default function CourseDetail({ courseId, onBack, onHome, onSelectLesson 
 }) {
   const { courses, loadedCourseDetails, loadCourseDetails, detailsLoading } = useCourses();
   const [showExitConfirm, setShowExitConfirm] = useState(false);
-  // Tập hợp chặng đang mở (accordion "KHỞI ĐỘNG/TĂNG TỐC/VỀ ĐÍCH" - xem
-  // utils/courseStages.ts) - mỗi chặng đóng/mở ĐỘC LẬP (mở chặng này không
-  // tự đóng chặng khác), khác với accordion Từ vựng/Ngữ pháp trong
-  // LessonView.tsx (chỉ 1 mục mở tại 1 thời điểm).
-  const [openStages, setOpenStages] = useState<Set<number>>(new Set());
-
-  const toggleStage = (stageIdx: number) => {
-    setOpenStages((prev) => {
-      const next = new Set(prev);
-      if (next.has(stageIdx)) next.delete(stageIdx);
-      else next.add(stageIdx);
-      return next;
-    });
-  };
 
   // Lớp phòng thủ thứ 2 - Home.tsx đã chặn không cho bấm vào khóa chưa
   // được cấp quyền rồi (onSelectCourse chỉ gọi khi isAllowed), nhưng vẫn
@@ -99,11 +85,11 @@ export default function CourseDetail({ courseId, onBack, onHome, onSelectLesson 
   }
 
   const lessons = loadedCourseDetails?.courseId === courseId ? loadedCourseDetails.lessons : [];
-  // null = khóa chưa được cấu hình chia chặng -> hiển thị phẳng như cũ.
-  const courseStages = getCourseStages(course.title, lessons);
+  // null = khóa chưa được cấu hình đề mục -> danh sách phẳng không tiêu đề.
+  const courseGroups = getCourseGroups(courseId, lessons);
 
   // `number` = STT hiển thị (1-based), tính sẵn ở nơi gọi để giữ đúng thứ
-  // tự liên tục qua các chặng thay vì reset về 1 mỗi chặng.
+  // tự liên tục 01..30 qua các nhóm thay vì reset về 01 mỗi nhóm.
   const renderLessonButton = (lesson: any, number: number) => {
     const isLearned = learnedLessons[`${courseId}_${lesson.id}`];
     return (
@@ -206,44 +192,25 @@ export default function CourseDetail({ courseId, onBack, onHome, onSelectLesson 
             <div className="flex justify-center p-12">
               <div className="w-10 h-10 border-4 border-[#2F7DF6] border-t-transparent rounded-full animate-spin"></div>
             </div>
-          ) : courseStages ? (
-            /* Chia chặng (KHỞI ĐỘNG/TĂNG TỐC/VỀ ĐÍCH) - accordion, bấm tiêu
-               đề mới trượt ra danh sách buổi trong chặng đó ngay tại chỗ (vị
-               trí tiêu đề giữ nguyên, không tự cuộn trang) - mỗi chặng đóng/mở
-               độc lập, không tự đóng chặng khác (xem cơ chế grid-rows y hệt
-               accordion Từ vựng/Ngữ pháp trong LessonView.tsx). */
-            <div className="flex flex-col gap-4">
-              {courseStages.map((stage, stageIdx) => {
-                const isOpen = openStages.has(stageIdx);
-                return (
-                  <div
-                    key={stage.label}
-                    className={`rounded-2xl overflow-hidden border bg-white transition-all duration-300 ${isOpen ? 'border-[#2F7DF6]/60 shadow-md' : 'border-[#D3E4FC] shadow-sm hover:border-[#B6D0F7]'}`}
-                  >
-                    <button
-                      onClick={() => toggleStage(stageIdx)}
-                      className={`relative w-full flex items-center justify-center px-12 py-4 font-bold transition-all duration-300 ${isOpen ? 'bg-[#2F7DF6] text-white' : 'bg-white text-[#1A2A54] hover:bg-[#E3EEFF]'}`}
-                      aria-expanded={isOpen}
-                    >
-                      <span className="flex items-center gap-2 uppercase tracking-wide text-sm md:text-base">
-                        {stage.label}
-                        <span className="text-[11px] font-semibold opacity-70 normal-case">({stage.lessons.length} buổi)</span>
-                      </span>
-                      <ChevronDown className={`w-5 h-5 shrink-0 absolute right-5 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
-                    </button>
-
-                    <div className={`grid transition-[grid-template-rows] duration-300 ease-in-out ${isOpen ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
-                      <div className="overflow-hidden">
-                        <div className="p-3 sm:p-4 bg-[#F0F6FF] border-t border-[#D3E4FC] space-y-3">
-                          {stage.lessons.map((lesson: any, i: number) =>
-                            renderLessonButton(lesson, stage.startIndex + i + 1)
-                          )}
-                        </div>
-                      </div>
-                    </div>
+          ) : courseGroups ? (
+            /* Liệt kê PHẲNG đủ 30 buổi, nhóm theo đề mục (Làm quen, Nơi ở, ...)
+               như các unit trong Lộ trình của web dạy học mới - mỗi nhóm 1 dòng
+               tiêu đề rồi tới các buổi, không đóng/mở, không chia chặng. */
+            <div className="flex flex-col gap-8">
+              {courseGroups.map((group) => (
+                <section key={group.startIndex} className="flex flex-col gap-3">
+                  <div className="flex items-center gap-3">
+                    <h3 className="text-sm sm:text-base font-black uppercase tracking-wide text-[#2F7DF6]">{group.label}</h3>
+                    <span className="text-xs font-semibold text-[#8B9BB8] whitespace-nowrap">{group.lessons.length} buổi</span>
+                    <div className="flex-1 h-px bg-[#D3E4FC]" />
                   </div>
-                );
-              })}
+                  <div className="space-y-3">
+                    {group.lessons.map((lesson: any, i: number) =>
+                      renderLessonButton(lesson, group.startIndex + i + 1)
+                    )}
+                  </div>
+                </section>
+              ))}
             </div>
           ) : (
             <div className="space-y-3">
