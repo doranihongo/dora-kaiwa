@@ -1,0 +1,573 @@
+{
+  "course_id": "kaiwa-trungcap",
+  "course_title": "Kaiwa Trung cấp (N3)",
+  "lessons": [
+    {
+      "sort_order": 1,
+      "group": "Giấy tờ & tiền bạc",
+      "title": "BUỔI 1: Thẻ lưu trú, xuất nhập cảnh",
+      "vocabulary": [
+        {"id":"v1","word":"ざいりゅうカード","reading":"","meaning":"thẻ lưu trú"},
+        {"id":"v2","word":"まどぐち","reading":"","meaning":"quầy giao dịch"},
+        {"id":"v3","word":"こうしん","reading":"","meaning":"gia hạn"},
+        {"id":"v4","word":"しんせい","reading":"","meaning":"nộp đơn, đơn xin"},
+        {"id":"v5","word":"しんさ","reading":"","meaning":"xét duyệt hồ sơ"},
+        {"id":"v6","word":"たんとう","reading":"","meaning":"người phụ trách"},
+        {"id":"v7","word":"いんし","reading":"","meaning":"tem lệ phí (tem thu nhập)"},
+        {"id":"v8","word":"とどく","reading":"","meaning":"đến nơi (thư, hàng)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Anh/chị ~ giúp tôi được không ạ?","note":"Nhờ lịch sự hơn ください; hợp khi nhờ nhân viên, người trên","exampleJapanese":"もういちど、[言](い)っていただけませんか。\nゆっくり[話](はな)していただけませんか。","exampleVietnamese":"Anh/chị nói lại giúp tôi được không ạ?\nAnh/chị nói chậm giúp tôi được không ạ?"},
+        {"id":"g2","pattern":"お + Vます + ください","meaning":"Xin vui lòng ~ (kính ngữ)","note":"Nhân viên hay dùng để mời, nhờ khách; bỏ ます rồi thêm お","exampleJapanese":"ここで、おまちください。\nここに、おなまえをお[書](か)きください。","exampleVietnamese":"Xin vui lòng chờ ở đây ạ.\nXin vui lòng ghi tên vào đây ạ."}
+      ]
+    },
+    {
+      "sort_order": 2,
+      "group": "Giấy tờ & tiền bạc",
+      "title": "BUỔI 2: Bảo hiểm, lương hưu, thuế",
+      "vocabulary": [
+        {"id":"v1","word":"きゅうよめいさい","reading":"","meaning":"bảng lương"},
+        {"id":"v2","word":"ほけん","reading":"","meaning":"bảo hiểm"},
+        {"id":"v3","word":"年金","reading":"ねんきん","meaning":"lương hưu"},
+        {"id":"v4","word":"ぜいきん","reading":"","meaning":"thuế"},
+        {"id":"v5","word":"しゅうにゅう","reading":"","meaning":"thu nhập"},
+        {"id":"v6","word":"てつづき","reading":"","meaning":"thủ tục"},
+        {"id":"v7","word":"みのう","reading":"","meaning":"chưa đóng, còn nợ"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin vui lòng ~ giúp tôi được không?","note":"Nhờ rất lịch sự, dùng với người lạ hoặc cấp trên","exampleJapanese":"もういちど[言](い)っていただけませんか。\nゆっくり[話](はな)していただけませんか。","exampleVietnamese":"Xin vui lòng nói lại một lần nữa được không?\nXin vui lòng nói chậm lại được không?"},
+        {"id":"g2","pattern":"Vない + と + 〜","meaning":"Nếu không ~ thì sẽ ~","note":"Nói kết quả tất yếu sẽ xảy ra nếu không làm","exampleJapanese":"はらわないと、みのうになります。\nざいりゅうカードがないと、てつづきができません。","exampleVietnamese":"Nếu không đóng thì sẽ bị tính là chưa nộp.\nNếu không có thẻ cư trú thì không làm thủ tục được."}
+      ]
+    },
+    {
+      "sort_order": 3,
+      "group": "Giấy tờ & tiền bạc",
+      "title": "BUỔI 3: Đổi bằng lái, học lái xe",
+      "vocabulary": [
+        {"id":"v1","word":"めんきょしょう","reading":"","meaning":"bằng lái xe"},
+        {"id":"v2","word":"ほんやくぶん","reading":"","meaning":"bản dịch bằng lái"},
+        {"id":"v3","word":"ちしきかくにん","reading":"","meaning":"thi lý thuyết"},
+        {"id":"v4","word":"ぎのうかくにん","reading":"","meaning":"thi thực hành lái xe"},
+        {"id":"v5","word":"とうじつ","reading":"","meaning":"đúng ngày hôm đó"},
+        {"id":"v6","word":"ほんばん","reading":"","meaning":"buổi thi thật"},
+        {"id":"v7","word":"へんこう","reading":"","meaning":"thay đổi"},
+        {"id":"v8","word":"ごきぼう","reading":"","meaning":"mong muốn (nói lịch sự)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる + ことになっています","meaning":"Theo quy định thì ~","note":"Nói quy định hay cách làm đã được quy ước sẵn","exampleJapanese":"ほんやくぶんは、ジャフでつくることになっています。\nさいしょにしりょくけんさをすることになっています。","exampleVietnamese":"Bản dịch bằng lái phải làm ở JAF theo quy định.\nTheo quy định, trước tiên kiểm tra thị lực."},
+        {"id":"g2","pattern":"Vて + いただけませんか","meaning":"Xin ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, hợp khi nhờ nhân viên đổi lịch, giúp việc","exampleJapanese":"どようびの10[時](じ)からにしていただけませんか。\nもういちど、[説明](せつめい)していただけませんか。","exampleVietnamese":"Cho tôi 10 giờ thứ Bảy được không ạ?\nXin giải thích lại một lần nữa được không ạ?"}
+      ]
+    },
+    {
+      "sort_order": 4,
+      "group": "Giấy tờ & tiền bạc",
+      "title": "BUỔI 4: Thủ tục ở ủy ban phường",
+      "vocabulary": [
+        {"id":"v1","word":"てんにゅうとどけ","reading":"","meaning":"khai báo chuyển đến nơi ở mới"},
+        {"id":"v2","word":"ざいりゅうカード","reading":"","meaning":"thẻ cư trú"},
+        {"id":"v3","word":"ばんごうふだ","reading":"","meaning":"phiếu số thứ tự"},
+        {"id":"v4","word":"じゅうみんひょう","reading":"","meaning":"giấy chứng nhận cư trú"},
+        {"id":"v5","word":"ごようけん","reading":"","meaning":"việc cần giải quyết (lịch sự)"},
+        {"id":"v6","word":"しょるい","reading":"","meaning":"giấy tờ, hồ sơ"},
+        {"id":"v7","word":"ていしゅつ","reading":"","meaning":"nộp, trình"},
+        {"id":"v8","word":"そろう","reading":"","meaning":"đủ bộ, đầy đủ"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる + ことになっています","meaning":"Theo quy định thì ~","note":"Nói điều đã được quy định sẵn, không phải ý riêng của mình","exampleJapanese":"[十四日](じゅうよっか)[以内](いない)にだすことになっています。\nざいりゅうカードをみせることになっています。","exampleVietnamese":"Theo quy định phải nộp trong vòng 14 ngày.\nTheo quy định phải xuất trình thẻ cư trú."},
+        {"id":"g2","pattern":"Vて + いただけませんか","meaning":"Xin ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, lịch sự hơn てもらえませんか","exampleJapanese":"かみにかいていただけませんか。\nもう[一度](いちど)[言](い)っていただけませんか。","exampleVietnamese":"Anh/chị viết ra giấy giúp tôi được không ạ?\nAnh/chị nói lại một lần nữa giúp tôi được không ạ?"}
+      ]
+    },
+    {
+      "sort_order": 5,
+      "group": "Nhà ở",
+      "title": "BUỔI 5: Chuyển nhà, trả phòng",
+      "vocabulary": [
+        {"id":"v1","word":"ひっこし","reading":"","meaning":"chuyển nhà"},
+        {"id":"v2","word":"たいきょ","reading":"","meaning":"trả phòng, dọn đi"},
+        {"id":"v3","word":"みつもり","reading":"","meaning":"báo giá"},
+        {"id":"v4","word":"しききん","reading":"","meaning":"tiền cọc nhà"},
+        {"id":"v5","word":"げんじょうかいふく","reading":"","meaning":"hoàn trả hiện trạng phòng"},
+        {"id":"v6","word":"ダンボールづめ","reading":"","meaning":"xếp đồ vào thùng"},
+        {"id":"v7","word":"日にち","reading":"ひにち","meaning":"ngày (cụ thể)"},
+        {"id":"v8","word":"キャンセルりょう","reading":"","meaning":"phí hủy"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる + ことになりました","meaning":"Việc ~ đã được định như vậy","note":"Nói việc đã định theo hoàn cảnh, nghe nhẹ nhàng hơn","exampleJapanese":"しごとの[都合](つごう)で、ひっこすことになりました。\n[会社](かいしゃ)の[近](ちか)くに[住](す)むことになりました。","exampleVietnamese":"Vì công việc nên tôi phải chuyển nhà.\nTôi sẽ ở gần công ty."},
+        {"id":"g2","pattern":"Vて + いただけませんか","meaning":"Anh/chị ~ giúp tôi được không ạ?","note":"Cách nhờ lịch sự hơn 〜てください, dùng với người ngoài","exampleJapanese":"[少](すこ)し[安](やす)くしていただけませんか。\n[午後](ごご)にしていただけませんか。","exampleVietnamese":"Anh/chị giảm giá chút được không ạ?\nAnh/chị chuyển sang buổi chiều được không ạ?"}
+      ]
+    },
+    {
+      "sort_order": 6,
+      "group": "Nhà ở",
+      "title": "BUỔI 6: Liên hệ chủ nhà, báo hỏng",
+      "vocabulary": [
+        {"id":"v1","word":"おおやさん","reading":"","meaning":"chủ nhà"},
+        {"id":"v2","word":"エアコン","reading":"","meaning":"máy điều hòa"},
+        {"id":"v3","word":"しゅうり","reading":"","meaning":"sửa chữa"},
+        {"id":"v4","word":"れんらく","reading":"","meaning":"liên lạc, báo tin"},
+        {"id":"v5","word":"ブレーカー","reading":"","meaning":"cầu dao điện tổng"},
+        {"id":"v6","word":"立ち会い","reading":"たちあい","meaning":"có mặt chứng kiến lúc sửa"},
+        {"id":"v7","word":"もれる","reading":"","meaning":"rò rỉ (nước, ga)"},
+        {"id":"v8","word":"日にち","reading":"ひにち","meaning":"ngày (hẹn)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Anh/chị ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, dùng với chủ nhà hoặc cấp trên","exampleJapanese":"[今日](きょう)、[見](み)ていただけませんか。\n[少](すこ)し[早](はや)めに[来](き)ていただけませんか。","exampleVietnamese":"Hôm nay anh/chị xem giúp tôi được không ạ?\nAnh/chị đến sớm hơn một chút được không ạ?"},
+        {"id":"g2","pattern":"Vて + しまいました","meaning":"Lỡ ~ mất rồi","note":"Báo chuyện không may; có ý tiếc hoặc xin lỗi","exampleJapanese":"かぎをなくしてしまいました。\nエアコンがこわれてしまったんです。","exampleVietnamese":"Tôi lỡ làm mất chìa khóa rồi ạ.\nĐiều hòa bị hỏng mất rồi ạ."}
+      ]
+    },
+    {
+      "sort_order": 7,
+      "group": "Nhà ở",
+      "title": "BUỔI 7: Đổ rác, chào hàng xóm",
+      "vocabulary": [
+        {"id":"v1","word":"もえるごみ","reading":"","meaning":"rác cháy được"},
+        {"id":"v2","word":"ペットボトル","reading":"","meaning":"chai nhựa"},
+        {"id":"v3","word":"ごみおきば","reading":"","meaning":"chỗ tập kết rác"},
+        {"id":"v4","word":"かいらんばん","reading":"","meaning":"bảng thông báo chuyền tay"},
+        {"id":"v5","word":"つまらないもの","reading":"","meaning":"chút quà mọn (khi tặng quà)"},
+        {"id":"v6","word":"おたがいさま","reading":"","meaning":"ai cũng như ai, có qua có lại"},
+        {"id":"v7","word":"えんりょ","reading":"","meaning":"ngại ngần, khách sáo"},
+        {"id":"v8","word":"めいわく","reading":"","meaning":"phiền hà, làm phiền"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる / Vない + ことになっています","meaning":"Theo quy định thì ~","note":"Nói về quy định, luật lệ đã được định sẵn","exampleJapanese":"[夜](よる)はごみを[出](だ)さないことになっています。\nここにごみをおかないことになっています。","exampleVietnamese":"Theo quy định, ban đêm không được đổ rác.\nỞ đây quy định là không được để rác lại."},
+        {"id":"g2","pattern":"Vる / Vない + ように + します","meaning":"Tôi sẽ cố ~ / sẽ chú ý ~","note":"Hứa sẽ cố gắng, chú ý làm (hoặc không làm) việc gì","exampleJapanese":"これから[気](き)をつけるようにします。\n[夜](よる)はおとをたてないようにします。","exampleVietnamese":"Từ giờ tôi sẽ cố chú ý.\nBuổi tối tôi sẽ cố không gây tiếng ồn."}
+      ]
+    },
+    {
+      "sort_order": 8,
+      "group": "Sức khỏe",
+      "title": "BUỔI 8: Khám sức khỏe định kỳ",
+      "vocabulary": [
+        {"id":"v1","word":"けんこうしんだん","reading":"","meaning":"khám sức khỏe định kỳ"},
+        {"id":"v2","word":"もんしんひょう","reading":"","meaning":"phiếu khai bệnh"},
+        {"id":"v3","word":"さいけつ","reading":"","meaning":"lấy máu"},
+        {"id":"v4","word":"レントゲン","reading":"","meaning":"chụp X-quang"},
+        {"id":"v5","word":"のちほど","reading":"","meaning":"lát nữa (lịch sự)"},
+        {"id":"v6","word":"そうむ","reading":"","meaning":"bộ phận tổng vụ"},
+        {"id":"v7","word":"さいけんさ","reading":"","meaning":"khám lại, xét nghiệm lại"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"お / ご + Vます / N + ください","meaning":"Xin vui lòng ~ (nhờ rất lịch sự)","note":"Nhân viên dùng với khách. Chủ yếu để nghe hiểu","exampleJapanese":"こちらでおまちください。\nこちらにごきにゅうください。","exampleVietnamese":"Xin vui lòng chờ ở đây.\nXin vui lòng điền vào đây."},
+        {"id":"g2","pattern":"Vない + ずに","meaning":"Không ~ mà ~ / mà không ~","note":"Trang trọng hơn Vないで. する đổi thành せずに","exampleJapanese":"[朝](あさ)ごはんを[食](た)べずに[来](き)てください。\n[水](みず)も[飲](の)まずに[来](き)ました。","exampleVietnamese":"Xin hãy đến khi chưa ăn sáng.\nTôi đến mà không uống cả nước."}
+      ]
+    },
+    {
+      "sort_order": 9,
+      "group": "Sức khỏe",
+      "title": "BUỔI 9: Đi bệnh viện",
+      "vocabulary": [
+        {"id":"v1","word":"ほけんしょう","reading":"","meaning":"thẻ bảo hiểm"},
+        {"id":"v2","word":"うけつけ","reading":"","meaning":"quầy lễ tân"},
+        {"id":"v3","word":"もんしんひょう","reading":"","meaning":"phiếu khai bệnh"},
+        {"id":"v4","word":"くすり","reading":"","meaning":"thuốc"},
+        {"id":"v5","word":"しんさつ","reading":"","meaning":"khám bệnh"},
+        {"id":"v6","word":"しょほうせん","reading":"","meaning":"đơn thuốc"},
+        {"id":"v7","word":"ふくさよう","reading":"","meaning":"tác dụng phụ"},
+        {"id":"v8","word":"しょくよく","reading":"","meaning":"cảm giác thèm ăn"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる / Vない + ように + してください","meaning":"Hãy cố gắng ~ / Hãy cố đừng ~","note":"Dặn dò lịch sự, nhắc người nghe chú ý một việc","exampleJapanese":"むりをしないようにしてください。\nすいぶんをたくさんとるようにしてください。","exampleVietnamese":"Xin đừng làm việc quá sức.\nHãy cố uống thật nhiều nước."},
+        {"id":"g2","pattern":"Vる + わけにはいかない","meaning":"Không thể ~ được","note":"Muốn cũng không làm được vì hoàn cảnh hay trách nhiệm","exampleJapanese":"しごとを[休](やす)むわけにはいかないんです。\n[大事](だいじ)なかいぎがあるので、[休](やす)むわけにはいきません。","exampleVietnamese":"Tôi không thể nghỉ làm được ạ.\nCó cuộc họp quan trọng nên tôi không thể nghỉ."}
+      ]
+    },
+    {
+      "sort_order": 10,
+      "group": "Sức khỏe",
+      "title": "BUỔI 10: Mua thuốc ở hiệu thuốc",
+      "vocabulary": [
+        {"id":"v1","word":"かぜぐすり","reading":"","meaning":"thuốc cảm"},
+        {"id":"v2","word":"食後","reading":"しょくご","meaning":"sau bữa ăn"},
+        {"id":"v3","word":"アレルギー","reading":"","meaning":"dị ứng"},
+        {"id":"v4","word":"一日3回","reading":"いちにち3かい","meaning":"1 ngày 3 lần"},
+        {"id":"v5","word":"ふくさよう","reading":"","meaning":"tác dụng phụ"},
+        {"id":"v6","word":"眠気","reading":"ねむけ","meaning":"cơn buồn ngủ"},
+        {"id":"v7","word":"食前","reading":"しょくぜん","meaning":"trước bữa ăn"},
+        {"id":"v8","word":"げねつざい","reading":"","meaning":"thuốc hạ sốt"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる + ことがあります","meaning":"Có khi ~ / Đôi khi ~","note":"Nói điều thỉnh thoảng xảy ra, hay dùng cho tác dụng phụ","exampleJapanese":"[眠](ねむ)くなることがあります。\n[口](くち)がかわくことがあります。","exampleVietnamese":"Có khi sẽ buồn ngủ.\nĐôi khi sẽ bị khô miệng."},
+        {"id":"g2","pattern":"Vて + いただけませんか","meaning":"Xin ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, dùng với người lạ hoặc người trên","exampleJapanese":"もういちど[説明](せつめい)していただけませんか。\n[薬](くすり)の[名前](なまえ)を[書](か)いていただけませんか。","exampleVietnamese":"Xin giải thích lại một lần nữa được không ạ?\nXin viết tên thuốc giúp tôi được không ạ?"}
+      ]
+    },
+    {
+      "sort_order": 11,
+      "group": "Khẩn cấp",
+      "title": "BUỔI 11: Tai nạn giao thông",
+      "vocabulary": [
+        {"id":"v1","word":"じこ","reading":"","meaning":"tai nạn"},
+        {"id":"v2","word":"けいさつ","reading":"","meaning":"cảnh sát"},
+        {"id":"v3","word":"きゅうきゅうしゃ","reading":"","meaning":"xe cấp cứu"},
+        {"id":"v4","word":"けが","reading":"","meaning":"vết thương, bị thương"},
+        {"id":"v5","word":"もくげきしゃ","reading":"","meaning":"người chứng kiến"},
+        {"id":"v6","word":"しんだんしょ","reading":"","meaning":"giấy chẩn đoán"},
+        {"id":"v7","word":"じだん","reading":"","meaning":"thỏa thuận riêng"},
+        {"id":"v8","word":"ドライブレコーダー","reading":"","meaning":"camera hành trình"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin làm ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, trang trọng hơn 〜てもらえませんか","exampleJapanese":"[名前](なまえ)とれんらくさきをおしえていただけませんか。\nしんだんしょを[書](か)いていただけませんか。","exampleVietnamese":"Xin cho tôi biết tên và thông tin liên lạc được không ạ?\nBác sĩ viết giúp tôi giấy chẩn đoán được không ạ?"},
+        {"id":"g2","pattern":"Vる + ことになります","meaning":"Sẽ / phải ~ (theo quy định)","note":"Việc đã được định sẵn hoặc là quy định, không do mình","exampleJapanese":"じこは、けいさつにれんらくすることになっています。\nあした、けいさつしょに[行](い)くことになりました。","exampleVietnamese":"Khi có tai nạn thì phải báo cảnh sát.\nNgày mai tôi phải đến đồn cảnh sát."}
+      ]
+    },
+    {
+      "sort_order": 12,
+      "group": "Khẩn cấp",
+      "title": "BUỔI 12: Gọi cấp cứu, gọi công an",
+      "vocabulary": [
+        {"id":"v1","word":"きゅうきゅうしゃ","reading":"","meaning":"xe cứu thương"},
+        {"id":"v2","word":"かじ","reading":"","meaning":"hỏa hoạn, cháy"},
+        {"id":"v3","word":"けいさつ","reading":"","meaning":"cảnh sát, công an"},
+        {"id":"v4","word":"じゅうしょ","reading":"","meaning":"địa chỉ"},
+        {"id":"v5","word":"ひったくる","reading":"","meaning":"giật túi (người đi đường)"},
+        {"id":"v6","word":"とくちょう","reading":"","meaning":"đặc điểm"},
+        {"id":"v7","word":"むかう","reading":"","meaning":"đang đến, hướng tới"},
+        {"id":"v8","word":"そのまま","reading":"","meaning":"cứ để nguyên như vậy"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vた + ところです","meaning":"Vừa mới ~ xong","note":"Báo việc vừa xảy ra ngay lúc này","exampleJapanese":"[火事](かじ)が[起](お)きたところです。\nはんにんがにげたところです。","exampleVietnamese":"Hỏa hoạn vừa mới xảy ra.\nThủ phạm vừa mới chạy trốn."},
+        {"id":"g2","pattern":"Vた + まま","meaning":"Cứ ~ nguyên như vậy","note":"Nói trạng thái giữ nguyên, không thay đổi","exampleJapanese":"[目](め)を[閉](と)じたまま、[動](うご)きません。\nはんにんはぼうしをかぶったままにげました。","exampleVietnamese":"Bạn ấy nhắm mắt, không nhúc nhích.\nThủ phạm đội nguyên cái mũ mà chạy."}
+      ]
+    },
+    {
+      "sort_order": 13,
+      "group": "Khẩn cấp",
+      "title": "BUỔI 13: Mất đồ, báo công an",
+      "vocabulary": [
+        {"id":"v1","word":"こうばん","reading":"","meaning":"đồn công an (khu phố)"},
+        {"id":"v2","word":"さいふ","reading":"","meaning":"ví"},
+        {"id":"v3","word":"ざいりゅうカード","reading":"","meaning":"thẻ cư trú"},
+        {"id":"v4","word":"いしつとどけ","reading":"","meaning":"đơn khai báo mất đồ"},
+        {"id":"v5","word":"なかみ","reading":"","meaning":"đồ bên trong"},
+        {"id":"v6","word":"ふたつおり","reading":"","meaning":"loại ví gập đôi"},
+        {"id":"v7","word":"てつづき","reading":"","meaning":"thủ tục"},
+        {"id":"v8","word":"うかがう","reading":"","meaning":"đến, ghé (khiêm nhường)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Cho tôi nhờ ~ được không ạ?","note":"Nhờ rất lịch sự, dùng với người lạ, người trên","exampleJapanese":"[見](み)つかりましたら、れんらくしていただけませんか。\nもういちど、さがしていただけませんか。","exampleVietnamese":"Khi tìm thấy, anh/chị liên lạc giúp tôi được không ạ?\nAnh/chị tìm giúp tôi lần nữa được không ạ?"},
+        {"id":"g2","pattern":"ふつうけい + ようなんです","meaning":"Hình như ~ (nói mềm)","note":"Nói khi chưa chắc chắn, nghe mềm và lịch sự","exampleJapanese":"さいふをなくしたようなんです。\nどこかでスマホをおとしたようなんです。","exampleVietnamese":"Hình như tôi làm mất ví rồi ạ.\nHình như tôi làm rơi điện thoại ở đâu đó."}
+      ]
+    },
+    {
+      "sort_order": 14,
+      "group": "Khẩn cấp",
+      "title": "BUỔI 14: Thời tiết, bão, lũ",
+      "vocabulary": [
+        {"id":"v1","word":"てんきよほう","reading":"","meaning":"dự báo thời tiết"},
+        {"id":"v2","word":"たいふう","reading":"","meaning":"bão"},
+        {"id":"v3","word":"けいほう","reading":"","meaning":"cảnh báo (mưa lớn, bão)"},
+        {"id":"v4","word":"ていでん","reading":"","meaning":"mất điện"},
+        {"id":"v5","word":"かいだめ","reading":"","meaning":"mua tích trữ"},
+        {"id":"v6","word":"だんすい","reading":"","meaning":"mất nước (bị cắt nước)"},
+        {"id":"v7","word":"ハザードマップ","reading":"","meaning":"bản đồ cảnh báo thiên tai"},
+        {"id":"v8","word":"ひなん","reading":"","meaning":"sơ tán, lánh nạn"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vる / Vない + ことになった","meaning":"Được quyết định là ~","note":"Nói quyết định của công ty, quy định, không phải ý riêng","exampleJapanese":"[会社](かいしゃ)は[休](やす)みにすることになりました。\n[明日](あした)のかいぎは、ちゅうしすることになりました。","exampleVietnamese":"Công ty đã quyết định cho nghỉ.\nCuộc họp ngày mai đã quyết định hủy."},
+        {"id":"g2","pattern":"Vる / Vない + ように + します","meaning":"Sẽ cố gắng ~ / Sẽ cố tránh ~","note":"Nói quyết tâm giữ một thói quen, hoặc cố tránh việc xấu","exampleJapanese":"[川](かわ)には[近](ちか)づかないようにします。\n[雨](あめ)の[日](ひ)は、[早](はや)めに[帰](かえ)るようにします。","exampleVietnamese":"Tôi sẽ cố không lại gần sông.\nNhững ngày mưa, tôi sẽ cố về sớm."}
+      ]
+    },
+    {
+      "sort_order": 15,
+      "group": "Mua sắm & dịch vụ",
+      "title": "BUỔI 15: Mua hàng online, trả hàng",
+      "vocabulary": [
+        {"id":"v1","word":"ちゅうもん","reading":"","meaning":"đặt hàng, đơn hàng"},
+        {"id":"v2","word":"とどく","reading":"","meaning":"(hàng) được giao đến"},
+        {"id":"v3","word":"そうりょう","reading":"","meaning":"phí vận chuyển"},
+        {"id":"v4","word":"へんぴん","reading":"","meaning":"trả hàng"},
+        {"id":"v5","word":"おくりまちがい","reading":"","meaning":"giao nhầm hàng"},
+        {"id":"v6","word":"ちゃくばらい","reading":"","meaning":"cước do bên nhận trả"},
+        {"id":"v7","word":"へんそう","reading":"","meaning":"gửi trả lại (hàng)"},
+        {"id":"v8","word":"こうかん","reading":"","meaning":"đổi (hàng)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin ~ giúp tôi được không ạ?","note":"Nhờ lịch sự hơn てください; dùng với khách, cấp trên","exampleJapanese":"[送](おく)りなおしていただけませんか。\nちゅうもんをキャンセルしていただけませんか。","exampleVietnamese":"Xin gửi lại giúp tôi được không ạ?\nXin hủy giúp tôi đơn hàng được không ạ?"},
+        {"id":"g2","pattern":"ふつうけい + はずなのに","meaning":"Lẽ ra phải ~ vậy mà lại ~","note":"Điều mình tin chắc, nhưng thực tế khác hẳn","exampleJapanese":"[今日](きょう)とどくはずなのに、まだです。\nLサイズのはずなのに、[小](ちい)さいです。","exampleVietnamese":"Lẽ ra hôm nay đến, vậy mà vẫn chưa.\nLẽ ra là cỡ L, vậy mà nhỏ quá."}
+      ]
+    },
+    {
+      "sort_order": 16,
+      "group": "Mua sắm & dịch vụ",
+      "title": "BUỔI 16: Đổi trả hàng, khiếu nại",
+      "vocabulary": [
+        {"id":"v1","word":"こうかん","reading":"","meaning":"đổi hàng"},
+        {"id":"v2","word":"へんぴん","reading":"","meaning":"trả hàng"},
+        {"id":"v3","word":"へんきん","reading":"","meaning":"hoàn tiền"},
+        {"id":"v4","word":"レシート","reading":"","meaning":"hóa đơn (biên lai)"},
+        {"id":"v5","word":"ざいこ","reading":"","meaning":"hàng tồn, còn hàng"},
+        {"id":"v6","word":"ふぐあい","reading":"","meaning":"trục trặc, lỗi (máy móc)"},
+        {"id":"v7","word":"おあずかりします","reading":"","meaning":"tôi xin giữ (đồ) ạ"},
+        {"id":"v8","word":"かしこまりました","reading":"","meaning":"vâng ạ (nhân viên nói)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Anh/chị ~ giúp tôi được không ạ?","note":"Cách nhờ rất lịch sự, dùng với nhân viên, cấp trên","exampleJapanese":"ふぐあいがあるので、こうかんしていただけませんか。\n[店長](てんちょう)に[聞](き)いていただけませんか。","exampleVietnamese":"Máy bị lỗi, anh/chị đổi giúp tôi được không ạ?\nAnh/chị hỏi giúp quản lý được không ạ?"},
+        {"id":"g2","pattern":"Vた + ばかりなのに","meaning":"Mới ~ mà đã ~","note":"Phàn nàn nhẹ nhàng khi mới mua mà đã hỏng","exampleJapanese":"[買](か)ったばかりなのに、[動](うご)かないんです。\nきのう[買](か)ったばかりなのに、[音](おと)が[出](で)ません。","exampleVietnamese":"Mới mua mà đã không chạy ạ.\nHôm qua mới mua mà đã không ra tiếng."}
+      ]
+    },
+    {
+      "sort_order": 17,
+      "group": "Mua sắm & dịch vụ",
+      "title": "BUỔI 17: Mua bán đồ cũ",
+      "vocabulary": [
+        {"id":"v1","word":"中古","reading":"ちゅうこ","meaning":"đồ cũ"},
+        {"id":"v2","word":"かいとり","reading":"","meaning":"thu mua lại"},
+        {"id":"v3","word":"ねさげ","reading":"","meaning":"giảm giá"},
+        {"id":"v4","word":"はっそう","reading":"","meaning":"gửi hàng đi"},
+        {"id":"v5","word":"みぶんしょう","reading":"","meaning":"giấy tờ tùy thân"},
+        {"id":"v6","word":"におい","reading":"","meaning":"mùi"},
+        {"id":"v7","word":"ひょうか","reading":"","meaning":"đánh giá (người bán/mua)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin làm ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, dùng với người lạ hoặc người trên","exampleJapanese":"3000[円](えん)にしていただけませんか？\nしょぶんしていただけますか？","exampleVietnamese":"Giảm còn 3000 yên được không ạ?\nXử lý giúp tôi được không ạ?"},
+        {"id":"g2","pattern":"[買](か)わせていただきます。","meaning":"Xin phép được mua ạ","note":"Nói khiêm nhường khi xin phép làm một việc","exampleJapanese":"ひょうかさせていただきます。\n[少](すこ)し[考](かんが)えさせていただきます。","exampleVietnamese":"Tôi xin phép đánh giá ạ.\nĐể tôi suy nghĩ thêm một chút ạ."}
+      ]
+    },
+    {
+      "sort_order": 18,
+      "group": "Mua sắm & dịch vụ",
+      "title": "BUỔI 18: Mua điện thoại, làm SIM",
+      "vocabulary": [
+        {"id":"v1","word":"プラン","reading":"","meaning":"gói cước"},
+        {"id":"v2","word":"けいやく","reading":"","meaning":"hợp đồng"},
+        {"id":"v3","word":"ざいりゅうカード","reading":"","meaning":"thẻ cư trú"},
+        {"id":"v4","word":"こうざ","reading":"","meaning":"tài khoản ngân hàng"},
+        {"id":"v5","word":"ほんにんかくにん","reading":"","meaning":"xác minh danh tính"},
+        {"id":"v6","word":"かいやく","reading":"","meaning":"hủy hợp đồng"},
+        {"id":"v7","word":"おすすめ","reading":"","meaning":"gợi ý, đề xuất"},
+        {"id":"v8","word":"以内","reading":"いない","meaning":"trong vòng ~"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Anh/chị ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, hợp khi nhờ nhân viên hay người trên","exampleJapanese":"もういちど、せつめいしていただけませんか。\nゆっくり[話](はな)していただけませんか。","exampleVietnamese":"Anh/chị giải thích lại một lần nữa được không ạ?\nAnh/chị nói chậm lại giúp tôi được không ạ?"},
+        {"id":"g2","pattern":"Vる / Vた + ばあいは","meaning":"Trường hợp ~ thì ~","note":"Nói quy định: nếu xảy ra việc ~ thì sẽ thế nào","exampleJapanese":"[電話](でんわ)がつながらない[場合](ばあい)は、ごれんらくください。\nわからない[場合](ばあい)は、[聞](き)いてください。","exampleVietnamese":"Nếu điện thoại không gọi được thì xin hãy liên lạc ạ.\nNếu không hiểu thì xin hãy hỏi."}
+      ]
+    },
+    {
+      "sort_order": 19,
+      "group": "Mua sắm & dịch vụ",
+      "title": "BUỔI 19: Mua sắm ở siêu thị",
+      "vocabulary": [
+        {"id":"v1","word":"うりきれ","reading":"","meaning":"hết hàng"},
+        {"id":"v2","word":"ふくろ","reading":"","meaning":"túi đựng hàng"},
+        {"id":"v3","word":"レジ","reading":"","meaning":"quầy tính tiền"},
+        {"id":"v4","word":"ポイントカード","reading":"","meaning":"thẻ tích điểm"},
+        {"id":"v5","word":"ざいこ","reading":"","meaning":"hàng tồn trong kho"},
+        {"id":"v6","word":"かくにん","reading":"","meaning":"kiểm tra, xác nhận"},
+        {"id":"v7","word":"お会計","reading":"おかいけい","meaning":"tiền phải trả, thanh toán"},
+        {"id":"v8","word":"おかえし","reading":"","meaning":"tiền thừa (lời thu ngân)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"N + と + Vてあった + んですが","meaning":"Ghi là ~ mà (sao lại khác vậy)","note":"Dùng khi giá hay thông tin khác với những gì bạn đã đọc","exampleJapanese":"ここに[特売](とくばい)と[書](か)いてありました。\nはんがくのシールがはってあったんですが。","exampleVietnamese":"Ở đây có ghi là khuyến mãi mà.\nCó dán nhãn giảm nửa giá mà."},
+        {"id":"g2","pattern":"Vて + いただけませんか","meaning":"Có thể giúp tôi ~ được không ạ?","note":"Nhờ nhân viên, người lạ; lịch sự hơn てください","exampleJapanese":"もういちど、かくにんしていただけませんか。\nこのさかなをおろしていただけませんか。","exampleVietnamese":"Anh/chị kiểm tra lại giúp tôi được không ạ?\nAnh/chị phi lê giúp con cá này được không ạ?"}
+      ]
+    },
+    {
+      "sort_order": 20,
+      "group": "Đi lại & du lịch",
+      "title": "BUỔI 20: Đi tàu điện",
+      "vocabulary": [
+        {"id":"v1","word":"かいさつ","reading":"","meaning":"cổng soát vé"},
+        {"id":"v2","word":"チャージ","reading":"","meaning":"nạp tiền vào thẻ IC"},
+        {"id":"v3","word":"ばんせん","reading":"","meaning":"đường ray / sân số ~"},
+        {"id":"v4","word":"えきいん","reading":"","meaning":"nhân viên ga"},
+        {"id":"v5","word":"ざんだか","reading":"","meaning":"số dư trong thẻ"},
+        {"id":"v6","word":"急行","reading":"きゅうこう","meaning":"tàu tốc hành, bỏ qua nhiều ga"},
+        {"id":"v7","word":"かくえきていしゃ","reading":"","meaning":"tàu dừng mọi ga"},
+        {"id":"v8","word":"ちえんしょうめいしょ","reading":"","meaning":"giấy chứng nhận tàu trễ"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Cho tôi nhờ ~ được không ạ?","note":"Nhờ rất lịch sự, hợp khi nói với nhân viên, cấp trên","exampleJapanese":"さがしていただけませんか。\nちえんしょうめいしょを[出](だ)していただけませんか。","exampleVietnamese":"Anh/chị tìm giúp tôi được không ạ?\nCho tôi xin giấy chứng nhận trễ tàu được không ạ?"},
+        {"id":"g2","pattern":"Vば + いいですか","meaning":"Chỉ cần ~ là được ạ?","note":"Hỏi cách làm hoặc nơi làm một việc, rất hay dùng","exampleJapanese":"どちらでチャージすればいいですか。\n[駅員](えきいん)さんに[聞](き)けばいいですか。","exampleVietnamese":"Tôi nạp tiền ở đâu thì được ạ?\nTôi hỏi nhân viên ga là được ạ?"}
+      ]
+    },
+    {
+      "sort_order": 21,
+      "group": "Đi lại & du lịch",
+      "title": "BUỔI 21: Sân bay, về nước",
+      "vocabulary": [
+        {"id":"v1","word":"パスポート","reading":"","meaning":"hộ chiếu"},
+        {"id":"v2","word":"とうじょうけん","reading":"","meaning":"thẻ lên máy bay"},
+        {"id":"v3","word":"とうじょうぐち","reading":"","meaning":"cửa lên máy bay"},
+        {"id":"v4","word":"てにもつ","reading":"","meaning":"hành lý xách tay"},
+        {"id":"v5","word":"以内","reading":"いない","meaning":"trong vòng, không quá"},
+        {"id":"v6","word":"へんこう","reading":"","meaning":"thay đổi (cửa, vé, lịch)"},
+        {"id":"v7","word":"アナウンス","reading":"","meaning":"thông báo qua loa"},
+        {"id":"v8","word":"ついかりょうきん","reading":"","meaning":"phí phát sinh thêm"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin ~ giúp tôi được không ạ?","note":"Nhờ vả rất lịch sự, dùng với nhân viên hoặc người trên","exampleJapanese":"もういちど[説明](せつめい)していただけませんか。\nつぎの[便](びん)にへんこうしていただけませんか。","exampleVietnamese":"Anh/chị giải thích lại một lần nữa được không ạ?\nAnh/chị đổi sang chuyến sau giúp tôi được không ạ?"},
+        {"id":"g2","pattern":"Vる / Vない + ことになっています","meaning":"Theo quy định thì ~","note":"Nói về quy định, nội quy đã được định sẵn","exampleJapanese":"ついかりょうきんがかかることになっています。\n[出発](しゅっぱつ)の30[分](ぷん)まえまでに[行](い)くことになっています。","exampleVietnamese":"Theo quy định thì sẽ mất thêm phí.\nTheo quy định phải đến trước giờ bay 30 phút."}
+      ]
+    },
+    {
+      "sort_order": 22,
+      "group": "Đi lại & du lịch",
+      "title": "BUỔI 22: Mua vé tàu, thẻ IC",
+      "vocabulary": [
+        {"id":"v1","word":"かいさつ","reading":"","meaning":"cổng soát vé"},
+        {"id":"v2","word":"しんかんせん","reading":"","meaning":"tàu cao tốc Shinkansen"},
+        {"id":"v3","word":"ホーム","reading":"","meaning":"sân ga (platform)"},
+        {"id":"v4","word":"せいさんき","reading":"","meaning":"máy bù tiền vé / nạp thẻ"},
+        {"id":"v5","word":"まどがわ","reading":"","meaning":"phía cửa sổ"},
+        {"id":"v6","word":"不足","reading":"ふそく","meaning":"thiếu"},
+        {"id":"v7","word":"へんこう","reading":"","meaning":"thay đổi, đổi vé"},
+        {"id":"v8","word":"のりおくれる","reading":"","meaning":"lỡ tàu"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Anh/chị ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, lịch sự hơn ～てください nhiều","exampleJapanese":"チャージのしかたを、[教](おし)えていただけませんか。\nもういちど、[見](み)せていただけませんか。","exampleVietnamese":"Anh chỉ cho tôi cách nạp tiền được không ạ?\nCho tôi xem lại một lần nữa được không ạ?"},
+        {"id":"g2","pattern":"Vば + いいですか","meaning":"Tôi nên ~ thế nào ạ?","note":"Hỏi nên làm thế nào, làm tới đâu là đủ","exampleJapanese":"どのくらいチャージすればいいですか。\nホームには、[何時](なんじ)までに[行](い)けばいいですか。","exampleVietnamese":"Tôi nên nạp khoảng bao nhiêu ạ?\nTôi cần ra sân ga trước mấy giờ ạ?"}
+      ]
+    },
+    {
+      "sort_order": 23,
+      "group": "Đi lại & du lịch",
+      "title": "BUỔI 23: Du lịch, đặt khách sạn",
+      "vocabulary": [
+        {"id":"v1","word":"チェックイン","reading":"","meaning":"nhận phòng"},
+        {"id":"v2","word":"チェックアウト","reading":"","meaning":"trả phòng"},
+        {"id":"v3","word":"ちょうしょく","reading":"","meaning":"bữa sáng"},
+        {"id":"v4","word":"〜はく","reading":"","meaning":"đếm đêm trọ: いっぱく, にはく"},
+        {"id":"v5","word":"ごきにゅう","reading":"","meaning":"điền thông tin (vào phiếu)"},
+        {"id":"v6","word":"かしこまりました","reading":"","meaning":"vâng ạ (nhân viên nói)"},
+        {"id":"v7","word":"におい","reading":"","meaning":"mùi"},
+        {"id":"v8","word":"かえる","reading":"","meaning":"đổi (phòng, đồ)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin ~ giúp tôi được không ạ?","note":"Nhờ rất lịch sự, dùng với người lạ hoặc nhân viên","exampleJapanese":"[写真](しゃしん)をとっていただけませんか。\nへやをかえていただけませんか。","exampleVietnamese":"Xin chụp ảnh giúp tôi được không ạ?\nXin đổi phòng giúp tôi được không ạ?"},
+        {"id":"g2","pattern":"Vて + いたんですが","meaning":"Tôi đã ~ từ trước rồi ạ","note":"Nhắc việc đã đặt hoặc đã nhờ trước, rồi nói điều thắc mắc","exampleJapanese":"2はくで[予約](よやく)していたんですが。\nベッドを2つ、おねがいしていたんですが。","exampleVietnamese":"Tôi đã đặt 2 đêm ạ.\nTôi đã nhờ chuẩn bị 2 giường ạ."}
+      ]
+    },
+    {
+      "sort_order": 24,
+      "group": "Giao tiếp",
+      "title": "BUỔI 24: Trò chuyện với bạn bè",
+      "vocabulary": [
+        {"id":"v1","word":"しゅうまつ","reading":"","meaning":"cuối tuần"},
+        {"id":"v2","word":"ほんと？","reading":"","meaning":"thật á? (thân mật)"},
+        {"id":"v3","word":"そっか","reading":"","meaning":"à, vậy à / ra vậy"},
+        {"id":"v4","word":"たすかる","reading":"","meaning":"đỡ quá, nhờ bạn nhiều"},
+        {"id":"v5","word":"たまには","reading":"","meaning":"thỉnh thoảng (cũng nên)"},
+        {"id":"v6","word":"ごろごろ","reading":"","meaning":"nằm ườn, lười ở nhà"},
+        {"id":"v7","word":"やわらかい","reading":"","meaning":"mềm; dịu nhẹ (lời nói)"},
+        {"id":"v8","word":"おごる","reading":"","meaning":"đãi, trả tiền giúp"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + もらえない？","meaning":"Làm giúp ~ được không?","note":"Mềm hơn Vてくれる？ Người trên: Vていただけませんか","exampleJapanese":"ちょっと[見](み)てもらえない？\n[駅](えき)まで[送](おく)ってもらえない？","exampleVietnamese":"Xem giúp mình chút được không?\nĐưa mình ra ga giúp được không?"},
+        {"id":"g2","pattern":"Vなきゃ + いけない","meaning":"Phải ~ (nói thân mật)","note":"Nói tắt của なければいけない. Hay bỏ いけない cho gọn","exampleJapanese":"もう[帰](かえ)らなきゃ。\n[明日](あした)は[早](はや)く[起](お)きなきゃ。","exampleVietnamese":"Mình phải về rồi.\nMai mình phải dậy sớm."}
+      ]
+    },
+    {
+      "sort_order": 25,
+      "group": "Giao tiếp",
+      "title": "BUỔI 25: Gọi điện, đặt chỗ",
+      "vocabulary": [
+        {"id":"v1","word":"もしもし","reading":"","meaning":"alô (khi gọi điện)"},
+        {"id":"v2","word":"よやく","reading":"","meaning":"đặt chỗ, hẹn trước"},
+        {"id":"v3","word":"でんわばんごう","reading":"","meaning":"số điện thoại"},
+        {"id":"v4","word":"しつれいします","reading":"","meaning":"xin phép (chào, cúp máy)"},
+        {"id":"v5","word":"まんせき","reading":"","meaning":"kín chỗ, hết chỗ"},
+        {"id":"v6","word":"とっておく","reading":"","meaning":"giữ lại (chỗ)"},
+        {"id":"v7","word":"おくれる","reading":"","meaning":"đến muộn, trễ"},
+        {"id":"v8","word":"案内","reading":"あんない","meaning":"dẫn, bố trí chỗ"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Nhờ anh/chị ~ được không ạ?","note":"Nhờ rất lịch sự, dùng với người lạ hoặc cấp trên","exampleJapanese":"もうすこしゆっくり[話](はな)していただけませんか。\nおなまえをもういちど[言](い)っていただけませんか。","exampleVietnamese":"Anh/chị nói chậm hơn một chút được không ạ?\nAnh/chị nói lại tên một lần nữa được không ạ?"},
+        {"id":"g2","pattern":"N + でしたら + 〜ます","meaning":"Nếu là ~ thì (có thể ~)","note":"Nhân viên hay dùng để đề xuất lựa chọn khác","exampleJapanese":"8[時](じ)からでしたら、ごあんないできます。\nあしたでしたら、[空](あ)いております。","exampleVietnamese":"Nếu từ 8 giờ thì chúng tôi xếp chỗ được ạ.\nNếu là ngày mai thì còn chỗ ạ."}
+      ]
+    },
+    {
+      "sort_order": 26,
+      "group": "Giao tiếp",
+      "title": "BUỔI 26: Từ chối khéo, nhờ giúp đỡ",
+      "vocabulary": [
+        {"id":"v1","word":"おねがい","reading":"","meaning":"lời nhờ vả"},
+        {"id":"v2","word":"ことわる","reading":"","meaning":"từ chối"},
+        {"id":"v3","word":"えんりょ","reading":"","meaning":"xin phép không (đi/nhận)"},
+        {"id":"v4","word":"たすかる","reading":"","meaning":"đỡ quá, nhờ vậy mà xong việc"},
+        {"id":"v5","word":"都合","reading":"つごう","meaning":"hoàn cảnh (tiện hay không)"},
+        {"id":"v6","word":"ざんねん","reading":"","meaning":"đáng tiếc"},
+        {"id":"v7","word":"ごめいわく","reading":"","meaning":"sự phiền hà cho người khác"},
+        {"id":"v8","word":"そのかわり","reading":"","meaning":"đổi lại, bù lại"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただけませんか","meaning":"Xin phép nhờ ~ có được không ạ?","note":"Nhờ rất lịch sự, dùng với đàn anh, cấp trên, người lạ","exampleJapanese":"ここを[教](おし)えていただけませんか。\n[少](すこ)しだけ、てつだっていただけませんか。","exampleVietnamese":"Anh/chị chỉ giúp em chỗ này được không ạ?\nAnh/chị giúp em một chút được không ạ?"},
+        {"id":"g2","pattern":"せっかくですが…。","meaning":"Cảm ơn đã mời, nhưng rất tiếc…","note":"Mở đầu lời từ chối lịch sự, rồi mới nêu lý do","exampleJapanese":"せっかくですが、えんりょします。\nお[気持](きも)ちだけ、いただきます。","exampleVietnamese":"Rất tiếc, tôi xin phép không đi/nhận ạ.\nXin nhận tấm lòng của anh/chị thôi ạ."}
+      ]
+    },
+    {
+      "sort_order": 27,
+      "group": "Giao tiếp",
+      "title": "BUỔI 27: Chúc mừng, an ủi, cảm ơn",
+      "vocabulary": [
+        {"id":"v1","word":"おめでとう","reading":"","meaning":"chúc mừng"},
+        {"id":"v2","word":"おかげ","reading":"","meaning":"nhờ có ~ (lòng biết ơn)"},
+        {"id":"v3","word":"なくなる","reading":"","meaning":"qua đời (nói tránh)"},
+        {"id":"v4","word":"むり","reading":"","meaning":"quá sức, cố quá"},
+        {"id":"v5","word":"ほっとする","reading":"","meaning":"nhẹ nhõm"},
+        {"id":"v6","word":"おたがいさま","reading":"","meaning":"giúp nhau là chuyện thường"},
+        {"id":"v7","word":"まかせる","reading":"","meaning":"giao cho, để đấy tôi lo"},
+        {"id":"v8","word":"えんりょ","reading":"","meaning":"khách sáo, ngại"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"Vて + いただいた + おかげです","meaning":"Nhờ được ~ giúp nên mới ~","note":"Cách cảm ơn rất lịch sự với người trên đã giúp mình","exampleJapanese":"[教](おし)えていただいたおかげです。\nてつだっていただいたおかげで、[早](はや)く[終](お)わりました。","exampleVietnamese":"Nhờ được anh/chị chỉ dạy ạ.\nNhờ được giúp mà xong sớm."},
+        {"id":"g2","pattern":"この[度](たび)は、ごしゅうしょうさまです。","meaning":"Xin chia buồn cùng anh/chị.","note":"Lời chia buồn khi người thân của ai đó vừa mất","exampleJapanese":"[心](こころ)からおくやみもうしあげます。\nおつらいでしょうが、お[体](からだ)を[大切](たいせつ)に。","exampleVietnamese":"Xin gửi lời chia buồn chân thành.\nChắc anh/chị rất đau buồn, mong giữ gìn sức khỏe."}
+      ]
+    },
+    {
+      "sort_order": 28,
+      "group": "Quan hệ & văn hóa",
+      "title": "BUỔI 28: Đến nhà người Nhật chơi",
+      "vocabulary": [
+        {"id":"v1","word":"おじゃまします","reading":"","meaning":"xin phép làm phiền (vào nhà)"},
+        {"id":"v2","word":"てみやげ","reading":"","meaning":"quà mang đến nhà người ta"},
+        {"id":"v3","word":"ごちそうさま","reading":"","meaning":"cảm ơn đã chiêu đãi"},
+        {"id":"v4","word":"しつれいします","reading":"","meaning":"xin phép (khi ra về)"},
+        {"id":"v5","word":"おかまいなく","reading":"","meaning":"xin đừng bận tâm chiêu đãi"},
+        {"id":"v6","word":"お口に合う","reading":"おくちにあう","meaning":"hợp khẩu vị"},
+        {"id":"v7","word":"おまねき","reading":"","meaning":"lời mời, được mời"},
+        {"id":"v8","word":"ざんねん","reading":"","meaning":"tiếc, đáng tiếc"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"V(さ)せて + いただきます","meaning":"Xin phép được ~ ạ","note":"Cách nói rất lịch sự khi xin phép hoặc báo mình sẽ làm gì","exampleJapanese":"[写真](しゃしん)をとらせていただいてもいいですか。\nそろそろ、おいとまさせていただきます。","exampleVietnamese":"Cho tôi xin phép chụp ảnh được không ạ?\nSắp đến lúc tôi xin phép ra về ạ."},
+        {"id":"g2","pattern":"ほんの[気持](きも)ちですが、よろしければ。","meaning":"Chút lòng thành, mong anh nhận cho","note":"Câu biếu quà lịch sự, nhẹ nhàng hơn つまらないものですが","exampleJapanese":"お[口](くち)に[合](あ)えばいいんですが。\nベトナムのおかしです。よろしければどうぞ。","exampleVietnamese":"Mong là hợp khẩu vị của anh ạ.\nBánh kẹo Việt Nam đây ạ. Nếu anh không ngại, xin mời."}
+      ]
+    },
+    {
+      "sort_order": 29,
+      "group": "Quan hệ & văn hóa",
+      "title": "BUỔI 29: Lễ hội, quà tặng",
+      "vocabulary": [
+        {"id":"v1","word":"おみやげ","reading":"","meaning":"quà mang về (từ chuyến đi)"},
+        {"id":"v2","word":"おまつり","reading":"","meaning":"lễ hội"},
+        {"id":"v3","word":"花火","reading":"はなび","meaning":"pháo hoa"},
+        {"id":"v4","word":"ゆかた","reading":"","meaning":"yukata (áo mùa hè kiểu Nhật)"},
+        {"id":"v5","word":"わざわざ","reading":"","meaning":"có công làm riêng, cất công"},
+        {"id":"v6","word":"持ち帰る","reading":"もちかえる","meaning":"mang về"},
+        {"id":"v7","word":"ごしゅうぎ","reading":"","meaning":"tiền mừng cưới"},
+        {"id":"v8","word":"めしあがる","reading":"","meaning":"ăn, uống (kính ngữ)"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"つまらないものですが、どうぞ。","meaning":"Chút quà mọn thôi, xin mời nhận.","note":"Câu khiêm tốn khi tặng quà, không có nghĩa là quà dở","exampleJapanese":"ほんの[気持](きも)ちですが、どうぞ。\nたいしたものではありませんが、どうぞ。","exampleVietnamese":"Chỉ là chút tấm lòng thôi, xin nhận cho.\nKhông có gì to tát, xin nhận cho."},
+        {"id":"g2","pattern":"Vる + ことになっている","meaning":"Theo quy định, thông lệ là ~","note":"Nói về quy tắc, thói quen mà mọi người cùng làm theo","exampleJapanese":"ごみは[持](も)ち[帰](かえ)ることになっています。\nお[正月](しょうがつ)には、おとしだまをあげることになっています。","exampleVietnamese":"Theo quy định, rác phải mang về.\nDịp năm mới, theo lệ sẽ mừng tuổi (lì xì) cho trẻ."}
+      ]
+    },
+    {
+      "sort_order": 30,
+      "group": "Quan hệ & văn hóa",
+      "title": "BUỔI 30: Hẹn hò, chuyện tình cảm",
+      "vocabulary": [
+        {"id":"v1","word":"デート","reading":"","meaning":"buổi hẹn hò"},
+        {"id":"v2","word":"つきあう","reading":"","meaning":"quen nhau, hẹn hò (yêu)"},
+        {"id":"v3","word":"こくはく","reading":"","meaning":"tỏ tình"},
+        {"id":"v4","word":"かれし・かのじょ","reading":"","meaning":"bạn trai / bạn gái (người yêu)"},
+        {"id":"v5","word":"予定","reading":"よてい","meaning":"kế hoạch, lịch"},
+        {"id":"v6","word":"気になる","reading":"きになる","meaning":"để ý, bắt đầu có cảm tình"},
+        {"id":"v7","word":"待ち合わせ","reading":"まちあわせ","meaning":"hẹn gặp (giờ, chỗ)"},
+        {"id":"v8","word":"頭が真っ白","reading":"あたまがまっしろ","meaning":"đầu óc trống rỗng"}
+      ],
+      "grammar": [
+        {"id":"g1","pattern":"N + でも + どう？","meaning":"Hay là ~ gì đó nhé?","note":"でも làm lời rủ nhẹ hơn, không ép. Đáp: いいね / ごめん、ちょっと…","exampleJapanese":"[二人](ふたり)でごはんでもどう？\n[今度](こんど)、コーヒーでもどう？","exampleVietnamese":"Hai đứa đi ăn gì đó nhé?\nLần tới đi uống cà phê nhé?"},
+        {"id":"g2","pattern":"Vさせて + ください","meaning":"Cho mình ~ nhé","note":"Xin phép làm gì. Thân mật thì bỏ ください: かんがえさせて","exampleJapanese":"もう[少](すこ)し[考](かんが)えさせてくれる？\n[時間](じかん)をください。[考](かんが)えさせてください。","exampleVietnamese":"Cho mình suy nghĩ thêm chút được không?\nCho tôi thời gian. Xin cho tôi suy nghĩ."}
+      ]
+    }
+  ]
+}
