@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { Howl } from 'howler';
-import { X, Languages, Crosshair, Volume2, VolumeX, Eye, EyeOff, Lightbulb } from 'lucide-react';
+import { X, Languages, Crosshair, Volume2, VolumeX, Eye, EyeOff, Lightbulb, ArrowDown } from 'lucide-react';
 import { Furi, FURI_RE } from './KaiwaFuri.jsx';
 import HinhTuVung from './HinhTuVung.jsx';
 import KaiwaTuMauBai from './KaiwaTuMauBai.jsx';
@@ -49,6 +49,31 @@ function NutNguoiNoi({ ten, muted, hidden, onMute, onHide, coTieng = true }) {
                 {hidden ? <EyeOff className="w-[18px] h-[18px] sm:w-5 sm:h-5" strokeWidth={2.25} /> : <Eye className="w-[18px] h-[18px] sm:w-5 sm:h-5" strokeWidth={2.25} />}
             </button>
         </span>
+    );
+}
+
+// HÌNH MINH HOẠ trong popup Hướng dẫn (user 04/12): vẽ lại đúng dòng "NGƯỜI A [loa] [mắt]" + bong bóng câu thoại như ngoài bài thật,
+// KHOANH ĐỎ nút cần bấm và có MŨI TÊN chỉ vào. nut = 'loa' | 'mat'. Chỉ để xem (pointer-events-none), không bấm được.
+function HinhHuongDan({ nut }) {
+    // user 04/12: hình nhỏ, nằm CẠNH chữ (shrink-0, li căn giữa theo chiều dọc) để popup không bị cao trên điện thoại
+    const nutCls = (dich) => `relative p-px flex items-center justify-center rounded-full bg-transparent ${dich ? 'text-rose-500 ring-[1.5px] ring-rose-500 ring-offset-[1.5px] ring-offset-white' : 'text-[#7C8CA6]'}`;
+    const muiTen = (
+        <span className="absolute bottom-full left-1/2 -translate-x-1/2 mb-1 flex flex-col items-center text-rose-500">
+            <span className="text-[9px] font-black leading-none whitespace-nowrap">Bấm đây</span>
+            <ArrowDown className="w-3 h-3" strokeWidth={3} />
+        </span>
+    );
+    return (
+        <div className="shrink-0 w-fit pt-7 pb-1.5 px-2.5 rounded-lg bg-white border border-zinc-200 pointer-events-none select-none" aria-hidden="true">
+            <div className="flex items-center gap-1.5 mb-1 px-0.5">
+                <span className="text-[10px] font-black uppercase tracking-wide text-zinc-700">Người A</span>
+                <span className="flex items-center gap-2">
+                    <span className={nutCls(nut === 'loa')}>{nut === 'loa' && muiTen}<Volume2 className="w-3.5 h-3.5" strokeWidth={2.25} /></span>
+                    <span className={nutCls(nut === 'mat')}>{nut === 'mat' && muiTen}<Eye className="w-3.5 h-3.5" strokeWidth={2.25} /></span>
+                </span>
+            </div>
+            <div className="w-fit px-2 py-1 bg-zinc-50 border border-zinc-200 rounded-xl rounded-tl-sm text-xs font-bold font-sans text-zinc-900">はじめまして。</div>
+        </div>
     );
 }
 
@@ -615,9 +640,12 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                     <span className="text-[10px] font-bold text-[#5B6B85] w-8">{formatTime(duration)}</span>
                 </div>
                 <div className="flex items-center justify-between w-full">
-                    <button onClick={cyclePlaybackRate} className="w-12 py-1.5 sm:py-[5px] text-[10px] font-black text-[#2F7DF6] bg-[#F0F6FF] rounded-md hover:bg-[#E3EEFF] transition-colors active:scale-95 text-center">
-                        {playbackRate}x
-                    </button>
+                    {/* 2 bên (nút tốc độ / nút Hướng dẫn) cùng flex-1 basis-0 = chia đều chỗ trống -> cụm nút giữa luôn cân, chữ "Hướng dẫn" to hơn vẫn vừa trên máy 360px */}
+                    <div className="flex-1 basis-0 flex justify-start">
+                        <button onClick={cyclePlaybackRate} className="w-12 py-1.5 sm:py-[5px] text-[10px] font-black text-[#2F7DF6] bg-[#F0F6FF] rounded-md hover:bg-[#E3EEFF] transition-colors active:scale-95 text-center">
+                            {playbackRate}x
+                        </button>
+                    </div>
                     <div className="flex items-center gap-1 sm:gap-3">
                         <button onClick={onPrev} disabled={currentIndex === 0} className={`p-2 sm:p-[7px] rounded-full transition-all active:scale-90 ${currentIndex === 0 ? 'text-[#D3E4FC]' : 'text-[#5B6B85] hover:text-[#2F7DF6] hover:bg-[#E3EEFF]'}`}>
                             <svg width="20" height="20" className="sm:w-[19px] sm:h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="m15 18-6-6 6-6"/></svg>
@@ -651,17 +679,19 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                         </button>
                     </div>
                     {/* NÚT HƯỚNG DẪN (?) BÊN GÓC PHẢI - tông xanh đồng bộ theme chính */}
-                    <div className="w-12 flex justify-end">
+                    {/* chữ "Hướng dẫn" dưới dấu ? (user 04/12): icon nhỏ 14px, chữ 11px (rộng ~59px) */}
+                    <div className="flex-1 basis-0 flex justify-end">
                         <button
                             onClick={() => setIsGuideOpen(true)}
-                            className="w-9 h-9 sm:w-8 sm:h-8 flex items-center justify-center rounded-full text-[#2F7DF6] hover:bg-[#E3EEFF] transition-all active:scale-90"
+                            className="flex flex-col items-center gap-0.5 py-0.5 rounded-lg text-[#2F7DF6] hover:bg-[#E3EEFF] transition-all active:scale-90"
                             aria-label="Hướng dẫn nhanh"
                         >
-                            <svg width="20" height="20" className="sm:w-[19px] sm:h-[19px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                                 <circle cx="12" cy="12" r="10"></circle>
                                 <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
                                 <line x1="12" y1="17" x2="12.01" y2="17"></line>
                             </svg>
+                            <span className="text-[11px] font-bold leading-none whitespace-nowrap">Hướng dẫn</span>
                         </button>
                     </div>
                 </div>
@@ -695,37 +725,27 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
 {/* MODAL HƯỚNG DẪN KAIWA (GỌN NHẸ) - vẽ qua PORTAL ra document.body: nếu để trong thẻ bài thì lớp nền tối bị CẮT theo khung thẻ (user 26/11 thấy nền bên ngoài khung không tối), giờ phủ kín cả màn hình như các popup khác */}
             {isGuideOpen && createPortal(
                 <div
-                    className="fixed inset-0 z-[700] flex items-center justify-center bg-gray-900/20 backdrop-blur-[6px] p-4 animate-in fade-in duration-200"
+                    className="fixed inset-0 z-[700] flex items-center justify-center bg-gray-900/20 backdrop-blur-[6px] px-6 pt-[max(1.5rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))] animate-in fade-in duration-200"
                     onClick={() => setIsGuideOpen(false)}
                 >
+                    {/* user 04/12: popup KHÔNG được chạm mép điện thoại và KHÔNG được cao quá: lề 24px mọi phía (+ tai thỏ / thanh home), cao tối đa 85% màn hình (max-h-[85%]) - thấp hơn nữa thì phần nội dung tự cuộn. Nội dung xếp gọn: hình minh hoạ nằm CẠNH chữ, không xếp xuống dưới */}
                     <div
-                        className="bg-white rounded-3xl shadow-2xl w-full max-w-[380px] flex flex-col overflow-hidden animate-in zoom-in-95 duration-300 border border-[#D3E4FC] cursor-default"
+                        className="bg-white rounded-3xl shadow-2xl w-full max-w-[380px] max-h-[85%] flex flex-col overflow-hidden animate-in zoom-in-95 duration-300 border border-[#D3E4FC] cursor-default"
                         onClick={e => e.stopPropagation()}
                     >
                         {/* Header */}
-                        <div className="px-5 py-3 border-b border-[#D3E4FC] bg-[#F0F6FF] flex justify-between items-center shrink-0">
+                        <div className="px-4 py-2 border-b border-[#D3E4FC] bg-[#F0F6FF] flex justify-between items-center shrink-0">
                             <h3 className="font-black text-sm text-[#1A2A54] uppercase tracking-wider flex items-center gap-2">
                                 <svg className="w-4 h-4 text-[#2F7DF6]" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2.5"><path strokeLinecap="round" strokeLinejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
                                 Hướng dẫn nhanh
                             </h3>
-                            <button onClick={() => setIsGuideOpen(false)} aria-label="Đóng" className="w-9 h-9 flex items-center justify-center rounded-full bg-[#E3EEFF] text-[#8B9BB8] hover:bg-red-50 hover:text-red-600 transition-all shadow-sm outline-none"><X className="w-6 h-6" strokeWidth={2.5} /></button>
+                            <button onClick={() => setIsGuideOpen(false)} aria-label="Đóng" className="w-8 h-8 flex items-center justify-center rounded-full bg-[#E3EEFF] text-[#8B9BB8] hover:bg-red-50 hover:text-red-600 transition-all shadow-sm outline-none"><X className="w-5 h-5" strokeWidth={2.5} /></button>
                         </div>
 
-                        {/* Content (Đã bỏ overflow-y-auto và flex-1 để ôm sát nội dung) */}
-                        <div className="p-4 space-y-3">
+                        {/* Content: ôm sát nội dung; chỉ cuộn khi màn hình quá thấp (min-h-0 + overflow-y-auto) */}
+                        <div className="p-3 min-h-0 overflow-y-auto">
 
-                            {/* 1. Xử lý sự cố âm thanh */}
-                            <div className="bg-[#F0F6FF] border border-[#D3E4FC] p-3 rounded-2xl">
-                                <h4 className="text-xs font-black text-[#1A2A54] uppercase mb-1 flex items-center gap-1.5">
-                                    <svg className="w-4 h-4 text-[#2F7DF6]" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2.5"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                                    Lưu ý Âm thanh
-                                </h4>
-                                <p className="text-[13px] text-[#5B6B85] font-medium leading-snug">
-                                    Không nghe thấy tiếng? Hãy kiểm tra xem điện thoại có đang bật <b>"Chế độ Im lặng"</b> (Gạt rung) không, nếu có thì hãy tắt nó đi và thử <b>tăng âm lượng</b> nhé.
-                                </p>
-                            </div>
-
-                            {/* 2. Tính năng Luyện tập (Đã xóa tiêu đề và các mục dư thừa) */}
+                            {/* Chỉ còn 2 mục: phát lại 1 câu, tắt tiếng / ẩn chữ (user 04/12 bỏ khung "Lưu ý Âm thanh") */}
                             <div>
                                 <ul className="space-y-2">
                                     <li className="flex gap-2.5 items-start p-2.5 bg-white border border-[#D3E4FC] rounded-xl shadow-sm hover:border-[#93C5FD] transition-colors">
@@ -734,31 +754,37 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                         </div>
                                         <div>
                                             <span className="block text-sm font-bold text-[#1A2A54] mb-0.5 leading-tight">Phát lại một câu</span>
-                                            <span className="block text-xs text-[#5B6B85] font-medium leading-snug">Bấm trực tiếp vào <b>câu thoại</b>, hệ thống sẽ tự tua và đọc lại.</span>
+                                            <span className="block text-xs text-[#5B6B85] font-medium leading-snug">Bấm vào <b>câu thoại</b> để nghe lại.</span>
                                         </div>
                                     </li>
-                                    {/* chỉ hiện khi bài có người nói (cuốn 700 câu không có nút loa / mắt) */}
+                                    {/* 2 mục RIÊNG (user 04/12: không gộp). Chỉ hiện khi bài có người nói (cuốn 700 câu không có nút loa / mắt) */}
                                     {nguoiNoi.length > 0 && (
-                                        <li className="flex gap-2.5 items-start p-2.5 bg-white border border-[#D3E4FC] rounded-xl shadow-sm hover:border-[#93C5FD] transition-colors">
-                                            <div className="w-12 h-8 rounded-lg bg-[#DCEAFE] text-[#2F7DF6] flex items-center justify-center shrink-0 gap-2">
-                                                <Volume2 className="w-4 h-4" strokeWidth={2.5} />
-                                                <Eye className="w-4 h-4" strokeWidth={2.5} />
-                                            </div>
-                                            <div>
-                                                <span className="block text-sm font-bold text-[#1A2A54] mb-0.5 leading-tight">Tắt tiếng / ẩn chữ từng người</span>
-                                                <span className="block text-xs text-[#5B6B85] font-medium leading-snug">Bấm icon <b>loa</b> cạnh tên <b>Người A / B</b> để tắt tiếng người đó, icon <b>mắt</b> để ẩn chữ. Không thể tắt tiếng cả hai người cùng lúc.</span>
-                                            </div>
-                                        </li>
+                                        <>
+                                            <li className="flex gap-2 items-center p-2.5 bg-white border border-[#D3E4FC] rounded-xl shadow-sm hover:border-[#93C5FD] transition-colors">
+                                                <div className="flex-1 min-w-0">
+                                                    <span className="block text-sm font-bold text-[#1A2A54] mb-0.5 leading-tight">Tắt tiếng</span>
+                                                    <span className="block text-xs text-[#5B6B85] font-medium leading-snug">Bấm hình <b>loa</b> để tắt tiếng nhân vật.</span>
+                                                </div>
+                                                <HinhHuongDan nut="loa" />
+                                            </li>
+                                            <li className="flex gap-2 items-center p-2.5 bg-white border border-[#D3E4FC] rounded-xl shadow-sm hover:border-[#93C5FD] transition-colors">
+                                                <div className="flex-1 min-w-0">
+                                                    <span className="block text-sm font-bold text-[#1A2A54] mb-0.5 leading-tight">Ẩn thoại</span>
+                                                    <span className="block text-xs text-[#5B6B85] font-medium leading-snug">Bấm hình <b>con mắt</b> để ẩn lời thoại của nhân vật.</span>
+                                                </div>
+                                                <HinhHuongDan nut="mat" />
+                                            </li>
+                                        </>
                                     )}
                                 </ul>
                             </div>
                         </div>
 
                         {/* Footer */}
-                        <div className="p-3 border-t border-[#D3E4FC] bg-white shrink-0">
+                        <div className="p-2.5 border-t border-[#D3E4FC] bg-white shrink-0">
                             <button
                                 onClick={() => setIsGuideOpen(false)}
-                                className="w-full py-3 bg-[#2F7DF6] hover:bg-[#1E5FD9] text-white text-xs font-black rounded-xl shadow-lg transition-transform active:scale-95 uppercase tracking-widest"
+                                className="w-full py-2.5 bg-[#2F7DF6] hover:bg-[#1E5FD9] text-white text-xs font-black rounded-xl shadow-lg transition-transform active:scale-95 uppercase tracking-widest"
                             >
                                 Đã rõ, Đóng lại
                             </button>
