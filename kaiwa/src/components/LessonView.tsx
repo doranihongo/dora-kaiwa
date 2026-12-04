@@ -2,15 +2,19 @@ import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, BookOpen, Languages, ListChecks, ChevronDown, Layers, Volume2 } from 'lucide-react';
 import { useCourses } from '../CoursesContext';
 import FlashcardModal from './FlashcardModal';
+import PitchAccent from './PitchAccent';
+import { pitchOf, isKanaOnly } from '../utils/pitchAccent';
+import { vocabAudioUrl } from '../utils/vocabAudio';
 import type { VocabWord, GrammarPoint } from '../types';
 
 /**
- * Giọng đọc máy (Web Speech API, playVocabAudio bên dưới) đọc từ vựng im
- * bặt hoàn toàn trên iPhone thật dù đã sửa 2 lỗi WebKit đã biết (utterance
- * bị garbage-collect, cancel()+speak() cùng tick) - nhiều khả năng do máy
- * chưa có giọng đọc tiếng Nhật cài sẵn (khác Android/desktop luôn có giọng
- * mặc định). Quyết định: tắt hẳn tính năng nghe phát âm trên iOS (iPhone/
- * iPad/iPod) thay vì để bấm không có phản hồi gì, khó hiểu hơn là ẩn hẳn.
+ * Từ vựng phát bằng FILE audio thật (giọng Keita, xem utils/vocabAudio.ts) nên chạy
+ * được trên mọi điện thoại. Giọng đọc máy (Web Speech API) chỉ còn là đường dự phòng
+ * cho từ chưa có file, và KHÔNG dùng trên iOS: giọng máy đọc im bặt hoàn toàn trên
+ * iPhone thật dù đã sửa 2 lỗi WebKit đã biết (utterance bị garbage-collect,
+ * cancel()+speak() cùng tick) - nhiều khả năng do máy chưa có giọng đọc tiếng Nhật
+ * cài sẵn (khác Android/desktop luôn có giọng mặc định). Từ chưa có file trên iOS
+ * thì ẩn loa thay vì để bấm không có phản hồi gì.
  * navigator.platform === 'MacIntel' + maxTouchPoints > 1: bắt luôn iPadOS
  * (báo User-Agent giống macOS nhưng có cảm ứng, xem thêm ở nhiều nguồn về
  * cách phát hiện iPad trên iPadOS 13+).
@@ -51,6 +55,9 @@ export default function LessonView({ courseId, lessonId, onBack, onHome }: {
   // dừng/bấm từ khác trước khi kịp chạy, không thì nó vẫn phát dù đã bấm
   // dừng.
   const ttsTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Một thẻ <audio> dùng chung cho cả danh sách: tạo ngay trong lượt bấm đầu tiên rồi dùng lại,
+  // iOS chỉ cho phát khi có thao tác chạm và cho phép đổi `src` rồi phát tiếp trên cùng thẻ.
+  const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const stopVocabAudio = () => {
     if (ttsTimeoutRef.current !== null) {
@@ -58,22 +65,16 @@ export default function LessonView({ courseId, lessonId, onBack, onHome }: {
       ttsTimeoutRef.current = null;
     }
     window.speechSynthesis?.cancel();
+    audioRef.current?.pause();
   };
 
-  // Tất cả từ vựng đều đọc bằng giọng máy trình duyệt (Web Speech API) -
-  // trước đây từ có audio thu sẵn dùng file mp3 thật, từ noAudio mới đọc
-  // giọng máy, nhưng đổi thống nhất về 1 nguồn duy nhất cho đồng bộ (không
-  // còn phân biệt 2 màu icon loa/2 nguồn phát nữa - xem utils/vocabAudioCache.ts
-  // cũ, giờ không còn dùng tới).
+  // Từ nghe được khi có file audio, hoặc (ngoài iOS) có giọng đọc máy để dự phòng.
+  const canPlayVocab = (v: VocabWord) =>
+    Boolean(vocabAudioUrl(v)) || (!IS_IOS && Boolean(window.speechSynthesis));
+
   const playVocabAudio = (v: VocabWord) => {
-    // Đã thử 2 hướng sửa bug WebKit (giữ ref utterance + delay speak() sau
-    // cancel()) nhưng iPhone thật vẫn im lặng hoàn toàn - nhiều khả năng do
-    // máy chưa có giọng đọc tiếng Nhật (iOS không tự có giọng mặc định cho
-    // ngôn ngữ chưa từng bật như Android/desktop). Quyết định: tắt hẳn tính
-    // năng nghe phát âm trên iOS thay vì để bấm vô tác dụng khó hiểu - xem
-    // IS_IOS đầu file.
-    if (IS_IOS) return;
-    if (!window.speechSynthesis) return; // trình duyệt không hỗ trợ TTS
+    const url = vocabAudioUrl(v);
+    if (!url && !canPlayVocab(v)) return;
     // Bấm lại đúng thẻ đang phát -> dừng luôn (toggle).
     if (playingVocabId === v.id) {
       stopVocabAudio();
@@ -81,6 +82,17 @@ export default function LessonView({ courseId, lessonId, onBack, onHome }: {
       return;
     }
     stopVocabAudio();
+
+    if (url) {
+      const audio = audioRef.current ?? (audioRef.current = new Audio());
+      const done = () => setPlayingVocabId((cur) => (cur === v.id ? null : cur));
+      audio.onended = done;
+      audio.onerror = done;
+      audio.src = url;
+      setPlayingVocabId(v.id);
+      audio.play().catch(done);
+      return;
+    }
 
     const utterance = new SpeechSynthesisUtterance(v.reading || v.word);
     utterance.lang = 'ja-JP';
@@ -243,21 +255,27 @@ export default function LessonView({ courseId, lessonId, onBack, onHome }: {
                             <span>Từ vựng</span>
                             <span>Nghĩa</span>
                           </span>
-                          {!IS_IOS && <span className="w-4 shrink-0" />}
+                          {vocabulary.some(canPlayVocab) && <span className="w-4 shrink-0" />}
                         </div>
                         {vocabulary.map((v, i) => {
                           const isPlaying = playingVocabId === v.id;
+                          const canPlay = canPlayVocab(v);
+                          // Trọng âm (đường lên xuống giọng) thay cho dòng cách đọc. Từ viết toàn kana
+                          // thì chính chữ của từ là cách đọc nên hình thay luôn chỗ của từ.
+                          const pitch = pitchOf(v);
+                          const hasReading = Boolean(v.reading && v.reading !== v.word);
+                          const pitchOnWord = Boolean(pitch) && isKanaOnly(v.word) && !hasReading;
                           return (
                             <button
                               key={v.id}
                               type="button"
                               onClick={() => playVocabAudio(v)}
-                              disabled={IS_IOS}
-                              title={IS_IOS ? undefined : 'Bấm để nghe phát âm'}
+                              disabled={!canPlay}
+                              title={canPlay ? 'Bấm để nghe phát âm' : undefined}
                               className={`w-full flex items-center gap-3 px-3 sm:px-4 py-3 text-left transition-colors ${i > 0 ? 'border-t border-[#E3EEFF]' : ''} ${
                                 isPlaying
                                   ? 'bg-[#E3EEFF] shadow-[inset_3px_0_0_#2F7DF6]'
-                                  : `${i % 2 === 0 ? 'bg-white' : 'bg-[#F0F6FF]'} ${IS_IOS ? 'cursor-default' : 'hover:bg-[#E3EEFF]'}`
+                                  : `${i % 2 === 0 ? 'bg-white' : 'bg-[#F0F6FF]'} ${canPlay ? 'hover:bg-[#E3EEFF]' : 'cursor-default'}`
                               }`}
                             >
                               <span className="w-6 shrink-0 text-[11px] font-bold text-[#8B9BB8] tabular-nums">
@@ -267,18 +285,25 @@ export default function LessonView({ courseId, lessonId, onBack, onHome }: {
                                   riêng thay vì đè/tràn ra ngoài - từ ngắn thì 2 phần vẫn nằm chung 1 hàng.
                                   Điện thoại: nghĩa nằm dưới từ; từ sm: 2 cột Từ vựng | Nghĩa. */}
                               <span className="flex-1 min-w-0 grid sm:grid-cols-2 gap-x-4 gap-y-0.5 sm:items-center">
-                                <span className="flex items-baseline flex-wrap gap-x-2 gap-y-0.5">
-                                  <span className="font-jp text-lg font-bold text-[#1A2A54] break-words">{v.word}</span>
-                                  {v.reading && v.reading !== v.word && (
-                                    <span className="font-jp text-base font-bold text-[#2F7DF6] break-words">{v.reading}</span>
+                                <span className={`flex ${pitch ? 'items-center' : 'items-baseline'} flex-wrap gap-x-2 gap-y-0.5`}>
+                                  {pitch && pitchOnWord ? (
+                                    <PitchAccent segments={pitch} fontPx={18} className="font-bold text-[#1A2A54]" />
+                                  ) : (
+                                    <span className="font-jp text-lg font-bold text-[#1A2A54] break-words">{v.word}</span>
+                                  )}
+                                  {pitch && !pitchOnWord ? (
+                                    <PitchAccent segments={pitch} fontPx={16} className="font-bold text-[#2F7DF6]" />
+                                  ) : (
+                                    hasReading && (
+                                      <span className="font-jp text-base font-bold text-[#2F7DF6] break-words">{v.reading}</span>
+                                    )
                                   )}
                                 </span>
                                 <span className="text-sm text-[#5B6B85] font-semibold break-words">{v.meaning}</span>
                               </span>
-                              {/* Tắt hẳn icon loa trên iOS - giọng máy không phát ra tiếng
-                                  trên iPhone thật (xem IS_IOS đầu file), hiện icon vẫn bấm
-                                  được sẽ gây hiểu lầm là app lỗi. */}
-                              {!IS_IOS && (
+                              {/* Chỉ hiện loa ở từ nghe được (có file audio, hoặc có giọng máy dự phòng
+                                  ngoài iOS - xem IS_IOS đầu file); icon bấm không ra tiếng gây hiểu lầm là app lỗi. */}
+                              {canPlay && (
                                 <Volume2
                                   className={`w-4 h-4 shrink-0 ${isPlaying ? 'text-[#2F7DF6] animate-pulse' : 'text-[#B6D0F7]'}`}
                                 />

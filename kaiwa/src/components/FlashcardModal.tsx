@@ -18,6 +18,8 @@ import React from 'react';
 import confetti from 'canvas-confetti';
 import type { VocabWord } from '../types';
 import useBodyScrollLock from '../hooks/useBodyScrollLock';
+import PitchAccent from './PitchAccent';
+import { pitchOf, isKanaOnly } from '../utils/pitchAccent';
 
 // Cỡ chữ BAN ĐẦU của mặt chữ theo số ký tự - y hệt compactWordSize() bên dự án gốc.
 function getWordFontSize(text: string): number {
@@ -429,10 +431,22 @@ export default function FlashcardModal({ isOpen, onClose, vocabulary }: Flashcar
 
   const renderVocabFace = (options: typeof WORD_FACE, side: 'front' | 'back') => {
     const showExample = side === 'back' && !!exampleJa;
-    const hasAbove = Boolean(options.word || (options.hanviet && currentItem?.sinoVietnamese) || (options.reading && currentItem?.reading) || (options.meaning && currentItem?.meaning));
+    // Trọng âm (đường lên xuống giọng) thay cho chữ ở dòng CÁCH ĐỌC. Từ toàn kana không có dòng cách đọc riêng
+    // (chữ của từ chính là cách đọc): ở mặt sau, hình hiện ở dòng cách đọc (hướng Nhật->Việt) hoặc thay luôn
+    // chỗ của từ (hướng Việt->Nhật); mặt trước giữ nguyên để không lộ đáp án.
+    const pitch = currentItem ? pitchOf(currentItem) : null;
+    const hasReading = Boolean(currentItem?.reading && currentItem.reading !== currentWord);
+    const pitchOnWord = Boolean(pitch) && side === 'back' && isKanaOnly(currentWord) && !hasReading;
+    const pitchOnReading = Boolean(pitch) && (hasReading || side === 'back');
+    const hasAbove = Boolean(options.word || (options.hanviet && currentItem?.sinoVietnamese) || (options.reading && (currentItem?.reading || pitchOnReading)) || (options.meaning && currentItem?.meaning));
     return (
       <div className="flex-1 flex flex-col items-center justify-center w-full transform -translate-y-3 px-0">
-        {options.word && (
+        {options.word && pitch && pitchOnWord && (
+          <div className="mb-3 w-full flex justify-center text-gray-800">
+            <PitchAccent segments={pitch} fontPx={44} className="font-bold" />
+          </div>
+        )}
+        {options.word && !(pitch && pitchOnWord) && (
           <FitText
             text={currentWord}
             as="h3"
@@ -446,8 +460,13 @@ export default function FlashcardModal({ isOpen, onClose, vocabulary }: Flashcar
           {options.hanviet && currentItem?.sinoVietnamese && (
             <p className="text-sm font-bold text-gray-500 uppercase tracking-widest border-b border-gray-200 inline-block pb-1">{currentItem.sinoVietnamese}</p>
           )}
-          {options.reading && currentItem?.reading && currentItem.reading !== currentWord && (
-            <p className="text-xl font-bold text-indigo-600 font-jp">{currentItem.reading}</p>
+          {options.reading && pitch && pitchOnReading && (
+            <div className="flex justify-center text-indigo-600">
+              <PitchAccent segments={pitch} fontPx={24} className="font-bold" />
+            </div>
+          )}
+          {options.reading && !(pitch && pitchOnReading) && hasReading && (
+            <p className="text-xl font-bold text-indigo-600 font-jp">{currentItem?.reading}</p>
           )}
           {options.meaning && currentItem?.meaning && (
             <p className={`${showExample ? 'text-xl' : 'text-2xl'} font-bold text-gray-700 italic leading-snug whitespace-pre-line`}>{currentItem.meaning}</p>
