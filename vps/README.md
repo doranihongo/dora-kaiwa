@@ -47,3 +47,15 @@ Cấu hình (`/etc/dora-kaiwa.env`): `ALLOWED_ORIGINS`, `ALLOWED_ROLES`, `LINK_T
 ## Thử
 
 `node vps/test-server.mjs` - chạy API ở máy với Supabase giả: kiểm quyền, chữ ký audio, chặn đường dẫn lạ.
+
+## Khi Tino chặn IPv4 (sự cố 08/12 + 10/12/2026)
+
+Mạng Tino có lúc chặn IPv4 quốc tế: VPS không gọi được Supabase của Kaiwa (`keywwriietabgahtropc.supabase.co`)
+-> kiểm tài khoản lỗi, sách Kaiwa không tải được. Đã xử lý chung cho cả 3 web trên VPS
+(ghi chú đầy đủ: repo Phá Đảo, `vps/README.md`, mục "Tự chuyển IPv6 khi Tino chặn IPv4 ra Supabase"):
+
+- Script `/opt/tu-chuyen-ipv6.sh` (cron mỗi phút) tự ghim Supabase (gồm cả `keyw…` của Kaiwa) sang IPv6 khi IPv4 hỏng,
+  tự gỡ khi IPv4 thông lại 10 phút; mỗi lần chuyển tự `systemctl try-restart dora-kaiwa`. Không gửi gì tới Supabase.
+- `xh.doranihongo.com` có thêm AAAA `2405:2840:0:2::7f` (iNet) + nginx nghe `[::]:443`: khách nước ngoài có IPv6
+  vẫn tải được sách lúc Tino chặn. Trang web (GitHub Pages) không bị ảnh hưởng.
+- Đổi sang Supabase khác: thêm host mới vào `SUPA_HOSTS` trong script, kẻo lúc bị chặn Kaiwa không được ghim.
