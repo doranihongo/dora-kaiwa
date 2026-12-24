@@ -49,7 +49,7 @@ export function splitPlace(t: string): [string, string] {
   return m && m[1] ? [m[1], m[2]] : [t, ''];
 }
 
-// ----- LUYỆN TẬP (cùng cách ra đề với dora-nihongo/src/holy/deck.js) -----
+// ----- LUYỆN TẬP (như dora-nihongo/src/holy/deck.js, nhưng hỏi hết từ chứ không dừng ở 10 câu) -----
 export interface KaigoQuestion { it: KaigoWord; type: 'hinh' | 'nghia'; options: KaigoWord[] }
 
 function shuffle<T>(list: T[]): T[] {
@@ -61,9 +61,9 @@ function shuffle<T>(list: T[]): T[] {
   return b;
 }
 
-/** Tối đa 10 câu: nửa đầu "từ -> hình", nửa sau "từ -> nghĩa"; phương án nhiễu ưu tiên lấy trong cùng bài. */
+/** Hỏi hết mọi từ trong bài, mỗi từ một câu, thứ tự ngẫu nhiên: nửa đầu "từ -> hình", nửa sau "từ -> nghĩa"; phương án nhiễu ưu tiên lấy trong cùng bài. */
 export function makeQuiz(items: KaigoWord[], pool: KaigoWord[]): KaigoQuestion[] {
-  const picked = shuffle(items).slice(0, 10);
+  const picked = shuffle(items);
   const byImg = picked.filter((it) => !it.chu).slice(0, Math.ceil(picked.length / 2));
   const ordered = [...byImg, ...picked.filter((it) => !byImg.includes(it))];
   const own = new Set(items.map((x) => x.img));
