@@ -5,6 +5,7 @@ import CourseDetail from './components/CourseDetail';
 import ShadowingPage from './pages/ShadowingPage';
 import DictationPage from './pages/DictationPage';
 import PodcastPage from './pages/PodcastPage';
+import KaigoPage from './pages/KaigoPage';
 import useBodyScrollLock from './hooks/useBodyScrollLock';
 import { useRoute, navigate, HREF } from './utils/route';
 
@@ -35,6 +36,7 @@ export default function App() {
   if (route.name === 'shadowing' || route.name === 'tokutei') return <ShadowingPage key={route.name} trang={route.name} />;
   if (route.name === 'nghechinhta') return <DictationPage />;
   if (route.name === 'podcast') return <PodcastPage />;
+  if (route.name === 'kaigo') return <KaigoPage sub={route.sub} mode={route.mode} />;
 
   return (
     <>

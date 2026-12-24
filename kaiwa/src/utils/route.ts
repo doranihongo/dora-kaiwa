@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { DATA_BASE } from './dataBase';
 
 // ---------------------------------------------------------
-// 4 trang công cụ là TRANG THẬT: mỗi trang có địa chỉ riêng và 1 tệp HTML riêng (scripts/build-site.js chép
+// 5 trang công cụ là TRANG THẬT: mỗi trang có địa chỉ riêng và 1 tệp HTML riêng (scripts/build-site.js chép
 // index.html vào từng thư mục), chuyển trang là trình duyệt tải trang mới. Phần #hash chỉ dùng cho màn BÊN TRONG
 // một trang (cuốn sách, video...) để nút Quay lại đi đúng 1 màn và mở thẳng được từ link.
 //
@@ -12,11 +12,12 @@ import { DATA_BASE } from './dataBase';
 //   /tokutei/                  Tokutei;      #<ngành>/<phần>/<bài>
 //   /nghechinhta/              Nghe chính tả
 //   /videoshadowing/           Video shadowing;  #<mã YouTube> = xem video, #ds/<mã> = trọn 1 danh sách phát
+//   /kaigo/                    Tiếng Nhật Kaigo;  #<bài>[/luyen-tap], #p2 = danh sách Phần II
 //
 // Địa chỉ kiểu cũ (/#/shadowing, /#/podcast/<mã>...) được chuyển sang trang mới (redirectOldLinks).
 // ---------------------------------------------------------
 
-export type PageName = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
+export type PageName = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast' | 'kaigo';
 
 // Tên thư mục của từng trang - PHẢI khớp danh sách PAGES ở scripts/build-site.js.
 const PAGE_DIR: Record<PageName, string> = {
@@ -24,6 +25,7 @@ const PAGE_DIR: Record<PageName, string> = {
   tokutei: 'tokutei',
   nghechinhta: 'nghechinhta',
   podcast: 'videoshadowing',
+  kaigo: 'kaigo',
 };
 const PAGE_NAMES = Object.keys(PAGE_DIR) as PageName[];
 const ROOT = `${DATA_BASE}/`;
@@ -51,6 +53,7 @@ export type Route =
   | { name: 'tokutei' }
   | { name: 'nghechinhta' }
   | { name: 'podcast'; videoId?: string | null; playlistId?: string | null }
+  | { name: 'kaigo'; sub: string | null; mode: string | null }
   | { name: 'course'; courseId: string; lessonId: string | null };
 
 export const HREF = {
@@ -59,6 +62,7 @@ export const HREF = {
   tokutei: pageUrl('tokutei'),
   nghechinhta: pageUrl('nghechinhta'),
   podcast: pageUrl('podcast'),
+  kaigo: pageUrl('kaigo'),
   /** Một màn bên trong trang, vd page('tokutei', 'holy') */
   page: pageUrl,
   podcastVideo: (youtubeId: string) => pageUrl('podcast', encodeURIComponent(youtubeId)),
@@ -90,6 +94,8 @@ export function parseHash(hash: string): Route {
         videoId: /^[\w-]{11}$/.test(parts[1] || '') ? parts[1] : null,
         playlistId: parts[1] === 'ds' && parts[2] ? parts[2] : null,
       };
+    case 'kaigo':
+      return { name: 'kaigo', sub: parts[1] || null, mode: parts[2] || null };
     case 'khoa':
       return parts[1] ? { name: 'course', courseId: parts[1], lessonId: parts[2] || null } : { name: 'home' };
     default:

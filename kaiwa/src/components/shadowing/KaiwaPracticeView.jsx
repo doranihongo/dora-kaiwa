@@ -77,7 +77,10 @@ function HinhHuongDan({ nut }) {
     );
 }
 
-const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext, onPrev }) => {
+// boChuyenBai (trang Kaigo, user 24/12): bỏ thanh chuyển bài ở đáy của bài không audio.
+// Riêng bài Kaigo (components/kaigo/KaigoTalk.tsx) còn có: conv.hinh = hình tình huống, conv.nguoiHoc = người học của tình huống đó,
+// line.hanhDong = dòng tả hành động (không phải lời thoại), line.ngatDoan = câu mở đầu đoạn mới trong cùng tình huống.
+const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext, onPrev, boChuyenBai = false }) => {
     const [isPlaying, setIsPlaying] = React.useState(false);
     const [isAudioLoading, setIsAudioLoading] = React.useState(false);
     const [showTranslation, setShowTranslation] = React.useState(false);
@@ -505,7 +508,7 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                 <div className="space-y-12"> 
                     {(lesson.conversations || [{ dialogues: lesson.dialogues }]).map((conv, convIdx, arr) => (
                         <div key={convIdx} className="space-y-4 relative">
-                            {arr.length > 1 && (
+                            {(arr.length > 1 || conv.hinh) && (
                                 <div className="flex items-center gap-3 sm:gap-4 mb-6 mt-2">
                                     <div className="h-px bg-[#D3E4FC] flex-1 min-w-[12px]"></div>
                                     {/* nhãn đoạn luôn 1 DÒNG (user 26/11): rút gọn bằng rutGonNhan (Tình huống 1 -> TH1 khi dài), tràn thì cắt "…" chứ không xuống dòng */}
@@ -516,8 +519,18 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                 </div>
                             )}
 
+                            {conv.hinh && <img src={conv.hinh} alt="" draggable="false" className="block w-full max-w-sm mx-auto !mb-6 aspect-[3/2] object-cover rounded-2xl border border-[#D3E4FC]" />}
+
                             {conv.dialogues.map((line, idx) => {
                                 const currentFlatIndex = globalLineIndex++; 
+                                if (line.hanhDong) {
+                                    return (
+                                        <p key={`${convIdx}-${idx}`} className="text-center text-sm sm:text-base font-medium text-zinc-500">
+                                            <span className="font-sans">{renderFurigana(line.ja, showFurigana)}</span>
+                                            {showTranslation && <span className="block">{line.vi}</span>}
+                                        </p>
+                                    );
+                                }
                                 const isActive = activeIndex === currentFlatIndex; 
                                 
                                 const isHidden = !!hiddenSp[line.speaker]; // ẩn chữ riêng từng người nói (nút mắt) 
@@ -525,7 +538,8 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                 // cuốn 700 câu: mọi câu căn TRÁI (kiểu khung người A); cuốn tượng thanh: khối chỉ có 1 câu (Ví dụ / Mở rộng) cũng căn TRÁI; còn lại: A trái, B phải như cũ
                                 // Bài có `vai` (cuốn phỏng vấn): PHẢI chỉ dành cho vai của người học (ứng viên); người phỏng vấn và nhân viên căn TRÁI.
                                 // Bài ghi rõ người học (`nguoiHoc`, cuốn Tokutei): người học bên phải, mọi người khác bên trái.
-                                const isA = lesson.nguoiHoc ? line.speaker !== lesson.nguoiHoc : (lesson.vai ? /^(Người phỏng vấn|Nhân viên)/.test(lesson.vai[line.speaker] || '') : line.speaker === 'A') || laBai700 || (level === 'tuongthanhtuonghinh' && conv.dialogues.length === 1);
+                                const nguoiHoc = conv.nguoiHoc || lesson.nguoiHoc;
+                                const isA = nguoiHoc ? line.speaker !== nguoiHoc : (lesson.vai ? /^(Người phỏng vấn|Nhân viên)/.test(lesson.vai[line.speaker] || '') : line.speaker === 'A') || laBai700 || (level === 'tuongthanhtuonghinh' && conv.dialogues.length === 1);
 
                                 let boxClass = isA
                                     ? 'bg-zinc-50 border-zinc-200 text-zinc-900 rounded-2xl rounded-tl-sm'
@@ -538,13 +552,13 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
                                 }
 
                                 // Cuốn phỏng vấn cắt lượt dài thành từng câu: câu NỐI TIẾP của cùng người nói không lặp lại tên + nút, đứng sát câu trên.
-                                const noiTiep = !!lesson.vai && !!line.speaker && idx > 0 && conv.dialogues[idx - 1].speaker === line.speaker;
+                                const noiTiep = !line.ngatDoan && !!lesson.vai && !!line.speaker && idx > 0 && conv.dialogues[idx - 1].speaker === line.speaker;
 
                                 return (
                                     <div
                                         key={`${convIdx}-${idx}`}
                                         ref={(el) => (lineRefs.current[currentFlatIndex] = el)}
-                                        className={`flex w-full items-start gap-2 sm:gap-3 ${isA ? 'flex-row' : 'flex-row-reverse'} ${noiTiep ? '!mt-2' : ''} transition-all duration-300`}
+                                        className={`flex w-full items-start gap-2 sm:gap-3 ${isA ? 'flex-row' : 'flex-row-reverse'} ${noiTiep ? '!mt-2' : line.ngatDoan ? '!mt-12' : ''} transition-all duration-300`}
                                     >
                                         {laBai700 && <span className="shrink-0 w-6 sm:w-7 mt-3 sm:mt-4 text-sm sm:text-base font-bold text-zinc-500 tabular-nums">{currentFlatIndex + 1}.</span>}
                                         <div className={`flex flex-col min-w-0 flex-1 ${isA ? 'items-start' : 'items-end'}`}>
@@ -616,7 +630,7 @@ const KaiwaPracticeView = ({ lesson, level, total, currentIndex, onBack, onNext,
             </div>
 
             {/* cuốn không audio: thanh dưới chỉ có nút chuyển bài */}
-            {khongAudio && (
+            {khongAudio && !boChuyenBai && (
                 <div className="w-full shrink-0 bg-white border-t border-[#D3E4FC] px-4 py-3 flex items-center justify-between gap-3 shadow-[0_-5px_20px_rgba(0,0,0,0.05)] z-20">
                     <button type="button" onClick={onPrev} disabled={currentIndex === 0} className="px-4 py-2 rounded-xl text-sm font-bold bg-[#E3EEFF] text-[#2F7DF6] disabled:opacity-40 active:scale-95 transition-all">‹ Bài trước</button>
                     <span className="text-xs font-bold text-[#8B9BB8] tabular-nums">{currentIndex + 1} / {total}</span>

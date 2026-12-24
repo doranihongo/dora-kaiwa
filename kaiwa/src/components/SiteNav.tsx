@@ -19,8 +19,9 @@ import { HREF } from '../utils/route';
 const NAV_FONT_STYLE = { fontFamily: 'ui-sans-serif, system-ui, sans-serif' } as const;
 const NO_TAP = { WebkitTapHighlightColor: 'transparent' } as const;
 
-export type NavTabKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
+export type NavTabKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast' | 'kaigo';
 
+// Trang Kaigo cố ý KHÔNG có tab (user 24/12): chỉ vào từ mục "Khác" ở trang chủ.
 export const NAV_TABS: { key: NavTabKey; label: string; href: string }[] = [
   { key: 'shadowing', label: 'Sách kaiwa', href: HREF.shadowing },
   { key: 'tokutei', label: 'Tokutei', href: HREF.tokutei },

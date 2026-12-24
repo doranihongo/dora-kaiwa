@@ -1,11 +1,11 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ChevronLeft, ChevronRight } from 'lucide-react';
 import { HREF } from '../../utils/route';
 
 // Thanh nav BÊN TRONG 1 cuốn sách (chép từ InnerNav.jsx của web Phá Đảo, chỉ giữ phần trang Kaiwa dùng): nút lùi + tên trang sẽ quay về
 // + TRANG CHỦ; ở giữa là nút CHỌN GIÁO TRÌNH (bảng thả xuống) kẹp giữa 2 mũi tên sách trước / sau. Từ lg nằm GIỮA thanh trên (lưới 3 cột);
 // dưới lg thành thanh cố định ở ĐÁY màn hình. Thanh fixed nên <main> phải bù padding.
-// tab: { key, label, prevHref, nextHref, menuWidth?, menu: [{ key, label, href, active }] }
+// tab: { key, label, prevHref, nextHref, donVi? ('Sách' | 'Bài', cho nhãn 2 mũi tên), menuWidth?, menu: [{ key, label, href, active, head? (tiêu đề nhóm đứng trên mục) }] }
 const NAV_FONT_STYLE = { fontFamily: 'ui-sans-serif, system-ui, sans-serif' };
 const NO_TAP = { WebkitTapHighlightColor: 'transparent' };
 
@@ -40,14 +40,16 @@ export default function InnerNav({ backHref, backLabel, tab }) {
             className={`absolute left-1/2 -translate-x-1/2 z-50 ${tab.menuWidth || 'w-44'} max-h-72 overflow-y-auto no-scrollbar rounded-2xl border border-[#D3E4FC] bg-white py-1 shadow-lg ${up ? 'bottom-full mb-2' : 'top-full mt-2'}`}
         >
             {tab.menu.map((m) => (
+                <Fragment key={m.key}>
+                {m.head && <div className="px-4 pt-3 pb-1 text-xs font-bold text-[#5B6B85]">{m.head}</div>}
                 <a
-                    key={m.key}
                     href={m.href}
                     aria-current={m.active ? 'true' : undefined}
                     onClick={() => setOpenMenu(false)}
                     style={NO_TAP}
                     className={`block px-4 py-2.5 text-sm font-semibold ${m.active ? 'bg-[#E3EEFF] text-[#2F7DF6]' : 'text-[#33456B] hover:bg-[#F0F6FF]'}`}
                 >{m.label}</a>
+                </Fragment>
             ))}
         </div>
     );
@@ -55,7 +57,7 @@ export default function InnerNav({ backHref, backLabel, tab }) {
     // Nút mũi tên sách trước / sau. href = null -> mờ, không bấm được. big = ô to ở thanh đáy điện thoại.
     const stepBtn = (href, dir, big) => {
         const Icon = dir < 0 ? ChevronLeft : ChevronRight;
-        const label = dir < 0 ? 'Sách trước' : 'Sách sau';
+        const label = `${tab.donVi || 'Sách'} ${dir < 0 ? 'trước' : 'sau'}`;
         const cls = big
             ? `relative w-14 h-full flex items-center justify-center transition-colors ${href ? 'text-[#2F7DF6]' : 'text-[#C6D0E0]'}`
             : `w-9 h-9 shrink-0 flex items-center justify-center rounded-full transition-colors ${href ? 'bg-gray-100 hover:bg-gray-200 text-[#2F7DF6]' : 'bg-gray-100 text-[#C6D0E0]'}`;

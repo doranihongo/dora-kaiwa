@@ -9,6 +9,7 @@ import useBodyScrollLock from '../hooks/useBodyScrollLock';
 import SiteNav from './SiteNav';
 import VocabBookArt from './art/VocabBookArt.jsx';
 import VideoArt from './art/KaiwaVideoArt.jsx';
+import KaigoArt from './kaigo/KaigoArt';
 
 type ToolKey = 'shadowing' | 'tokutei' | 'nghechinhta' | 'podcast';
 
@@ -166,6 +167,25 @@ export default function Home() {
               </a>
             ))}
           </div>
+
+          {/* KHÁC: các mục học thêm, nằm dưới 4 công cụ chính. */}
+          <h2 className="mt-8 sm:mt-10 mb-4 sm:mb-6 flex items-center gap-4 text-base sm:text-lg font-black uppercase text-[#5B6B85] before:flex-1 before:h-px before:bg-[#B6D0F7] after:flex-1 after:h-px after:bg-[#B6D0F7]">
+            Khác
+          </h2>
+          <a
+            href={HREF.kaigo}
+            style={{ WebkitTapHighlightColor: 'transparent' }}
+            className={`${CARD} p-4 sm:p-5 flex items-center gap-3 sm:gap-4 w-full sm:w-1/2 sm:mx-auto text-left`}
+          >
+            <span className="w-20 h-20 sm:w-24 sm:h-24 shrink-0 p-1.5 transition-transform duration-300 group-hover:-rotate-3">
+              <KaigoArt className="w-full h-full rounded-2xl shadow-md" />
+            </span>
+            <span className="min-w-0 flex flex-col">
+              <h3 className="text-lg sm:text-xl font-black text-[#1A2A54] uppercase leading-tight">Tiếng Nhật Kaigo</h3>
+              <span className="mt-1 text-sm sm:text-base font-semibold text-[#5B6B85]">Từ vựng bằng hình và hội thoại</span>
+              <span className="mt-1.5 text-[13px] sm:text-sm font-bold text-[#6B7A96]">267 từ · 18 hội thoại</span>
+            </span>
+          </a>
         </section>
 
         <footer className="py-6 px-6 border-t border-[#D3E4FC] flex flex-col-reverse sm:flex-row items-center justify-between gap-4 text-[#6B7A96] text-xs font-semibold tracking-widest">

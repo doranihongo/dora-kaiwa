@@ -21,7 +21,7 @@ import { kaiwaErrorMessage } from '../../utils/kaiwaApi';
 // scrollTo lúc đóng: trên iPhone việc đưa trang về đầu làm thanh địa chỉ HIỆN LẠI -> chiều cao màn hình (dvh / fixed inset-0) đổi giữa chừng -> popup co dãn, dựng lại, giật. Ở đây chỉ đặt
 // overflow:hidden cho html + body (KHÔNG đụng vị trí cuộn nên thanh địa chỉ giữ nguyên trạng thái, đóng popup không phải scrollTo); lớp phủ có touch-none + overscroll-none như các popup khác
 // của web để cử chỉ vuốt không lọt xuống trang nền (vùng cuộn bên trong popup vẫn cuộn bình thường).
-function useSoftScrollLock(active) {
+export function useSoftScrollLock(active) {
     React.useEffect(() => {
         if (!active) return undefined;
         const html = document.documentElement;
@@ -40,7 +40,7 @@ function useSoftScrollLock(active) {
 
 // Hiệu ứng mở popup (user 26/11: "mở mượt mà giống các popup trong kanji", cả máy tính lẫn điện thoại): nền mờ dần + thẻ nổi lên nhẹ. TỰ ĐỊNH NGHĨA vì trang này không có
 // plugin tailwindcss-animate (các class animate-in / zoom-in-95 / fade-in trước đây KHÔNG có tác dụng). Chỉ chạy lúc popup vừa mở (đổi danh sách -> chi tiết dùng chung 1 thẻ nên không chạy lại).
-const KW_CSS = `
+export const KW_CSS = `
 @keyframes kw-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes kw-pop { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
 .kw-fade { animation: kw-fade .2s ease-out both; }
